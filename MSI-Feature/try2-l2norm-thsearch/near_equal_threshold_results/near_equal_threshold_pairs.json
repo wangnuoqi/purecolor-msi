@@ -1,0 +1,1861 @@
+{
+  "description": "Combo pairs whose pure-data percentile thresholds differ by no more than tolerance.",
+  "num_pure_images": 60,
+  "tolerance": 0.005,
+  "percentile_rows": [
+    {
+      "percentile": 60.0,
+      "pair_count": 51,
+      "pairs": [
+        {
+          "combo_a": "569",
+          "combo_a_channels": [
+            5,
+            6,
+            9
+          ],
+          "threshold_a": 0.8685353575896837,
+          "combo_b": "589",
+          "combo_b_channels": [
+            5,
+            8,
+            9
+          ],
+          "threshold_b": 0.8685436525891256,
+          "threshold_gap": 8.294999441882389e-06
+        },
+        {
+          "combo_a": "567",
+          "combo_a_channels": [
+            5,
+            6,
+            7
+          ],
+          "threshold_a": 0.38374329338899743,
+          "combo_b": "578",
+          "combo_b_channels": [
+            5,
+            7,
+            8
+          ],
+          "threshold_b": 0.3836999786547245,
+          "threshold_gap": 4.331473427293675e-05
+        },
+        {
+          "combo_a": "246",
+          "combo_a_channels": [
+            2,
+            4,
+            6
+          ],
+          "threshold_a": 1.10277808721882,
+          "combo_b": "248",
+          "combo_b_channels": [
+            2,
+            4,
+            8
+          ],
+          "threshold_b": 1.1027185243354376,
+          "threshold_gap": 5.956288338238025e-05
+        },
+        {
+          "combo_a": "457",
+          "combo_a_channels": [
+            4,
+            5,
+            7
+          ],
+          "threshold_a": 0.5138034083712043,
+          "combo_b": "478",
+          "combo_b_channels": [
+            4,
+            7,
+            8
+          ],
+          "threshold_b": 0.5137383539873132,
+          "threshold_gap": 6.505438389114993e-05
+        },
+        {
+          "combo_a": "124",
+          "combo_a_channels": [
+            1,
+            2,
+            4
+          ],
+          "threshold_a": 1.032145052832597,
+          "combo_b": "268",
+          "combo_b_channels": [
+            2,
+            6,
+            8
+          ],
+          "threshold_b": 1.0323386030290607,
+          "threshold_gap": 0.00019355019646360994
+        },
+        {
+          "combo_a": "157",
+          "combo_a_channels": [
+            1,
+            5,
+            7
+          ],
+          "threshold_a": 0.48370911455459403,
+          "combo_b": "178",
+          "combo_b_channels": [
+            1,
+            7,
+            8
+          ],
+          "threshold_b": 0.48391939910124054,
+          "threshold_gap": 0.00021028454664651086
+        },
+        {
+          "combo_a": "156",
+          "combo_a_channels": [
+            1,
+            5,
+            6
+          ],
+          "threshold_a": 0.5272524574205326,
+          "combo_b": "158",
+          "combo_b_channels": [
+            1,
+            5,
+            8
+          ],
+          "threshold_b": 0.5269926376051707,
+          "threshold_gap": 0.0002598198153619391
+        },
+        {
+          "combo_a": "236",
+          "combo_a_channels": [
+            2,
+            3,
+            6
+          ],
+          "threshold_a": 1.103568354063923,
+          "combo_b": "267",
+          "combo_b_channels": [
+            2,
+            6,
+            7
+          ],
+          "threshold_b": 1.1039221967002315,
+          "threshold_gap": 0.0003538426363085545
+        },
+        {
+          "combo_a": "368",
+          "combo_a_channels": [
+            3,
+            6,
+            8
+          ],
+          "threshold_a": 0.5159956072636334,
+          "combo_b": "378",
+          "combo_b_channels": [
+            3,
+            7,
+            8
+          ],
+          "threshold_b": 0.5156274061633476,
+          "threshold_gap": 0.0003682011002857921
+        },
+        {
+          "combo_a": "456",
+          "combo_a_channels": [
+            4,
+            5,
+            6
+          ],
+          "threshold_a": 0.5597917105933563,
+          "combo_b": "458",
+          "combo_b_channels": [
+            4,
+            5,
+            8
+          ],
+          "threshold_b": 0.560259881818118,
+          "threshold_gap": 0.00046817122476172646
+        },
+        {
+          "combo_a": "249",
+          "combo_a_channels": [
+            2,
+            4,
+            9
+          ],
+          "threshold_a": 1.1389169378438306,
+          "combo_b": "258",
+          "combo_b_channels": [
+            2,
+            5,
+            8
+          ],
+          "threshold_b": 1.1393985145001837,
+          "threshold_gap": 0.00048157665635306657
+        },
+        {
+          "combo_a": "369",
+          "combo_a_channels": [
+            3,
+            6,
+            9
+          ],
+          "threshold_a": 0.9037641651716992,
+          "combo_b": "379",
+          "combo_b_channels": [
+            3,
+            7,
+            9
+          ],
+          "threshold_b": 0.902977186930696,
+          "threshold_gap": 0.0007869782410032666
+        },
+        {
+          "combo_a": "236",
+          "combo_a_channels": [
+            2,
+            3,
+            6
+          ],
+          "threshold_a": 1.103568354063923,
+          "combo_b": "246",
+          "combo_b_channels": [
+            2,
+            4,
+            6
+          ],
+          "threshold_b": 1.10277808721882,
+          "threshold_gap": 0.0007902668451029715
+        },
+        {
+          "combo_a": "236",
+          "combo_a_channels": [
+            2,
+            3,
+            6
+          ],
+          "threshold_a": 1.103568354063923,
+          "combo_b": "248",
+          "combo_b_channels": [
+            2,
+            4,
+            8
+          ],
+          "threshold_b": 1.1027185243354376,
+          "threshold_gap": 0.0008498297284853518
+        },
+        {
+          "combo_a": "134",
+          "combo_a_channels": [
+            1,
+            3,
+            4
+          ],
+          "threshold_a": 0.7966125185800718,
+          "combo_b": "579",
+          "combo_b_channels": [
+            5,
+            7,
+            9
+          ],
+          "threshold_b": 0.7974627639474648,
+          "threshold_gap": 0.0008502453673930876
+        },
+        {
+          "combo_a": "267",
+          "combo_a_channels": [
+            2,
+            6,
+            7
+          ],
+          "threshold_a": 1.1039221967002315,
+          "combo_b": "278",
+          "combo_b_channels": [
+            2,
+            7,
+            8
+          ],
+          "threshold_b": 1.1047989371247449,
+          "threshold_gap": 0.0008767404245133559
+        },
+        {
+          "combo_a": "246",
+          "combo_a_channels": [
+            2,
+            4,
+            6
+          ],
+          "threshold_a": 1.10277808721882,
+          "combo_b": "267",
+          "combo_b_channels": [
+            2,
+            6,
+            7
+          ],
+          "threshold_b": 1.1039221967002315,
+          "threshold_gap": 0.001144109481411526
+        },
+        {
+          "combo_a": "248",
+          "combo_a_channels": [
+            2,
+            4,
+            8
+          ],
+          "threshold_a": 1.1027185243354376,
+          "combo_b": "267",
+          "combo_b_channels": [
+            2,
+            6,
+            7
+          ],
+          "threshold_b": 1.1039221967002315,
+          "threshold_gap": 0.0012036723647939063
+        },
+        {
+          "combo_a": "236",
+          "combo_a_channels": [
+            2,
+            3,
+            6
+          ],
+          "threshold_a": 1.103568354063923,
+          "combo_b": "278",
+          "combo_b_channels": [
+            2,
+            7,
+            8
+          ],
+          "threshold_b": 1.1047989371247449,
+          "threshold_gap": 0.0012305830608219104
+        },
+        {
+          "combo_a": "179",
+          "combo_a_channels": [
+            1,
+            7,
+            9
+          ],
+          "threshold_a": 0.8698808404771926,
+          "combo_b": "589",
+          "combo_b_channels": [
+            5,
+            8,
+            9
+          ],
+          "threshold_b": 0.8685436525891256,
+          "threshold_gap": 0.0013371878880670263
+        },
+        {
+          "combo_a": "179",
+          "combo_a_channels": [
+            1,
+            7,
+            9
+          ],
+          "threshold_a": 0.8698808404771926,
+          "combo_b": "569",
+          "combo_b_channels": [
+            5,
+            6,
+            9
+          ],
+          "threshold_b": 0.8685353575896837,
+          "threshold_gap": 0.0013454828875089087
+        },
+        {
+          "combo_a": "126",
+          "combo_a_channels": [
+            1,
+            2,
+            6
+          ],
+          "threshold_a": 1.0772832512032355,
+          "combo_b": "128",
+          "combo_b_channels": [
+            1,
+            2,
+            8
+          ],
+          "threshold_b": 1.0756773673677673,
+          "threshold_gap": 0.0016058838354682248
+        },
+        {
+          "combo_a": "137",
+          "combo_a_channels": [
+            1,
+            3,
+            7
+          ],
+          "threshold_a": 0.6572926936478832,
+          "combo_b": "347",
+          "combo_b_channels": [
+            3,
+            4,
+            7
+          ],
+          "threshold_b": 0.6556229795672375,
+          "threshold_gap": 0.0016697140806457567
+        },
+        {
+          "combo_a": "136",
+          "combo_a_channels": [
+            1,
+            3,
+            6
+          ],
+          "threshold_a": 0.6644270234424093,
+          "combo_b": "348",
+          "combo_b_channels": [
+            3,
+            4,
+            8
+          ],
+          "threshold_b": 0.6661234382568804,
+          "threshold_gap": 0.0016964148144710256
+        },
+        {
+          "combo_a": "149",
+          "combo_a_channels": [
+            1,
+            4,
+            9
+          ],
+          "threshold_a": 0.6539132055190774,
+          "combo_b": "347",
+          "combo_b_channels": [
+            3,
+            4,
+            7
+          ],
+          "threshold_b": 0.6556229795672375,
+          "threshold_gap": 0.0017097740481600843
+        },
+        {
+          "combo_a": "139",
+          "combo_a_channels": [
+            1,
+            3,
+            9
+          ],
+          "threshold_a": 1.0276169708491831,
+          "combo_b": "349",
+          "combo_b_channels": [
+            3,
+            4,
+            9
+          ],
+          "threshold_b": 1.0294067766167456,
+          "threshold_gap": 0.0017898057675624912
+        },
+        {
+          "combo_a": "378",
+          "combo_a_channels": [
+            3,
+            7,
+            8
+          ],
+          "threshold_a": 0.5156274061633476,
+          "combo_b": "457",
+          "combo_b_channels": [
+            4,
+            5,
+            7
+          ],
+          "threshold_b": 0.5138034083712043,
+          "threshold_gap": 0.0018239977921432615
+        },
+        {
+          "combo_a": "378",
+          "combo_a_channels": [
+            3,
+            7,
+            8
+          ],
+          "threshold_a": 0.5156274061633476,
+          "combo_b": "478",
+          "combo_b_channels": [
+            4,
+            7,
+            8
+          ],
+          "threshold_b": 0.5137383539873132,
+          "threshold_gap": 0.0018890521760344114
+        },
+        {
+          "combo_a": "137",
+          "combo_a_channels": [
+            1,
+            3,
+            7
+          ],
+          "threshold_a": 0.6572926936478832,
+          "combo_b": "346",
+          "combo_b_channels": [
+            3,
+            4,
+            6
+          ],
+          "threshold_b": 0.6592237961637786,
+          "threshold_gap": 0.0019311025158953443
+        },
+        {
+          "combo_a": "246",
+          "combo_a_channels": [
+            2,
+            4,
+            6
+          ],
+          "threshold_a": 1.10277808721882,
+          "combo_b": "278",
+          "combo_b_channels": [
+            2,
+            7,
+            8
+          ],
+          "threshold_b": 1.1047989371247449,
+          "threshold_gap": 0.002020849905924882
+        },
+        {
+          "combo_a": "248",
+          "combo_a_channels": [
+            2,
+            4,
+            8
+          ],
+          "threshold_a": 1.1027185243354376,
+          "combo_b": "278",
+          "combo_b_channels": [
+            2,
+            7,
+            8
+          ],
+          "threshold_b": 1.1047989371247449,
+          "threshold_gap": 0.002080412789307262
+        },
+        {
+          "combo_a": "368",
+          "combo_a_channels": [
+            3,
+            6,
+            8
+          ],
+          "threshold_a": 0.5159956072636334,
+          "combo_b": "457",
+          "combo_b_channels": [
+            4,
+            5,
+            7
+          ],
+          "threshold_b": 0.5138034083712043,
+          "threshold_gap": 0.0021921988924290536
+        },
+        {
+          "combo_a": "368",
+          "combo_a_channels": [
+            3,
+            6,
+            8
+          ],
+          "threshold_a": 0.5159956072636334,
+          "combo_b": "478",
+          "combo_b_channels": [
+            4,
+            7,
+            8
+          ],
+          "threshold_b": 0.5137383539873132,
+          "threshold_gap": 0.0022572532763202036
+        },
+        {
+          "combo_a": "269",
+          "combo_a_channels": [
+            2,
+            6,
+            9
+          ],
+          "threshold_a": 1.338514176259014,
+          "combo_b": "289",
+          "combo_b_channels": [
+            2,
+            8,
+            9
+          ],
+          "threshold_b": 1.33624478136788,
+          "threshold_gap": 0.002269394891134091
+        },
+        {
+          "combo_a": "125",
+          "combo_a_channels": [
+            1,
+            2,
+            5
+          ],
+          "threshold_a": 1.1792285447622333,
+          "combo_b": "129",
+          "combo_b_channels": [
+            1,
+            2,
+            9
+          ],
+          "threshold_b": 1.1815227162372606,
+          "threshold_gap": 0.002294171475027307
+        },
+        {
+          "combo_a": "159",
+          "combo_a_channels": [
+            1,
+            5,
+            9
+          ],
+          "threshold_a": 0.8800055442677808,
+          "combo_b": "479",
+          "combo_b_channels": [
+            4,
+            7,
+            9
+          ],
+          "threshold_b": 0.8825063636854483,
+          "threshold_gap": 0.0025008194176675547
+        },
+        {
+          "combo_a": "124",
+          "combo_a_channels": [
+            1,
+            2,
+            4
+          ],
+          "threshold_a": 1.032145052832597,
+          "combo_b": "349",
+          "combo_b_channels": [
+            3,
+            4,
+            9
+          ],
+          "threshold_b": 1.0294067766167456,
+          "threshold_gap": 0.0027382762158514318
+        },
+        {
+          "combo_a": "679",
+          "combo_a_channels": [
+            6,
+            7,
+            9
+          ],
+          "threshold_a": 0.8433553454135283,
+          "combo_b": "789",
+          "combo_b_channels": [
+            7,
+            8,
+            9
+          ],
+          "threshold_b": 0.8404638139517439,
+          "threshold_gap": 0.0028915314617844468
+        },
+        {
+          "combo_a": "268",
+          "combo_a_channels": [
+            2,
+            6,
+            8
+          ],
+          "threshold_a": 1.0323386030290607,
+          "combo_b": "349",
+          "combo_b_channels": [
+            3,
+            4,
+            9
+          ],
+          "threshold_b": 1.0294067766167456,
+          "threshold_gap": 0.0029318264123150417
+        },
+        {
+          "combo_a": "235",
+          "combo_a_channels": [
+            2,
+            3,
+            5
+          ],
+          "threshold_a": 1.1161289693100496,
+          "combo_b": "238",
+          "combo_b_channels": [
+            2,
+            3,
+            8
+          ],
+          "threshold_b": 1.1128769559169978,
+          "threshold_gap": 0.0032520133930518114
+        },
+        {
+          "combo_a": "167",
+          "combo_a_channels": [
+            1,
+            6,
+            7
+          ],
+          "threshold_a": 0.4916490967647544,
+          "combo_b": "357",
+          "combo_b_channels": [
+            3,
+            5,
+            7
+          ],
+          "threshold_b": 0.494961055400478,
+          "threshold_gap": 0.003311958635723644
+        },
+        {
+          "combo_a": "137",
+          "combo_a_channels": [
+            1,
+            3,
+            7
+          ],
+          "threshold_a": 0.6572926936478832,
+          "combo_b": "149",
+          "combo_b_channels": [
+            1,
+            4,
+            9
+          ],
+          "threshold_b": 0.6539132055190774,
+          "threshold_gap": 0.003379488128805841
+        },
+        {
+          "combo_a": "147",
+          "combo_a_channels": [
+            1,
+            4,
+            7
+          ],
+          "threshold_a": 0.5637988991914434,
+          "combo_b": "458",
+          "combo_b_channels": [
+            4,
+            5,
+            8
+          ],
+          "threshold_b": 0.560259881818118,
+          "threshold_gap": 0.0035390173733254038
+        },
+        {
+          "combo_a": "346",
+          "combo_a_channels": [
+            3,
+            4,
+            6
+          ],
+          "threshold_a": 0.6592237961637786,
+          "combo_b": "347",
+          "combo_b_channels": [
+            3,
+            4,
+            7
+          ],
+          "threshold_b": 0.6556229795672375,
+          "threshold_gap": 0.003600816596541101
+        },
+        {
+          "combo_a": "367",
+          "combo_a_channels": [
+            3,
+            6,
+            7
+          ],
+          "threshold_a": 0.5097895359460842,
+          "combo_b": "478",
+          "combo_b_channels": [
+            4,
+            7,
+            8
+          ],
+          "threshold_b": 0.5137383539873132,
+          "threshold_gap": 0.00394881804122893
+        },
+        {
+          "combo_a": "147",
+          "combo_a_channels": [
+            1,
+            4,
+            7
+          ],
+          "threshold_a": 0.5637988991914434,
+          "combo_b": "456",
+          "combo_b_channels": [
+            4,
+            5,
+            6
+          ],
+          "threshold_b": 0.5597917105933563,
+          "threshold_gap": 0.00400718859808713
+        },
+        {
+          "combo_a": "367",
+          "combo_a_channels": [
+            3,
+            6,
+            7
+          ],
+          "threshold_a": 0.5097895359460842,
+          "combo_b": "457",
+          "combo_b_channels": [
+            4,
+            5,
+            7
+          ],
+          "threshold_b": 0.5138034083712043,
+          "threshold_gap": 0.00401387242512008
+        },
+        {
+          "combo_a": "124",
+          "combo_a_channels": [
+            1,
+            2,
+            4
+          ],
+          "threshold_a": 1.032145052832597,
+          "combo_b": "139",
+          "combo_b_channels": [
+            1,
+            3,
+            9
+          ],
+          "threshold_b": 1.0276169708491831,
+          "threshold_gap": 0.004528081983413923
+        },
+        {
+          "combo_a": "128",
+          "combo_a_channels": [
+            1,
+            2,
+            8
+          ],
+          "threshold_a": 1.0756773673677673,
+          "combo_b": "257",
+          "combo_b_channels": [
+            2,
+            5,
+            7
+          ],
+          "threshold_b": 1.0711306094922408,
+          "threshold_gap": 0.004546757875526497
+        },
+        {
+          "combo_a": "368",
+          "combo_a_channels": [
+            3,
+            6,
+            8
+          ],
+          "threshold_a": 0.5159956072636334,
+          "combo_b": "467",
+          "combo_b_channels": [
+            4,
+            6,
+            7
+          ],
+          "threshold_b": 0.5207120134364382,
+          "threshold_gap": 0.004716406172804888
+        },
+        {
+          "combo_a": "139",
+          "combo_a_channels": [
+            1,
+            3,
+            9
+          ],
+          "threshold_a": 1.0276169708491831,
+          "combo_b": "268",
+          "combo_b_channels": [
+            2,
+            6,
+            8
+          ],
+          "threshold_b": 1.0323386030290607,
+          "threshold_gap": 0.004721632179877533
+        }
+      ]
+    },
+    {
+      "percentile": 70.0,
+      "pair_count": 29,
+      "pairs": [
+        {
+          "combo_a": "457",
+          "combo_a_channels": [
+            4,
+            5,
+            7
+          ],
+          "threshold_a": 0.6383837533947667,
+          "combo_b": "467",
+          "combo_b_channels": [
+            4,
+            6,
+            7
+          ],
+          "threshold_b": 0.6381805981092857,
+          "threshold_gap": 0.0002031552854809826
+        },
+        {
+          "combo_a": "139",
+          "combo_a_channels": [
+            1,
+            3,
+            9
+          ],
+          "threshold_a": 1.230062857607387,
+          "combo_b": "268",
+          "combo_b_channels": [
+            2,
+            6,
+            8
+          ],
+          "threshold_b": 1.2298399694597517,
+          "threshold_gap": 0.00022288814763538056
+        },
+        {
+          "combo_a": "136",
+          "combo_a_channels": [
+            1,
+            3,
+            6
+          ],
+          "threshold_a": 0.7987144444241762,
+          "combo_b": "347",
+          "combo_b_channels": [
+            3,
+            4,
+            7
+          ],
+          "threshold_b": 0.7980553004998661,
+          "threshold_gap": 0.0006591439243101016
+        },
+        {
+          "combo_a": "159",
+          "combo_a_channels": [
+            1,
+            5,
+            9
+          ],
+          "threshold_a": 1.0577230463770848,
+          "combo_b": "479",
+          "combo_b_channels": [
+            4,
+            7,
+            9
+          ],
+          "threshold_b": 1.0570572632975337,
+          "threshold_gap": 0.0006657830795511188
+        },
+        {
+          "combo_a": "156",
+          "combo_a_channels": [
+            1,
+            5,
+            6
+          ],
+          "threshold_a": 0.6341218423524946,
+          "combo_b": "158",
+          "combo_b_channels": [
+            1,
+            5,
+            8
+          ],
+          "threshold_b": 0.6334393463378366,
+          "threshold_gap": 0.0006824960146579739
+        },
+        {
+          "combo_a": "456",
+          "combo_a_channels": [
+            4,
+            5,
+            6
+          ],
+          "threshold_a": 0.6871843481518568,
+          "combo_b": "458",
+          "combo_b_channels": [
+            4,
+            5,
+            8
+          ],
+          "threshold_b": 0.6878723572279983,
+          "threshold_gap": 0.000688009076141527
+        },
+        {
+          "combo_a": "368",
+          "combo_a_channels": [
+            3,
+            6,
+            8
+          ],
+          "threshold_a": 0.6281453628352176,
+          "combo_b": "478",
+          "combo_b_channels": [
+            4,
+            7,
+            8
+          ],
+          "threshold_b": 0.6291516559692371,
+          "threshold_gap": 0.0010062931340194536
+        },
+        {
+          "combo_a": "267",
+          "combo_a_channels": [
+            2,
+            6,
+            7
+          ],
+          "threshold_a": 1.3140725729493594,
+          "combo_b": "278",
+          "combo_b_channels": [
+            2,
+            7,
+            8
+          ],
+          "threshold_b": 1.3126112783892006,
+          "threshold_gap": 0.0014612945601588656
+        },
+        {
+          "combo_a": "246",
+          "combo_a_channels": [
+            2,
+            4,
+            6
+          ],
+          "threshold_a": 1.3261507313158714,
+          "combo_b": "248",
+          "combo_b_channels": [
+            2,
+            4,
+            8
+          ],
+          "threshold_b": 1.324474841333507,
+          "threshold_gap": 0.0016758899823643425
+        },
+        {
+          "combo_a": "569",
+          "combo_a_channels": [
+            5,
+            6,
+            9
+          ],
+          "threshold_a": 1.0394987639270512,
+          "combo_b": "589",
+          "combo_b_channels": [
+            5,
+            8,
+            9
+          ],
+          "threshold_b": 1.0420660730984215,
+          "threshold_gap": 0.002567309171370269
+        },
+        {
+          "combo_a": "236",
+          "combo_a_channels": [
+            2,
+            3,
+            6
+          ],
+          "threshold_a": 1.3167224497985481,
+          "combo_b": "267",
+          "combo_b_channels": [
+            2,
+            6,
+            7
+          ],
+          "threshold_b": 1.3140725729493594,
+          "threshold_gap": 0.002649876849188715
+        },
+        {
+          "combo_a": "249",
+          "combo_a_channels": [
+            2,
+            4,
+            9
+          ],
+          "threshold_a": 1.3547601697530944,
+          "combo_b": "258",
+          "combo_b_channels": [
+            2,
+            5,
+            8
+          ],
+          "threshold_b": 1.3514318711244566,
+          "threshold_gap": 0.0033282986286378158
+        },
+        {
+          "combo_a": "238",
+          "combo_a_channels": [
+            2,
+            3,
+            8
+          ],
+          "threshold_a": 1.3296408673818891,
+          "combo_b": "246",
+          "combo_b_channels": [
+            2,
+            4,
+            6
+          ],
+          "threshold_b": 1.3261507313158714,
+          "threshold_gap": 0.0034901360660177794
+        },
+        {
+          "combo_a": "157",
+          "combo_a_channels": [
+            1,
+            5,
+            7
+          ],
+          "threshold_a": 0.5954005344693171,
+          "combo_b": "167",
+          "combo_b_channels": [
+            1,
+            6,
+            7
+          ],
+          "threshold_b": 0.591876163255079,
+          "threshold_gap": 0.003524371214238098
+        },
+        {
+          "combo_a": "124",
+          "combo_a_channels": [
+            1,
+            2,
+            4
+          ],
+          "threshold_a": 1.2431365945041486,
+          "combo_b": "349",
+          "combo_b_channels": [
+            3,
+            4,
+            9
+          ],
+          "threshold_b": 1.24680097881015,
+          "threshold_gap": 0.003664384306001356
+        },
+        {
+          "combo_a": "156",
+          "combo_a_channels": [
+            1,
+            5,
+            6
+          ],
+          "threshold_a": 0.6341218423524946,
+          "combo_b": "467",
+          "combo_b_channels": [
+            4,
+            6,
+            7
+          ],
+          "threshold_b": 0.6381805981092857,
+          "threshold_gap": 0.004058755756791155
+        },
+        {
+          "combo_a": "236",
+          "combo_a_channels": [
+            2,
+            3,
+            6
+          ],
+          "threshold_a": 1.3167224497985481,
+          "combo_b": "278",
+          "combo_b_channels": [
+            2,
+            7,
+            8
+          ],
+          "threshold_b": 1.3126112783892006,
+          "threshold_gap": 0.00411117140934758
+        },
+        {
+          "combo_a": "156",
+          "combo_a_channels": [
+            1,
+            5,
+            6
+          ],
+          "threshold_a": 0.6341218423524946,
+          "combo_b": "457",
+          "combo_b_channels": [
+            4,
+            5,
+            7
+          ],
+          "threshold_b": 0.6383837533947667,
+          "threshold_gap": 0.004261911042272137
+        },
+        {
+          "combo_a": "158",
+          "combo_a_channels": [
+            1,
+            5,
+            8
+          ],
+          "threshold_a": 0.6334393463378366,
+          "combo_b": "478",
+          "combo_b_channels": [
+            4,
+            7,
+            8
+          ],
+          "threshold_b": 0.6291516559692371,
+          "threshold_gap": 0.0042876903685995504
+        },
+        {
+          "combo_a": "567",
+          "combo_a_channels": [
+            5,
+            6,
+            7
+          ],
+          "threshold_a": 0.4741553569907617,
+          "combo_b": "578",
+          "combo_b_channels": [
+            5,
+            7,
+            8
+          ],
+          "threshold_b": 0.46965031104569505,
+          "threshold_gap": 0.004505045945066677
+        },
+        {
+          "combo_a": "179",
+          "combo_a_channels": [
+            1,
+            7,
+            9
+          ],
+          "threshold_a": 1.0349861600070795,
+          "combo_b": "569",
+          "combo_b_channels": [
+            5,
+            6,
+            9
+          ],
+          "threshold_b": 1.0394987639270512,
+          "threshold_gap": 0.004512603919971658
+        },
+        {
+          "combo_a": "138",
+          "combo_a_channels": [
+            1,
+            3,
+            8
+          ],
+          "threshold_a": 0.8104639266330275,
+          "combo_b": "346",
+          "combo_b_channels": [
+            3,
+            4,
+            6
+          ],
+          "threshold_b": 0.815015299574721,
+          "threshold_gap": 0.004551372941693499
+        },
+        {
+          "combo_a": "679",
+          "combo_a_channels": [
+            6,
+            7,
+            9
+          ],
+          "threshold_a": 1.0013316088642428,
+          "combo_b": "789",
+          "combo_b_channels": [
+            7,
+            8,
+            9
+          ],
+          "threshold_b": 0.9966891642145116,
+          "threshold_gap": 0.004642444649731181
+        },
+        {
+          "combo_a": "158",
+          "combo_a_channels": [
+            1,
+            5,
+            8
+          ],
+          "threshold_a": 0.6334393463378366,
+          "combo_b": "467",
+          "combo_b_channels": [
+            4,
+            6,
+            7
+          ],
+          "threshold_b": 0.6381805981092857,
+          "threshold_gap": 0.004741251771449129
+        },
+        {
+          "combo_a": "357",
+          "combo_a_channels": [
+            3,
+            5,
+            7
+          ],
+          "threshold_a": 0.6101632341407237,
+          "combo_b": "378",
+          "combo_b_channels": [
+            3,
+            7,
+            8
+          ],
+          "threshold_b": 0.6149280963702907,
+          "threshold_gap": 0.004764862229566957
+        },
+        {
+          "combo_a": "158",
+          "combo_a_channels": [
+            1,
+            5,
+            8
+          ],
+          "threshold_a": 0.6334393463378366,
+          "combo_b": "457",
+          "combo_b_channels": [
+            4,
+            5,
+            7
+          ],
+          "threshold_b": 0.6383837533947667,
+          "threshold_gap": 0.004944407056930111
+        },
+        {
+          "combo_a": "156",
+          "combo_a_channels": [
+            1,
+            5,
+            6
+          ],
+          "threshold_a": 0.6341218423524946,
+          "combo_b": "478",
+          "combo_b_channels": [
+            4,
+            7,
+            8
+          ],
+          "threshold_b": 0.6291516559692371,
+          "threshold_gap": 0.004970186383257524
+        },
+        {
+          "combo_a": "123",
+          "combo_a_channels": [
+            1,
+            2,
+            3
+          ],
+          "threshold_a": 1.4623938207882328,
+          "combo_b": "245",
+          "combo_b_channels": [
+            2,
+            4,
+            5
+          ],
+          "threshold_b": 1.4574136939753273,
+          "threshold_gap": 0.004980126812905494
+        },
+        {
+          "combo_a": "269",
+          "combo_a_channels": [
+            2,
+            6,
+            9
+          ],
+          "threshold_a": 1.5866856383187504,
+          "combo_b": "289",
+          "combo_b_channels": [
+            2,
+            8,
+            9
+          ],
+          "threshold_b": 1.5816975810818283,
+          "threshold_gap": 0.004988057236922083
+        }
+      ]
+    },
+    {
+      "percentile": 80.0,
+      "pair_count": 28,
+      "pairs": [
+        {
+          "combo_a": "367",
+          "combo_a_channels": [
+            3,
+            6,
+            7
+          ],
+          "threshold_a": 0.7953646982835512,
+          "combo_b": "368",
+          "combo_b_channels": [
+            3,
+            6,
+            8
+          ],
+          "threshold_b": 0.7951231384986777,
+          "threshold_gap": 0.00024155978487350183
+        },
+        {
+          "combo_a": "569",
+          "combo_a_channels": [
+            5,
+            6,
+            9
+          ],
+          "threshold_a": 1.3214964444021038,
+          "combo_b": "589",
+          "combo_b_channels": [
+            5,
+            8,
+            9
+          ],
+          "threshold_b": 1.3221533316370921,
+          "threshold_gap": 0.000656887234988357
+        },
+        {
+          "combo_a": "136",
+          "combo_a_channels": [
+            1,
+            3,
+            6
+          ],
+          "threshold_a": 1.0243366455119172,
+          "combo_b": "137",
+          "combo_b_channels": [
+            1,
+            3,
+            7
+          ],
+          "threshold_b": 1.0236252684534461,
+          "threshold_gap": 0.0007113770584710188
+        },
+        {
+          "combo_a": "249",
+          "combo_a_channels": [
+            2,
+            4,
+            9
+          ],
+          "threshold_a": 1.6868669146244009,
+          "combo_b": "267",
+          "combo_b_channels": [
+            2,
+            6,
+            7
+          ],
+          "threshold_b": 1.6858873667760477,
+          "threshold_gap": 0.0009795478483531905
+        },
+        {
+          "combo_a": "356",
+          "combo_a_channels": [
+            3,
+            5,
+            6
+          ],
+          "threshold_a": 0.8484481110533396,
+          "combo_b": "457",
+          "combo_b_channels": [
+            4,
+            5,
+            7
+          ],
+          "threshold_b": 0.8494667315735335,
+          "threshold_gap": 0.001018620520193858
+        },
+        {
+          "combo_a": "235",
+          "combo_a_channels": [
+            2,
+            3,
+            5
+          ],
+          "threshold_a": 1.7061000798857342,
+          "combo_b": "256",
+          "combo_b_channels": [
+            2,
+            5,
+            6
+          ],
+          "threshold_b": 1.7073742464355444,
+          "threshold_gap": 0.0012741665498101629
+        },
+        {
+          "combo_a": "457",
+          "combo_a_channels": [
+            4,
+            5,
+            7
+          ],
+          "threshold_a": 0.8494667315735335,
+          "combo_b": "467",
+          "combo_b_channels": [
+            4,
+            6,
+            7
+          ],
+          "threshold_b": 0.8508164816411073,
+          "threshold_gap": 0.0013497500675738738
+        },
+        {
+          "combo_a": "148",
+          "combo_a_channels": [
+            1,
+            4,
+            8
+          ],
+          "threshold_a": 0.663094079346392,
+          "combo_b": "568",
+          "combo_b_channels": [
+            5,
+            6,
+            8
+          ],
+          "threshold_b": 0.6644520880212343,
+          "threshold_gap": 0.0013580086748423703
+        },
+        {
+          "combo_a": "139",
+          "combo_a_channels": [
+            1,
+            3,
+            9
+          ],
+          "threshold_a": 1.5918715161440244,
+          "combo_b": "268",
+          "combo_b_channels": [
+            2,
+            6,
+            8
+          ],
+          "threshold_b": 1.5935496020734008,
+          "threshold_gap": 0.0016780859293763495
+        },
+        {
+          "combo_a": "128",
+          "combo_a_channels": [
+            1,
+            2,
+            8
+          ],
+          "threshold_a": 1.6530685354585062,
+          "combo_b": "237",
+          "combo_b_channels": [
+            2,
+            3,
+            7
+          ],
+          "threshold_b": 1.651318646301228,
+          "threshold_gap": 0.0017498891572782505
+        },
+        {
+          "combo_a": "135",
+          "combo_a_channels": [
+            1,
+            3,
+            5
+          ],
+          "threshold_a": 1.0756538564292761,
+          "combo_b": "346",
+          "combo_b_channels": [
+            3,
+            4,
+            6
+          ],
+          "threshold_b": 1.0774235941061725,
+          "threshold_gap": 0.0017697376768963657
+        },
+        {
+          "combo_a": "238",
+          "combo_a_channels": [
+            2,
+            3,
+            8
+          ],
+          "threshold_a": 1.711805951912442,
+          "combo_b": "248",
+          "combo_b_channels": [
+            2,
+            4,
+            8
+          ],
+          "threshold_b": 1.7097504608252594,
+          "threshold_gap": 0.002055491087182615
+        },
+        {
+          "combo_a": "124",
+          "combo_a_channels": [
+            1,
+            2,
+            4
+          ],
+          "threshold_a": 1.5896023389938152,
+          "combo_b": "139",
+          "combo_b_channels": [
+            1,
+            3,
+            9
+          ],
+          "threshold_b": 1.5918715161440244,
+          "threshold_gap": 0.002269177150209245
+        },
+        {
+          "combo_a": "356",
+          "combo_a_channels": [
+            3,
+            5,
+            6
+          ],
+          "threshold_a": 0.8484481110533396,
+          "combo_b": "467",
+          "combo_b_channels": [
+            4,
+            6,
+            7
+          ],
+          "threshold_b": 0.8508164816411073,
+          "threshold_gap": 0.002368370587767732
+        },
+        {
+          "combo_a": "248",
+          "combo_a_channels": [
+            2,
+            4,
+            8
+          ],
+          "threshold_a": 1.7097504608252594,
+          "combo_b": "256",
+          "combo_b_channels": [
+            2,
+            5,
+            6
+          ],
+          "threshold_b": 1.7073742464355444,
+          "threshold_gap": 0.0023762143897150256
+        },
+        {
+          "combo_a": "567",
+          "combo_a_channels": [
+            5,
+            6,
+            7
+          ],
+          "threshold_a": 0.6756759938652759,
+          "combo_b": "578",
+          "combo_b_channels": [
+            5,
+            7,
+            8
+          ],
+          "threshold_b": 0.6780660746003614,
+          "threshold_gap": 0.002390080735085509
+        },
+        {
+          "combo_a": "456",
+          "combo_a_channels": [
+            4,
+            5,
+            6
+          ],
+          "threshold_a": 0.9156993319929466,
+          "combo_b": "458",
+          "combo_b_channels": [
+            4,
+            5,
+            8
+          ],
+          "threshold_b": 0.9132118296464925,
+          "threshold_gap": 0.002487502346454118
+        },
+        {
+          "combo_a": "389",
+          "combo_a_channels": [
+            3,
+            8,
+            9
+          ],
+          "threshold_a": 1.4218175081247033,
+          "combo_b": "459",
+          "combo_b_channels": [
+            4,
+            5,
+            9
+          ],
+          "threshold_b": 1.4244940006037852,
+          "threshold_gap": 0.00267649247908186
+        },
+        {
+          "combo_a": "167",
+          "combo_a_channels": [
+            1,
+            6,
+            7
+          ],
+          "threshold_a": 0.7684263198451409,
+          "combo_b": "178",
+          "combo_b_channels": [
+            1,
+            7,
+            8
+          ],
+          "threshold_b": 0.7650838855220744,
+          "threshold_gap": 0.0033424343230664677
+        },
+        {
+          "combo_a": "469",
+          "combo_a_channels": [
+            4,
+            6,
+            9
+          ],
+          "threshold_a": 1.2120795348732087,
+          "combo_b": "579",
+          "combo_b_channels": [
+            5,
+            7,
+            9
+          ],
+          "threshold_b": 1.215428982265331,
+          "threshold_gap": 0.0033494473921222845
+        },
+        {
+          "combo_a": "157",
+          "combo_a_channels": [
+            1,
+            5,
+            7
+          ],
+          "threshold_a": 0.7870534019754829,
+          "combo_b": "357",
+          "combo_b_channels": [
+            3,
+            5,
+            7
+          ],
+          "threshold_b": 0.7834109490894434,
+          "threshold_gap": 0.0036424528860394823
+        },
+        {
+          "combo_a": "235",
+          "combo_a_channels": [
+            2,
+            3,
+            5
+          ],
+          "threshold_a": 1.7061000798857342,
+          "combo_b": "248",
+          "combo_b_channels": [
+            2,
+            4,
+            8
+          ],
+          "threshold_b": 1.7097504608252594,
+          "threshold_gap": 0.0036503809395251885
+        },
+        {
+          "combo_a": "267",
+          "combo_a_channels": [
+            2,
+            6,
+            7
+          ],
+          "threshold_a": 1.6858873667760477,
+          "combo_b": "278",
+          "combo_b_channels": [
+            2,
+            7,
+            8
+          ],
+          "threshold_b": 1.6821645537686452,
+          "threshold_gap": 0.0037228130074025145
+        },
+        {
+          "combo_a": "124",
+          "combo_a_channels": [
+            1,
+            2,
+            4
+          ],
+          "threshold_a": 1.5896023389938152,
+          "combo_b": "268",
+          "combo_b_channels": [
+            2,
+            6,
+            8
+          ],
+          "threshold_b": 1.5935496020734008,
+          "threshold_gap": 0.0039472630795855945
+        },
+        {
+          "combo_a": "125",
+          "combo_a_channels": [
+            1,
+            2,
+            5
+          ],
+          "threshold_a": 1.7582304951440682,
+          "combo_b": "129",
+          "combo_b_channels": [
+            1,
+            2,
+            9
+          ],
+          "threshold_b": 1.7623265984342171,
+          "threshold_gap": 0.004096103290148978
+        },
+        {
+          "combo_a": "238",
+          "combo_a_channels": [
+            2,
+            3,
+            8
+          ],
+          "threshold_a": 1.711805951912442,
+          "combo_b": "256",
+          "combo_b_channels": [
+            2,
+            5,
+            6
+          ],
+          "threshold_b": 1.7073742464355444,
+          "threshold_gap": 0.0044317054768976405
+        },
+        {
+          "combo_a": "156",
+          "combo_a_channels": [
+            1,
+            5,
+            6
+          ],
+          "threshold_a": 0.8278734762383685,
+          "combo_b": "158",
+          "combo_b_channels": [
+            1,
+            5,
+            8
+          ],
+          "threshold_b": 0.8233832667135502,
+          "threshold_gap": 0.004490209524818267
+        },
+        {
+          "combo_a": "249",
+          "combo_a_channels": [
+            2,
+            4,
+            9
+          ],
+          "threshold_a": 1.6868669146244009,
+          "combo_b": "278",
+          "combo_b_channels": [
+            2,
+            7,
+            8
+          ],
+          "threshold_b": 1.6821645537686452,
+          "threshold_gap": 0.004702360855755705
+        }
+      ]
+    }
+  ]
+}

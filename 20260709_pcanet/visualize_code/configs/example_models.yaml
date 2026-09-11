@@ -1,0 +1,9 @@
+gt_dir: /path/to/gt
+png_dir: /path/to/png
+jpg_dir: /path/to/jpg
+output_root: /path/to/output
+sample_txts:
+  - /path/to/sample_list_1.txt
+  - /path/to/sample_list_2.txt
+  - /path/to/sample_list_3.txt
+  - /path/to/sample_list_4.txt

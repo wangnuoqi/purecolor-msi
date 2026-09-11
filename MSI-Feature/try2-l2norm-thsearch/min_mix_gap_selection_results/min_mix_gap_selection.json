@@ -1,0 +1,776 @@
+{
+  "input_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/try2-l2norm-thsearch/near_equal_combo_structure_results/near_equal_combo_structures.json",
+  "percentile_rows": [
+    {
+      "percentile": 60.0,
+      "size_rows": [
+        {
+          "group_size": 2,
+          "candidate_count": 34,
+          "selected_structure": {
+            "group_size": 2,
+            "combo_tokens": [
+              "578",
+              "567"
+            ],
+            "combo_channels": [
+              [
+                5,
+                7,
+                8
+              ],
+              [
+                5,
+                6,
+                7
+              ]
+            ],
+            "threshold_values": [
+              0.3836999786547245,
+              0.38374329338899743
+            ],
+            "threshold_min": 0.3836999786547245,
+            "threshold_max": 0.38374329338899743,
+            "threshold_span": 4.331473427293675e-05,
+            "per_combo": [
+              {
+                "combo_token": "578",
+                "combo_channels": [
+                  5,
+                  7,
+                  8
+                ],
+                "threshold": 0.3836999786547245,
+                "mix_percentile_of_threshold": 31.761904761904763
+              },
+              {
+                "combo_token": "567",
+                "combo_channels": [
+                  5,
+                  6,
+                  7
+                ],
+                "threshold": 0.38374329338899743,
+                "mix_percentile_of_threshold": 31.797619047619047
+              }
+            ],
+            "mix_percentile_summary": {
+              "count": 2,
+              "mean": 31.779761904761905,
+              "median": 31.779761904761905,
+              "min": 31.761904761904763,
+              "max": 31.797619047619047
+            },
+            "mix_gap": 0.0357142857142847,
+            "mix_percentile_values": [
+              31.761904761904763,
+              31.797619047619047
+            ]
+          }
+        },
+        {
+          "group_size": 3,
+          "candidate_count": 12,
+          "selected_structure": {
+            "group_size": 3,
+            "combo_tokens": [
+              "236",
+              "267",
+              "278"
+            ],
+            "combo_channels": [
+              [
+                2,
+                3,
+                6
+              ],
+              [
+                2,
+                6,
+                7
+              ],
+              [
+                2,
+                7,
+                8
+              ]
+            ],
+            "threshold_values": [
+              1.103568354063923,
+              1.1039221967002315,
+              1.1047989371247449
+            ],
+            "threshold_min": 1.103568354063923,
+            "threshold_max": 1.1047989371247449,
+            "threshold_span": 0.0012305830608219104,
+            "per_combo": [
+              {
+                "combo_token": "236",
+                "combo_channels": [
+                  2,
+                  3,
+                  6
+                ],
+                "threshold": 1.103568354063923,
+                "mix_percentile_of_threshold": 35.464285714285715
+              },
+              {
+                "combo_token": "267",
+                "combo_channels": [
+                  2,
+                  6,
+                  7
+                ],
+                "threshold": 1.1039221967002315,
+                "mix_percentile_of_threshold": 37.25
+              },
+              {
+                "combo_token": "278",
+                "combo_channels": [
+                  2,
+                  7,
+                  8
+                ],
+                "threshold": 1.1047989371247449,
+                "mix_percentile_of_threshold": 37.36904761904762
+              }
+            ],
+            "mix_percentile_summary": {
+              "count": 3,
+              "mean": 36.69444444444445,
+              "median": 37.25,
+              "min": 35.464285714285715,
+              "max": 37.36904761904762
+            },
+            "mix_gap": 1.904761904761905,
+            "mix_percentile_values": [
+              35.464285714285715,
+              37.25,
+              37.36904761904762
+            ]
+          }
+        },
+        {
+          "group_size": 4,
+          "candidate_count": 4,
+          "selected_structure": {
+            "group_size": 4,
+            "combo_tokens": [
+              "246",
+              "236",
+              "267",
+              "278"
+            ],
+            "combo_channels": [
+              [
+                2,
+                4,
+                6
+              ],
+              [
+                2,
+                3,
+                6
+              ],
+              [
+                2,
+                6,
+                7
+              ],
+              [
+                2,
+                7,
+                8
+              ]
+            ],
+            "threshold_values": [
+              1.10277808721882,
+              1.103568354063923,
+              1.1039221967002315,
+              1.1047989371247449
+            ],
+            "threshold_min": 1.10277808721882,
+            "threshold_max": 1.1047989371247449,
+            "threshold_span": 0.002020849905924882,
+            "per_combo": [
+              {
+                "combo_token": "246",
+                "combo_channels": [
+                  2,
+                  4,
+                  6
+                ],
+                "threshold": 1.10277808721882,
+                "mix_percentile_of_threshold": 38.904761904761905
+              },
+              {
+                "combo_token": "236",
+                "combo_channels": [
+                  2,
+                  3,
+                  6
+                ],
+                "threshold": 1.103568354063923,
+                "mix_percentile_of_threshold": 35.464285714285715
+              },
+              {
+                "combo_token": "267",
+                "combo_channels": [
+                  2,
+                  6,
+                  7
+                ],
+                "threshold": 1.1039221967002315,
+                "mix_percentile_of_threshold": 37.25
+              },
+              {
+                "combo_token": "278",
+                "combo_channels": [
+                  2,
+                  7,
+                  8
+                ],
+                "threshold": 1.1047989371247449,
+                "mix_percentile_of_threshold": 37.36904761904762
+              }
+            ],
+            "mix_percentile_summary": {
+              "count": 4,
+              "mean": 37.24702380952381,
+              "median": 37.30952380952381,
+              "min": 35.464285714285715,
+              "max": 38.904761904761905
+            },
+            "mix_gap": 3.44047619047619,
+            "mix_percentile_values": [
+              38.904761904761905,
+              35.464285714285715,
+              37.25,
+              37.36904761904762
+            ]
+          }
+        },
+        {
+          "group_size": 5,
+          "candidate_count": 1,
+          "selected_structure": {
+            "group_size": 5,
+            "combo_tokens": [
+              "248",
+              "246",
+              "236",
+              "267",
+              "278"
+            ],
+            "combo_channels": [
+              [
+                2,
+                4,
+                8
+              ],
+              [
+                2,
+                4,
+                6
+              ],
+              [
+                2,
+                3,
+                6
+              ],
+              [
+                2,
+                6,
+                7
+              ],
+              [
+                2,
+                7,
+                8
+              ]
+            ],
+            "threshold_values": [
+              1.1027185243354376,
+              1.10277808721882,
+              1.103568354063923,
+              1.1039221967002315,
+              1.1047989371247449
+            ],
+            "threshold_min": 1.1027185243354376,
+            "threshold_max": 1.1047989371247449,
+            "threshold_span": 0.002080412789307262,
+            "per_combo": [
+              {
+                "combo_token": "248",
+                "combo_channels": [
+                  2,
+                  4,
+                  8
+                ],
+                "threshold": 1.1027185243354376,
+                "mix_percentile_of_threshold": 39.14285714285714
+              },
+              {
+                "combo_token": "246",
+                "combo_channels": [
+                  2,
+                  4,
+                  6
+                ],
+                "threshold": 1.10277808721882,
+                "mix_percentile_of_threshold": 38.904761904761905
+              },
+              {
+                "combo_token": "236",
+                "combo_channels": [
+                  2,
+                  3,
+                  6
+                ],
+                "threshold": 1.103568354063923,
+                "mix_percentile_of_threshold": 35.464285714285715
+              },
+              {
+                "combo_token": "267",
+                "combo_channels": [
+                  2,
+                  6,
+                  7
+                ],
+                "threshold": 1.1039221967002315,
+                "mix_percentile_of_threshold": 37.25
+              },
+              {
+                "combo_token": "278",
+                "combo_channels": [
+                  2,
+                  7,
+                  8
+                ],
+                "threshold": 1.1047989371247449,
+                "mix_percentile_of_threshold": 37.36904761904762
+              }
+            ],
+            "mix_percentile_summary": {
+              "count": 5,
+              "mean": 37.62619047619047,
+              "median": 37.36904761904762,
+              "min": 35.464285714285715,
+              "max": 39.14285714285714
+            },
+            "mix_gap": 3.6785714285714235,
+            "mix_percentile_values": [
+              39.14285714285714,
+              38.904761904761905,
+              35.464285714285715,
+              37.25,
+              37.36904761904762
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "percentile": 70.0,
+      "size_rows": [
+        {
+          "group_size": 2,
+          "candidate_count": 24,
+          "selected_structure": {
+            "group_size": 2,
+            "combo_tokens": [
+              "248",
+              "246"
+            ],
+            "combo_channels": [
+              [
+                2,
+                4,
+                8
+              ],
+              [
+                2,
+                4,
+                6
+              ]
+            ],
+            "threshold_values": [
+              1.324474841333507,
+              1.3261507313158714
+            ],
+            "threshold_min": 1.324474841333507,
+            "threshold_max": 1.3261507313158714,
+            "threshold_span": 0.0016758899823643425,
+            "per_combo": [
+              {
+                "combo_token": "248",
+                "combo_channels": [
+                  2,
+                  4,
+                  8
+                ],
+                "threshold": 1.324474841333507,
+                "mix_percentile_of_threshold": 46.523809523809526
+              },
+              {
+                "combo_token": "246",
+                "combo_channels": [
+                  2,
+                  4,
+                  6
+                ],
+                "threshold": 1.3261507313158714,
+                "mix_percentile_of_threshold": 46.58333333333333
+              }
+            ],
+            "mix_percentile_summary": {
+              "count": 2,
+              "mean": 46.55357142857143,
+              "median": 46.55357142857143,
+              "min": 46.523809523809526,
+              "max": 46.58333333333333
+            },
+            "mix_gap": 0.059523809523803095,
+            "mix_percentile_values": [
+              46.523809523809526,
+              46.58333333333333
+            ]
+          }
+        },
+        {
+          "group_size": 3,
+          "candidate_count": 4,
+          "selected_structure": {
+            "group_size": 3,
+            "combo_tokens": [
+              "278",
+              "267",
+              "236"
+            ],
+            "combo_channels": [
+              [
+                2,
+                7,
+                8
+              ],
+              [
+                2,
+                6,
+                7
+              ],
+              [
+                2,
+                3,
+                6
+              ]
+            ],
+            "threshold_values": [
+              1.3126112783892006,
+              1.3140725729493594,
+              1.3167224497985481
+            ],
+            "threshold_min": 1.3126112783892006,
+            "threshold_max": 1.3167224497985481,
+            "threshold_span": 0.00411117140934758,
+            "per_combo": [
+              {
+                "combo_token": "278",
+                "combo_channels": [
+                  2,
+                  7,
+                  8
+                ],
+                "threshold": 1.3126112783892006,
+                "mix_percentile_of_threshold": 45.202380952380956
+              },
+              {
+                "combo_token": "267",
+                "combo_channels": [
+                  2,
+                  6,
+                  7
+                ],
+                "threshold": 1.3140725729493594,
+                "mix_percentile_of_threshold": 44.904761904761905
+              },
+              {
+                "combo_token": "236",
+                "combo_channels": [
+                  2,
+                  3,
+                  6
+                ],
+                "threshold": 1.3167224497985481,
+                "mix_percentile_of_threshold": 43.01190476190476
+              }
+            ],
+            "mix_percentile_summary": {
+              "count": 3,
+              "mean": 44.37301587301587,
+              "median": 44.904761904761905,
+              "min": 43.01190476190476,
+              "max": 45.202380952380956
+            },
+            "mix_gap": 2.190476190476197,
+            "mix_percentile_values": [
+              45.202380952380956,
+              44.904761904761905,
+              43.01190476190476
+            ]
+          }
+        },
+        {
+          "group_size": 4,
+          "candidate_count": 1,
+          "selected_structure": {
+            "group_size": 4,
+            "combo_tokens": [
+              "158",
+              "156",
+              "467",
+              "457"
+            ],
+            "combo_channels": [
+              [
+                1,
+                5,
+                8
+              ],
+              [
+                1,
+                5,
+                6
+              ],
+              [
+                4,
+                6,
+                7
+              ],
+              [
+                4,
+                5,
+                7
+              ]
+            ],
+            "threshold_values": [
+              0.6334393463378366,
+              0.6341218423524946,
+              0.6381805981092857,
+              0.6383837533947667
+            ],
+            "threshold_min": 0.6334393463378366,
+            "threshold_max": 0.6383837533947667,
+            "threshold_span": 0.004944407056930111,
+            "per_combo": [
+              {
+                "combo_token": "158",
+                "combo_channels": [
+                  1,
+                  5,
+                  8
+                ],
+                "threshold": 0.6334393463378366,
+                "mix_percentile_of_threshold": 43.0
+              },
+              {
+                "combo_token": "156",
+                "combo_channels": [
+                  1,
+                  5,
+                  6
+                ],
+                "threshold": 0.6341218423524946,
+                "mix_percentile_of_threshold": 42.857142857142854
+              },
+              {
+                "combo_token": "467",
+                "combo_channels": [
+                  4,
+                  6,
+                  7
+                ],
+                "threshold": 0.6381805981092857,
+                "mix_percentile_of_threshold": 54.285714285714285
+              },
+              {
+                "combo_token": "457",
+                "combo_channels": [
+                  4,
+                  5,
+                  7
+                ],
+                "threshold": 0.6383837533947667,
+                "mix_percentile_of_threshold": 45.654761904761905
+              }
+            ],
+            "mix_percentile_summary": {
+              "count": 4,
+              "mean": 46.44940476190476,
+              "median": 44.32738095238095,
+              "min": 42.857142857142854,
+              "max": 54.285714285714285
+            },
+            "mix_gap": 11.42857142857143,
+            "mix_percentile_values": [
+              43.0,
+              42.857142857142854,
+              54.285714285714285,
+              45.654761904761905
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "percentile": 80.0,
+      "size_rows": [
+        {
+          "group_size": 2,
+          "candidate_count": 23,
+          "selected_structure": {
+            "group_size": 2,
+            "combo_tokens": [
+              "158",
+              "156"
+            ],
+            "combo_channels": [
+              [
+                1,
+                5,
+                8
+              ],
+              [
+                1,
+                5,
+                6
+              ]
+            ],
+            "threshold_values": [
+              0.8233832667135502,
+              0.8278734762383685
+            ],
+            "threshold_min": 0.8233832667135502,
+            "threshold_max": 0.8278734762383685,
+            "threshold_span": 0.004490209524818267,
+            "per_combo": [
+              {
+                "combo_token": "158",
+                "combo_channels": [
+                  1,
+                  5,
+                  8
+                ],
+                "threshold": 0.8233832667135502,
+                "mix_percentile_of_threshold": 55.714285714285715
+              },
+              {
+                "combo_token": "156",
+                "combo_channels": [
+                  1,
+                  5,
+                  6
+                ],
+                "threshold": 0.8278734762383685,
+                "mix_percentile_of_threshold": 55.654761904761905
+              }
+            ],
+            "mix_percentile_summary": {
+              "count": 2,
+              "mean": 55.68452380952381,
+              "median": 55.68452380952381,
+              "min": 55.654761904761905,
+              "max": 55.714285714285715
+            },
+            "mix_gap": 0.0595238095238102,
+            "mix_percentile_values": [
+              55.714285714285715,
+              55.654761904761905
+            ]
+          }
+        },
+        {
+          "group_size": 3,
+          "candidate_count": 5,
+          "selected_structure": {
+            "group_size": 3,
+            "combo_tokens": [
+              "278",
+              "267",
+              "249"
+            ],
+            "combo_channels": [
+              [
+                2,
+                7,
+                8
+              ],
+              [
+                2,
+                6,
+                7
+              ],
+              [
+                2,
+                4,
+                9
+              ]
+            ],
+            "threshold_values": [
+              1.6821645537686452,
+              1.6858873667760477,
+              1.6868669146244009
+            ],
+            "threshold_min": 1.6821645537686452,
+            "threshold_max": 1.6868669146244009,
+            "threshold_span": 0.004702360855755705,
+            "per_combo": [
+              {
+                "combo_token": "278",
+                "combo_channels": [
+                  2,
+                  7,
+                  8
+                ],
+                "threshold": 1.6821645537686452,
+                "mix_percentile_of_threshold": 56.05952380952382
+              },
+              {
+                "combo_token": "267",
+                "combo_channels": [
+                  2,
+                  6,
+                  7
+                ],
+                "threshold": 1.6858873667760477,
+                "mix_percentile_of_threshold": 55.92857142857143
+              },
+              {
+                "combo_token": "249",
+                "combo_channels": [
+                  2,
+                  4,
+                  9
+                ],
+                "threshold": 1.6868669146244009,
+                "mix_percentile_of_threshold": 55.36904761904762
+              }
+            ],
+            "mix_percentile_summary": {
+              "count": 3,
+              "mean": 55.785714285714285,
+              "median": 55.92857142857143,
+              "min": 55.36904761904762,
+              "max": 56.05952380952382
+            },
+            "mix_gap": 0.6904761904761969,
+            "mix_percentile_values": [
+              56.05952380952382,
+              55.92857142857143,
+              55.36904761904762
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "task_name": "pcanet_v30_proposal",
+  "fusion_mode": "proposal",
+  "num_samples": 76,
+  "angular_stats_deg": {
+    "epcc_base": {
+      "mean": 3.1804889073889506,
+      "median": 1.767459511756897,
+      "trimean": 2.0896862000226974,
+      "best25": 0.6428095643457613,
+      "worst25": 8.061551294828716
+    },
+    "candidate": {
+      "mean": 4.873736618380797,
+      "median": 4.031022310256958,
+      "trimean": 4.08783720433712,
+      "best25": 1.9825857877731323,
+      "worst25": 9.22902646817659
+    },
+    "v30_final": {
+      "mean": 4.873736618380797,
+      "median": 4.031022310256958,
+      "trimean": 4.08783720433712,
+      "best25": 1.9825857877731323,
+      "worst25": 9.22902646817659
+    }
+  },
+  "safety_metrics": {
+    "better": 14,
+    "worse": 62,
+    "mean_final_minus_base_deg": 1.6932477119721865,
+    "max_final_minus_base_deg": 4.5788254737854
+  },
+  "epcc_worst25": {
+    "base_mean": 8.061551294828716,
+    "final_mean": 8.739349729136416,
+    "better": 8
+  },
+  "gate_stats": {
+    "risk": 0.050759371860246906,
+    "safe": 0.048751340541792546,
+    "gate": 1.0
+  }
+}

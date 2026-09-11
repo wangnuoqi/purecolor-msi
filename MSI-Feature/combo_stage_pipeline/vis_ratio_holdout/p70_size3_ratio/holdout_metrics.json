@@ -1,0 +1,8 @@
+{
+  "total_images": 561,
+  "accuracy_all": 0.8306595365418895,
+  "accuracy_pure": 0.8461538461538461,
+  "accuracy_mix": 0.5357142857142857,
+  "pure_total": 533,
+  "mix_total": 28
+}

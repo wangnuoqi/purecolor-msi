@@ -1,0 +1,17 @@
+{
+  "count_all": 1,
+  "count_pure": 1,
+  "count_mix": 0,
+  "accuracy_all": 0.0,
+  "accuracy_pure": 0.0,
+  "accuracy_mix": 0.0,
+  "mix_precision": 0.0,
+  "mix_recall": 0.0,
+  "mix_f1": 0.0,
+  "confusion_matrix": {
+    "gt_mix_pred_mix": 0,
+    "gt_mix_pred_pure": 0,
+    "gt_pure_pred_mix": 1,
+    "gt_pure_pred_pure": 0
+  }
+}

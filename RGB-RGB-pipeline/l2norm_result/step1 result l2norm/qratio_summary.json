@@ -1,0 +1,30 @@
+{
+  "pure_dir": "/mnt/d/nuoqi/Pure-Color/RGB-RGB-pipeline/data/purecolor_new_blf",
+  "mix_dir": "/mnt/d/nuoqi/Pure-Color/RGB-RGB-pipeline/data/mixcolor_new_blf",
+  "num_selected_pure_images": 50,
+  "num_selected_mix_images": 50,
+  "sample_seed": 20260609,
+  "win_h": 64,
+  "win_w": 64,
+  "stride_h": 32,
+  "stride_w": 32,
+  "metric_name": "patch_q_ratio_l2norm_normalized_rgb_projection",
+  "pure_summary": {
+    "count": 8250,
+    "mean": 1.0021523985942142,
+    "median": 1.0004478515996096,
+    "min": 1.0,
+    "max": 1.1601735843281316,
+    "p10": 1.0,
+    "p90": 1.0052431367984438
+  },
+  "mix_summary": {
+    "count": 8250,
+    "mean": 1.0084732246618884,
+    "median": 1.0025079781742392,
+    "min": 0.0,
+    "max": 1.4632076348300398,
+    "p10": 1.000027109224596,
+    "p90": 1.020909926841021
+  }
+}

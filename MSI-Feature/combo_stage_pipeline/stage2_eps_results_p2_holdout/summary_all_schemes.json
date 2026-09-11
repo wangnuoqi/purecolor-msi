@@ -1,0 +1,78 @@
+[
+  {
+    "scheme_dir": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/combo_stage_pipeline/stage2_eps_results_p2/area_shared_vote/p70/size_3",
+    "output_dir": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/combo_stage_pipeline/stage2_eps_results_p2_holdout/area_shared_vote/p70/size_3",
+    "percentile": 70.0,
+    "group_size": 3,
+    "coord_mode": "sum_ratio",
+    "image_pure_area_threshold": 0.6,
+    "min_combo_fraction": 0.6666666666666666,
+    "holdout_metrics": {
+      "total_images": 561,
+      "accuracy_all": 0.7664884135472371,
+      "accuracy_pure": 0.7729831144465291,
+      "accuracy_mix": 0.6428571428571429,
+      "pure_total": 533,
+      "mix_total": 28
+    },
+    "holdout_pure_count": 533,
+    "holdout_mix_count": 28
+  },
+  {
+    "scheme_dir": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/combo_stage_pipeline/stage2_eps_results_p2/area_shared_vote/p80/size_3",
+    "output_dir": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/combo_stage_pipeline/stage2_eps_results_p2_holdout/area_shared_vote/p80/size_3",
+    "percentile": 80.0,
+    "group_size": 3,
+    "coord_mode": "sum_ratio",
+    "image_pure_area_threshold": 0.6,
+    "min_combo_fraction": 0.6666666666666666,
+    "holdout_metrics": {
+      "total_images": 561,
+      "accuracy_all": 0.8146167557932263,
+      "accuracy_pure": 0.8255159474671669,
+      "accuracy_mix": 0.6071428571428571,
+      "pure_total": 533,
+      "mix_total": 28
+    },
+    "holdout_pure_count": 533,
+    "holdout_mix_count": 28
+  },
+  {
+    "scheme_dir": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/combo_stage_pipeline/stage2_eps_results_p2/ratio_shared_vote/p70/size_3",
+    "output_dir": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/combo_stage_pipeline/stage2_eps_results_p2_holdout/ratio_shared_vote/p70/size_3",
+    "percentile": 70.0,
+    "group_size": 3,
+    "coord_mode": "sum_ratio",
+    "image_pure_area_threshold": 0.6,
+    "min_combo_fraction": 0.6666666666666666,
+    "holdout_metrics": {
+      "total_images": 561,
+      "accuracy_all": 0.8467023172905526,
+      "accuracy_pure": 0.8630393996247655,
+      "accuracy_mix": 0.5357142857142857,
+      "pure_total": 533,
+      "mix_total": 28
+    },
+    "holdout_pure_count": 533,
+    "holdout_mix_count": 28
+  },
+  {
+    "scheme_dir": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/combo_stage_pipeline/stage2_eps_results_p2/ratio_shared_vote/p80/size_3",
+    "output_dir": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/combo_stage_pipeline/stage2_eps_results_p2_holdout/ratio_shared_vote/p80/size_3",
+    "percentile": 80.0,
+    "group_size": 3,
+    "coord_mode": "sum_ratio",
+    "image_pure_area_threshold": 0.6,
+    "min_combo_fraction": 0.6666666666666666,
+    "holdout_metrics": {
+      "total_images": 561,
+      "accuracy_all": 0.8342245989304813,
+      "accuracy_pure": 0.8480300187617261,
+      "accuracy_mix": 0.5714285714285714,
+      "pure_total": 533,
+      "mix_total": 28
+    },
+    "holdout_pure_count": 533,
+    "holdout_mix_count": 28
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "param_set_name": "accuracy_params",
+  "holdout_file_list_csv": "/mnt/d/nuoqi/Pure-Color/visualize_stage2_size3_p1_holdout_file_list.csv",
+  "pure_dir": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf",
+  "mix_dir": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf",
+  "threshold_json": "/mnt/d/nuoqi/Pure-Color/3_9_combined/RGB/step1_threshold_search_from_msi_train_csv_win64_stride32/threshold_search.json",
+  "step2_json": "/mnt/d/nuoqi/Pure-Color/3_9_combined/RGB/step2_rgbcoord_accuracy_search_from_msi_train_csv_win64_stride32/step2_rgbcoord_accuracy_search.json",
+  "metric_threshold": 1.33,
+  "dbscan_eps": 0.015,
+  "dbscan_min_samples": 6,
+  "image_pure_area_threshold": 0.6,
+  "win_h": 64,
+  "win_w": 64,
+  "stride_h": 32,
+  "stride_w": 32,
+  "csv_total_rows": 561,
+  "evaluated_count": 555,
+  "missing_count": 6,
+  "holdout_pure": {
+    "count": 529,
+    "correct": 385,
+    "accuracy": 0.7277882797731569
+  },
+  "holdout_mix": {
+    "count": 26,
+    "correct": 19,
+    "accuracy": 0.7307692307692307
+  },
+  "holdout_overall": {
+    "count": 555,
+    "correct": 404,
+    "accuracy": 0.7279279279279279
+  }
+}

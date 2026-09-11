@@ -1,0 +1,4 @@
+interface:
+  display_name: "Experiment Handoff"
+  short_description: "Capture evidence-backed ML experiment handoffs."
+  default_prompt: "Use $experiment-handoff to create an evidence-backed handoff for this experiment."

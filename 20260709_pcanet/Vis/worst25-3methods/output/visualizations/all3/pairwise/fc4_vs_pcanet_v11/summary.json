@@ -1,0 +1,16 @@
+{
+  "model_a": "fc4",
+  "model_b": "pcanet_v11",
+  "subsets": {
+    "a_only_best": [],
+    "a_only_worst": [],
+    "b_only_best": [],
+    "b_only_worst": [],
+    "best_overlap": [
+      "IMG20260106074237_1024x768_frameId_267"
+    ],
+    "worst_overlap": [
+      "IMG20260106073705_1024x768_frameId_3965"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "category": "both_correct",
+    "requested": 359,
+    "rendered": 359,
+    "skipped": 0
+  },
+  {
+    "category": "rgb_correct_msi_wrong",
+    "requested": 45,
+    "rendered": 45,
+    "skipped": 0
+  },
+  {
+    "category": "rgb_wrong_msi_correct",
+    "requested": 110,
+    "rendered": 110,
+    "skipped": 0
+  },
+  {
+    "category": "both_wrong",
+    "requested": 41,
+    "rendered": 41,
+    "skipped": 0
+  }
+]

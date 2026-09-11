@@ -1,0 +1,16 @@
+{
+  "metrics_path": "/mnt/d/nuoqi/Pure-Color/3_9_combined/step1_threshold_search_from_msi_train_csv_win64_stride32/per_image_patch_metrics.json",
+  "num_pure_patches": 8250,
+  "num_mix_patches": 8250,
+  "decision_rule": "predict pure patch when q_ratio <= threshold",
+  "search_rule": "maximize pure_keep_rate - mix_keep_rate over all training patches",
+  "threshold_min": 1.0,
+  "threshold_max": 1.5,
+  "threshold_step": 0.01,
+  "best_threshold": {
+    "threshold": 1.33,
+    "pure_keep_rate": 0.6527272727272727,
+    "mix_keep_rate": 0.3172121212121212,
+    "score": 0.3355151515151515
+  }
+}

@@ -1,0 +1,24 @@
+gt_dir: /mnt/d/nuoqi/Pure-Color/20260624_msiawb/rgb_wp
+png_dir: /mnt/d/nuoqi/Pure-Color/20260624_msiawb/rgb_input_resize16
+jpg_dir: /mnt/d/nuoqi/Pure-Color/MSI-Feature/MSI-raw/Data/jpg
+output_root: /mnt/d/nuoqi/Pure-Color/20260709_pcanet/Vis/worst25-3methodsv2+msi/output
+
+sample_txts:
+  - /mnt/d/nuoqi/Pure-Color/20260709_pcanet/Vis/worst25-3methodsv2+msi/all5.txt
+
+models:
+  - name: epcc
+    type: epcc_result_json
+    path: /mnt/d/nuoqi/Pure-Color/20260709_methods/epcc-master/epcc-master/awb_output/rgb_input_resize16&testv2/epcc#renorm#rgb_input_resize16&training#val/result.json
+  - name: fc4
+    type: epcc_result_json
+    path: /mnt/d/nuoqi/Pure-Color/20260709_methods/RACC-main/RACC-main/awb_output/rgb_input_resize16&testv2/fc4#rgb_input_resize16&training#val/result.json
+  - name: ours-v9
+    type: pcanet_sample_predictions
+    path: /mnt/d/nuoqi/Pure-Color/20260709_pcanet/awb-output/v9/pcanet_v9_norm_gpu1_e300_b32_lr0.002/hf16_ln5_lr0.002_bs32/testv2/pcanet_v9_norm_gpu1_e300_b32_lr0.002_best/sample_predictions.json
+  - name: ours_v11
+    type: pcanet_sample_predictions
+    path: /mnt/d/nuoqi/Pure-Color/20260709_pcanet/awb-output/v11/pcanet_v11/ps32_ah16_al2_hf16_ln5_lr0.002_bs32/testv2/pcanet_v11_gpu1_e300_b32_lr0.002_best/sample_predictions.json
+  - name: ours-v14
+    type: pcanet_sample_predictions
+    path: /mnt/d/nuoqi/Pure-Color/20260709_pcanet/awb-output/v14/sample_predictions.json

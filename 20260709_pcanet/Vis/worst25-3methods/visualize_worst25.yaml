@@ -1,0 +1,21 @@
+gt_dir: /mnt/d/nuoqi/Pure-Color/20260624_msiawb/rgb_wp
+png_dir: /mnt/d/nuoqi/Pure-Color/20260624_msiawb/rgb_input_png
+jpg_dir: /mnt/d/nuoqi/Pure-Color/MSI-Feature/MSI-raw/Data/jpg
+output_root: /mnt/d/nuoqi/Pure-Color/20260709_pcanet/Vis/worst25/output
+
+sample_txts:
+  - /mnt/d/nuoqi/Pure-Color/20260709_pcanet/Vis/worst25/all3.txt
+  - /mnt/d/nuoqi/Pure-Color/20260709_pcanet/Vis/worst25/epcc_rest.txt
+  - /mnt/d/nuoqi/Pure-Color/20260709_pcanet/Vis/worst25/fc4_rest.txt
+  - /mnt/d/nuoqi/Pure-Color/20260709_pcanet/Vis/worst25/pcanet_rest.txt
+
+models:
+  - name: pcanet_v11
+    type: pcanet_sample_predictions
+    path: /mnt/d/nuoqi/Pure-Color/20260709_pcanet/awb-output/v11/pcanet_v11_gpu1_e300_b32_lr0.002/ps32_ah16_al2_hf16_ln5_lr0.002_bs32/test/pcanet_v11_gpu1_e300_b32_lr0.002_best/sample_predictions.json
+  - name: epcc
+    type: epcc_result_json
+    path: /mnt/d/nuoqi/Pure-Color/20260709_methods/epcc-master/epcc-master/awb_output/rgb_input_resize16&test/epcc#fixed-epoch#rgb_input_resize16&training#val/result.json
+  - name: fc4
+    type: epcc_result_json
+    path: /mnt/d/nuoqi/Pure-Color/20260709_methods/RACC-main/RACC-main/awb_output/rgb_input_resize16&test/fc4#fixed-epoch#rgb_input_resize16&training#val/result.json

@@ -1,0 +1,47 @@
+{
+  "count_all": 600,
+  "count_mix": 300,
+  "count_pure": 300,
+  "accuracy_all": 0.7683333333333333,
+  "accuracy_mix": 0.77,
+  "accuracy_pure": 0.7666666666666667,
+  "mix_precision": 0.7674418604651163,
+  "mix_recall": 0.77,
+  "mix_f1": 0.7687188019966722,
+  "confusion_matrix": {
+    "gt_mix_pred_mix": 231,
+    "gt_mix_pred_pure": 69,
+    "gt_pure_pred_mix": 70,
+    "gt_pure_pred_pure": 230
+  },
+  "largest_union_cluster_area_ratio_stats": {
+    "all_mean": 0.5501818181818181,
+    "all_p50": 0.593939393939394,
+    "all_p95": 1.0,
+    "mix_mean": 0.3582626262626262,
+    "mix_p50": 0.28484848484848485,
+    "pure_mean": 0.74210101010101,
+    "pure_p50": 0.8666666666666667
+  },
+  "decision_threshold": 0.6,
+  "input_dir": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/data/split_v1/testinput-blf",
+  "labels_csv": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/data/split_v1/test_input/labels.csv",
+  "params": {
+    "win_h": 8,
+    "win_w": 8,
+    "stride_h": 4,
+    "stride_w": 4,
+    "brightness_low_percentile": 5.0,
+    "brightness_high_percentile": 95.0,
+    "min_valid_ratio": 0.1,
+    "min_valid_pixels": 0,
+    "dbscan_eps": 0.005,
+    "dbscan_min_samples": 2,
+    "chain_eps": 0.0045,
+    "refined_min_cluster_size": 2,
+    "component_max_diameter": 0.0,
+    "max_images": 0,
+    "random_sample": 0,
+    "sample_seed": 20260326
+  }
+}

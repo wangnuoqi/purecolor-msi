@@ -1,0 +1,46 @@
+{
+  "checkpoint_path": "models/pcanet_v20_safe_residual/pcanet_v20_safe_residual_best.pth",
+  "task_name": "pcanet_v20_safe_residual",
+  "split_txt": "/mnt/d/nuoqi/Pure-Color/20260709_pcanet/Dataset/testv2.txt",
+  "num_samples": 76,
+  "device": "cuda:0",
+  "angular_stats_deg": {
+    "epcc_base": {
+      "mean": 3.833857947862462,
+      "median": 2.424959897994995,
+      "trimean": 2.7535559311509132,
+      "best25": 0.578954520194154,
+      "worst25": 9.239067077636719
+    },
+    "v14": {
+      "mean": 10.621321905600396,
+      "median": 7.335970878601074,
+      "trimean": 8.431769236922264,
+      "best25": 2.5036453636069047,
+      "worst25": 24.704888996325042
+    },
+    "v20_final": {
+      "mean": 3.127697840529053,
+      "median": 2.2048979997634888,
+      "trimean": 2.3361515030264854,
+      "best25": 0.6079466256656145,
+      "worst25": 7.3283407562657406
+    }
+  },
+  "safety_metrics": {
+    "final_better_than_base": 44,
+    "final_equal_to_base": 0,
+    "final_worse_than_base": 32,
+    "mean_final_minus_base_deg": -0.7061601092940882,
+    "max_final_minus_base_deg": 8.777952194213867,
+    "epcc_under_5deg_count": 54,
+    "epcc_under_5deg_final_worse": 29,
+    "epcc_under_5deg_mean_final_deg": 2.040975636078252
+  },
+  "worst25_overlap": {
+    "epcc_base_and_v14": 6,
+    "epcc_base_and_v20_final": 11,
+    "v14_and_v20_final": 5,
+    "v14_worst25_final_mean_deg": 3.459586153689184
+  }
+}

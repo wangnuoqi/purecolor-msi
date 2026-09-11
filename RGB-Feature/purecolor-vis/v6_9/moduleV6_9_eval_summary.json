@@ -1,0 +1,117 @@
+{
+  "stage_name": "v6_9",
+  "description": "Start from v6_imp predictions, re-check all v6 pred-mix samples on BLF images with v9, and flip to pure when v9 predicts pure.",
+  "input_artifacts": {
+    "v6_csv": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/purecolor-vis/v6_imp/moduleV6_imp_eval_per_image.csv",
+    "v6_summary_json": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/purecolor-vis/v6_imp/moduleV6_imp_eval_summary.json",
+    "v9_input_dir": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/data/split_v1/testinput-blf"
+  },
+  "params": {
+    "v9_decision_threshold": 0.2
+  },
+  "original_metrics": {
+    "count_all": 600,
+    "count_mix": 300,
+    "count_pure": 300,
+    "accuracy_all": 0.7083333333333334,
+    "accuracy_mix": 0.8066666666666666,
+    "accuracy_pure": 0.61,
+    "mix_precision": 0.6740947075208914,
+    "mix_recall": 0.8066666666666666,
+    "mix_f1": 0.7344461305007587,
+    "confusion_matrix": {
+      "gt_mix_pred_mix": 242,
+      "gt_mix_pred_pure": 58,
+      "gt_pure_pred_mix": 117,
+      "gt_pure_pred_pure": 183
+    },
+    "union_area_ratio_stats": {
+      "all": {
+        "mean": 0.5142686631944444,
+        "p10": 0.14641927083333334,
+        "p50": 0.48942057291666663,
+        "p90": 0.9319661458333334,
+        "min": 0.0,
+        "max": 0.9986979166666666
+      },
+      "mix": {
+        "mean": 0.384873046875,
+        "p10": 0.10406901041666668,
+        "p50": 0.36051432291666663,
+        "p90": 0.7034830729166668,
+        "min": 0.0,
+        "max": 0.9514973958333334
+      },
+      "pure": {
+        "mean": 0.6436642795138889,
+        "p10": 0.1875651041666667,
+        "p50": 0.7200520833333334,
+        "p90": 0.951953125,
+        "min": 0.0,
+        "max": 0.9986979166666666
+      }
+    },
+    "decision_threshold": 0.6,
+    "decision_metric": "union_area_ratio"
+  },
+  "updated_metrics": {
+    "count_all": 600,
+    "count_mix": 300,
+    "count_pure": 300,
+    "accuracy_all": 0.7033333333333334,
+    "accuracy_mix": 0.73,
+    "accuracy_pure": 0.6766666666666666,
+    "mix_precision": 0.6930379746835443,
+    "mix_recall": 0.73,
+    "mix_f1": 0.711038961038961,
+    "confusion_matrix": {
+      "gt_mix_pred_mix": 219,
+      "gt_mix_pred_pure": 81,
+      "gt_pure_pred_mix": 97,
+      "gt_pure_pred_pure": 203
+    },
+    "union_area_ratio_stats": {
+      "all": {
+        "mean": 0.5142686631944444,
+        "p10": 0.14641927083333334,
+        "p50": 0.48942057291666663,
+        "p90": 0.9319661458333334,
+        "min": 0.0,
+        "max": 0.9986979166666666
+      },
+      "mix": {
+        "mean": 0.384873046875,
+        "p10": 0.10406901041666668,
+        "p50": 0.36051432291666663,
+        "p90": 0.7034830729166668,
+        "min": 0.0,
+        "max": 0.9514973958333334
+      },
+      "pure": {
+        "mean": 0.6436642795138889,
+        "p10": 0.1875651041666667,
+        "p50": 0.7200520833333334,
+        "p90": 0.951953125,
+        "min": 0.0,
+        "max": 0.9986979166666666
+      }
+    },
+    "decision_rule": "keep v6 prediction unless v6 predicts mix and v9 predicts pure on testinput-blf"
+  },
+  "transitions": {
+    "v6_pred_mix_count": 359,
+    "v6_pred_pure_count": 241,
+    "v9_pred_pure_within_v6_pred_mix": 43,
+    "v9_pred_mix_within_v6_pred_mix": 316,
+    "relabel_mix_to_pure": 43
+  },
+  "artifacts": {
+    "updated_per_image_csv": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/purecolor-vis/v6_9/moduleV6_9_eval_per_image.csv",
+    "summary_json": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/purecolor-vis/v6_9/moduleV6_9_eval_summary.json",
+    "summary_txt": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/purecolor-vis/v6_9/moduleV6_9_eval_summary.txt",
+    "v9_subset_csv": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/purecolor-vis/v6_9/v9_on_v6_pred_mix/moduleV9_on_v6_pred_mix_per_image.csv",
+    "v9_subset_summary_json": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/purecolor-vis/v6_9/v9_on_v6_pred_mix/moduleV9_on_v6_pred_mix_summary.json",
+    "v9_subset_mask_dir": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/purecolor-vis/v6_9/v9_on_v6_pred_mix/otsu_masks",
+    "selected_pred_mix_manifest_csv": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/purecolor-vis/v6_9/v6_pred_mix_manifest.csv"
+  }
+}

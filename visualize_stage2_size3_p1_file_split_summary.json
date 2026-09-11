@@ -1,0 +1,19 @@
+{
+  "script_logic": "visualize_stage2_size3_p1.py --mode holdout default sample_manifest logic",
+  "manifest_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/combo_stage_pipeline/search_records/p70_size3_sample_manifest.json",
+  "pure_dir": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf",
+  "mix_dir": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf",
+  "thresholdsearch_csv": "/mnt/d/nuoqi/Pure-Color/visualize_stage2_size3_p1_thresholdsearch_file_list.csv",
+  "holdout_csv": "/mnt/d/nuoqi/Pure-Color/visualize_stage2_size3_p1_holdout_file_list.csv",
+  "thresholdsearch_counts": {
+    "pure": 50,
+    "mix": 50,
+    "total": 100
+  },
+  "holdout_counts": {
+    "pure": 533,
+    "mix": 28,
+    "total": 561
+  },
+  "holdout_sorting": "sorted(root.glob(\"*.npy\")) exactly as the script logic uses for heldout paths"
+}

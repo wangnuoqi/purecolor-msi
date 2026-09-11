@@ -1,0 +1,57 @@
+{
+  "count_all": 359,
+  "count_mix": 242,
+  "count_pure": 117,
+  "accuracy_all": 0.6657381615598886,
+  "accuracy_mix": 0.9049586776859504,
+  "accuracy_pure": 0.17094017094017094,
+  "mix_precision": 0.6930379746835443,
+  "mix_recall": 0.9049586776859504,
+  "mix_f1": 0.7849462365591398,
+  "confusion_matrix": {
+    "gt_mix_pred_mix": 219,
+    "gt_mix_pred_pure": 23,
+    "gt_pure_pred_mix": 97,
+    "gt_pure_pred_pure": 20
+  },
+  "union_area_ratio_stats": {
+    "all": {
+      "mean": 0.0,
+      "p10": 0.0,
+      "p50": 0.0,
+      "p90": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "mix": {
+      "mean": 0.0,
+      "p10": 0.0,
+      "p50": 0.0,
+      "p90": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "pure": {
+      "mean": 0.0,
+      "p10": 0.0,
+      "p50": 0.0,
+      "p90": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    }
+  },
+  "decision_threshold": 0.2,
+  "decision_metric": "white_area_ratio",
+  "input_dir": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/data/split_v1/testinput-blf",
+  "count_input": 359,
+  "count_pred_pure": 43,
+  "count_pred_mix": 316,
+  "white_area_ratio_stats": {
+    "mean": 0.11429045525766017,
+    "p10": 0.029557291666666666,
+    "p50": 0.10123697916666667,
+    "p90": 0.21158854166666666,
+    "min": 0.00390625,
+    "max": 0.4521484375
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "percentile": 70.0,
+  "group_size": 3,
+  "eps_start": 0.001,
+  "eps_stop": 0.02,
+  "eps_step": 0.001,
+  "min_samples_start": 2,
+  "min_samples_stop": 6,
+  "win_h": 48,
+  "win_w": 48,
+  "stride_h": 24,
+  "stride_w": 24,
+  "coord_mode": "sum_ratio",
+  "image_pure_area_threshold": 0.6,
+  "score_metric": "pass_gap",
+  "score_tie_break_order": [
+    "pure_pass_rate",
+    "lower_mix_pass_rate",
+    "mean_gap",
+    "pure_mean_area_ratio",
+    "lower_mix_mean_area_ratio",
+    "lower_min_samples",
+    "lower_eps"
+  ],
+  "reported_metrics": [
+    "score",
+    "pure_pass_rate",
+    "mix_pass_rate",
+    "mix_reject_rate",
+    "pass_gap"
+  ]
+}

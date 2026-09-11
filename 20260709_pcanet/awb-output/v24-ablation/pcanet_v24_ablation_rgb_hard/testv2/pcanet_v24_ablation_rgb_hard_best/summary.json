@@ -1,0 +1,60 @@
+{
+  "checkpoint_path": "models/pcanet_v24_ablation_rgb_hard/pcanet_v24_ablation_rgb_hard_best.pth",
+  "official_epcc_checkpoint": "/mnt/d/nuoqi/Pure-Color/20260709_methods/epcc-master/epcc-master/checkpoints/epcc#renorm#rgb_input_resize16&training#val/best.ckpt",
+  "task_name": "pcanet_v24_ablation_rgb_hard",
+  "split_txt": "/mnt/d/nuoqi/Pure-Color/20260709_pcanet/Dataset/testv2.txt",
+  "num_samples": 76,
+  "device": "cuda:0",
+  "angular_stats_deg": {
+    "epcc_base": {
+      "mean": 3.1804889073889506,
+      "median": 1.767459511756897,
+      "trimean": 2.0896862000226974,
+      "best25": 0.6428095643457613,
+      "worst25": 8.061551294828716
+    },
+    "branch": {
+      "mean": 4.486646271849933,
+      "median": 3.2469382286071777,
+      "trimean": 3.4053553640842438,
+      "best25": 0.8553460428589269,
+      "worst25": 10.286751897711502
+    },
+    "v24_final": {
+      "mean": 2.9950963758716456,
+      "median": 1.7893877029418945,
+      "trimean": 2.0783850476145744,
+      "best25": 0.5916332814254259,
+      "worst25": 7.366155674583034
+    }
+  },
+  "safety_metrics": {
+    "final_better_than_base": 43,
+    "final_equal_to_base": 0,
+    "final_worse_than_base": 33,
+    "mean_final_minus_base_deg": -0.18539253249764442,
+    "max_final_minus_base_deg": 2.3701844215393066,
+    "base_under_5deg_count": 62,
+    "base_under_5deg_final_worse": 31,
+    "base_under_5deg_final_mean_deg": 1.771087707771409
+  },
+  "cross_worst25": {
+    "epcc_worst25_count": 19,
+    "epcc_worst25_epcc_mean_deg": 8.061551294828716,
+    "epcc_worst25_v24_mean_deg": 7.313741357702958,
+    "epcc_worst25_v24_better": 14,
+    "epcc_worst25_v24_worse": 5,
+    "v24_worst25_count": 19,
+    "v24_worst25_epcc_mean_deg": 7.851439701883416,
+    "v24_worst25_v24_mean_deg": 7.366155674583034,
+    "v24_worst25_epcc_better": 7,
+    "v24_worst25_v24_better": 12,
+    "base_worst25_and_v24_worst25_overlap": 17,
+    "v24_worst25_epcc_under_5deg": 5
+  },
+  "confidence_stats": {
+    "mean": 0.9594478873830092,
+    "min": 0.5404923558235168,
+    "max": 0.9936891794204712
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "rgb_predictions_csv": "/mnt/d/nuoqi/Pure-Color/3_9_combined/RGB/holdout_accuracy_params/rgb_holdout_predictions.csv",
+  "msi_predictions_csv": "/mnt/d/nuoqi/Pure-Color/3_9_combined/MSI/holdout_rgb_matched_p80_size3/holdout_predictions.csv",
+  "total_aligned": 555,
+  "categories": {
+    "both_correct": {
+      "label_zh": "RGB对_MSI对",
+      "total": 359,
+      "pure": 346,
+      "mix": 13
+    },
+    "rgb_correct_msi_wrong": {
+      "label_zh": "RGB对_MSI错",
+      "total": 45,
+      "pure": 39,
+      "mix": 6
+    },
+    "rgb_wrong_msi_correct": {
+      "label_zh": "RGB错_MSI对",
+      "total": 110,
+      "pure": 108,
+      "mix": 2
+    },
+    "both_wrong": {
+      "label_zh": "RGB错_MSI错",
+      "total": 41,
+      "pure": 36,
+      "mix": 5
+    }
+  }
+}

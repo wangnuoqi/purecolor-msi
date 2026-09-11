@@ -1,0 +1,22 @@
+{
+  "image_name": "mix_0184.png",
+  "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/data/split_v1/testinput-blf/mix_0184.png",
+  "gt_label": "mix",
+  "bd_mean": 0.418498230544762,
+  "metric_threshold": 1.9,
+  "hist_bd_threshold": 0.11,
+  "rg_coord": {
+    "stage1_pred": "pure",
+    "final_pred": "pure",
+    "is_correct_final": 0,
+    "hist_flipped": false,
+    "pure_area_ratio": 0.6875
+  },
+  "rgb_coord": {
+    "stage1_pred": "pure",
+    "final_pred": "pure",
+    "is_correct_final": 0,
+    "hist_flipped": false,
+    "pure_area_ratio": 0.7916666666666666
+  }
+}

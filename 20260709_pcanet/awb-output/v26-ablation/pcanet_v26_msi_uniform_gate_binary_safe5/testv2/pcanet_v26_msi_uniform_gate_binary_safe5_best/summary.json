@@ -1,0 +1,60 @@
+{
+  "checkpoint_path": "models/pcanet_v26_msi_uniform_gate_binary_safe5/pcanet_v26_msi_uniform_gate_binary_safe5_best.pth",
+  "official_epcc_checkpoint": "/mnt/d/nuoqi/Pure-Color/20260709_methods/epcc-master/epcc-master/checkpoints/epcc#renorm#rgb_input_resize16&training#val/best.ckpt",
+  "task_name": "pcanet_v26_msi_uniform_gate_binary_safe5",
+  "split_txt": "/mnt/d/nuoqi/Pure-Color/20260709_pcanet/Dataset/testv2.txt",
+  "num_samples": 76,
+  "device": "cuda:0",
+  "angular_stats_deg": {
+    "epcc_base": {
+      "mean": 3.1804889073889506,
+      "median": 1.767459511756897,
+      "trimean": 2.0896862000226974,
+      "best25": 0.6428095643457613,
+      "worst25": 8.061551294828716
+    },
+    "branch": {
+      "mean": 11.82367296438468,
+      "median": 6.722840309143067,
+      "trimean": 8.514700442552567,
+      "best25": 1.965184443875363,
+      "worst25": 29.281070408068206
+    },
+    "v26_final": {
+      "mean": 2.850686613666384,
+      "median": 1.77228581905365,
+      "trimean": 1.868227306753397,
+      "best25": 0.4849546928154795,
+      "worst25": 7.177298997577868
+    }
+  },
+  "safety_metrics": {
+    "final_better_than_base": 41,
+    "final_equal_to_base": 5,
+    "final_worse_than_base": 30,
+    "mean_final_minus_base_deg": -0.3298022931343631,
+    "max_final_minus_base_deg": 2.0211939811706543,
+    "base_under_5deg_count": 62,
+    "base_under_5deg_final_worse": 25,
+    "base_under_5deg_final_mean_deg": 1.6504143274599505
+  },
+  "cross_worst25": {
+    "epcc_worst25_count": 19,
+    "epcc_worst25_epcc_mean_deg": 8.061551294828716,
+    "epcc_worst25_v26_mean_deg": 6.992301652306004,
+    "epcc_worst25_v26_better": 13,
+    "epcc_worst25_v26_worse": 6,
+    "v26_worst25_count": 19,
+    "v26_worst25_epcc_mean_deg": 7.652044898585269,
+    "v26_worst25_v26_mean_deg": 7.177298997577868,
+    "v26_worst25_epcc_better": 7,
+    "v26_worst25_v26_better": 12,
+    "base_worst25_and_v26_worst25_overlap": 16,
+    "v26_worst25_epcc_under_5deg": 7
+  },
+  "confidence_stats": {
+    "mean": 0.17718781908881379,
+    "min": 3.631346407928504e-05,
+    "max": 0.5817658305168152
+  }
+}

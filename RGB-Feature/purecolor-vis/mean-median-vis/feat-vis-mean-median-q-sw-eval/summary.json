@@ -1,0 +1,1274 @@
+{
+  "count_all": 600,
+  "count_pure": 300,
+  "count_mix": 300,
+  "accuracy_all": 0.7416666666666667,
+  "accuracy_pure": 0.72,
+  "accuracy_mix": 0.7633333333333333,
+  "mix_precision": 0.731629392971246,
+  "mix_recall": 0.7633333333333333,
+  "mix_f1": 0.7471451876019576,
+  "confusion_matrix": {
+    "gt_mix_pred_mix": 229,
+    "gt_mix_pred_pure": 71,
+    "gt_pure_pred_mix": 84,
+    "gt_pure_pred_pure": 216
+  },
+  "pure_area_ratio_stats": {
+    "mean": 0.5827256944444443,
+    "p50": 0.5651041666666667,
+    "p95": 1.0
+  },
+  "pure_patch_ratio_stats": {
+    "mean": 0.7231717171717171,
+    "p50": 0.7454545454545455,
+    "p95": 1.0
+  },
+  "clustered_patch_ratio_stats": {
+    "mean": 0.501070707070707,
+    "p50": 0.45151515151515154,
+    "p95": 1.0
+  },
+  "failure_cases": [
+    {
+      "image_name": "mix_0008.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.6927083333333334,
+      "pure_patch_ratio": 0.696969696969697,
+      "clustered_patch_ratio": 0.5151515151515151
+    },
+    {
+      "image_name": "mix_0010.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.6875,
+      "pure_patch_ratio": 0.5151515151515151,
+      "clustered_patch_ratio": 0.49696969696969695
+    },
+    {
+      "image_name": "mix_0011.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.6510416666666666,
+      "pure_patch_ratio": 0.7272727272727273,
+      "clustered_patch_ratio": 0.5696969696969697
+    },
+    {
+      "image_name": "mix_0013.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 1.0,
+      "pure_patch_ratio": 1.0,
+      "clustered_patch_ratio": 1.0
+    },
+    {
+      "image_name": "mix_0020.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.640625,
+      "pure_patch_ratio": 0.8363636363636363,
+      "clustered_patch_ratio": 0.48484848484848486
+    },
+    {
+      "image_name": "mix_0025.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.6927083333333334,
+      "pure_patch_ratio": 0.7272727272727273,
+      "clustered_patch_ratio": 0.5818181818181818
+    },
+    {
+      "image_name": "mix_0026.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.9322916666666666,
+      "pure_patch_ratio": 0.9636363636363636,
+      "clustered_patch_ratio": 0.8606060606060606
+    },
+    {
+      "image_name": "mix_0029.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.9322916666666666,
+      "pure_patch_ratio": 0.8666666666666667,
+      "clustered_patch_ratio": 0.8181818181818182
+    },
+    {
+      "image_name": "mix_0030.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.90625,
+      "pure_patch_ratio": 0.7878787878787878,
+      "clustered_patch_ratio": 0.7878787878787878
+    },
+    {
+      "image_name": "mix_0033.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.7760416666666666,
+      "pure_patch_ratio": 0.6727272727272727,
+      "clustered_patch_ratio": 0.5878787878787879
+    },
+    {
+      "image_name": "mix_0038.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.921875,
+      "pure_patch_ratio": 0.7575757575757576,
+      "clustered_patch_ratio": 0.7454545454545455
+    },
+    {
+      "image_name": "mix_0039.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.9479166666666666,
+      "pure_patch_ratio": 0.8727272727272727,
+      "clustered_patch_ratio": 0.8303030303030303
+    },
+    {
+      "image_name": "mix_0041.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.8645833333333334,
+      "pure_patch_ratio": 0.7818181818181819,
+      "clustered_patch_ratio": 0.7757575757575758
+    },
+    {
+      "image_name": "mix_0044.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.65625,
+      "pure_patch_ratio": 0.4666666666666667,
+      "clustered_patch_ratio": 0.41818181818181815
+    },
+    {
+      "image_name": "mix_0048.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.7083333333333334,
+      "pure_patch_ratio": 0.7818181818181819,
+      "clustered_patch_ratio": 0.5575757575757576
+    },
+    {
+      "image_name": "mix_0058.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.671875,
+      "pure_patch_ratio": 0.8,
+      "clustered_patch_ratio": 0.5696969696969697
+    },
+    {
+      "image_name": "mix_0061.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.65625,
+      "pure_patch_ratio": 0.7636363636363637,
+      "clustered_patch_ratio": 0.5333333333333333
+    },
+    {
+      "image_name": "mix_0074.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.859375,
+      "pure_patch_ratio": 0.806060606060606,
+      "clustered_patch_ratio": 0.7575757575757576
+    },
+    {
+      "image_name": "mix_0075.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.8125,
+      "pure_patch_ratio": 0.6787878787878788,
+      "clustered_patch_ratio": 0.6424242424242425
+    },
+    {
+      "image_name": "mix_0084.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.65625,
+      "pure_patch_ratio": 0.703030303030303,
+      "clustered_patch_ratio": 0.5333333333333333
+    },
+    {
+      "image_name": "mix_0091.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.9739583333333334,
+      "pure_patch_ratio": 0.9454545454545454,
+      "clustered_patch_ratio": 0.9212121212121213
+    },
+    {
+      "image_name": "mix_0094.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.8541666666666666,
+      "pure_patch_ratio": 0.7818181818181819,
+      "clustered_patch_ratio": 0.7090909090909091
+    },
+    {
+      "image_name": "mix_0100.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.78125,
+      "pure_patch_ratio": 0.9090909090909091,
+      "clustered_patch_ratio": 0.6606060606060606
+    },
+    {
+      "image_name": "mix_0101.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.7083333333333334,
+      "pure_patch_ratio": 0.8666666666666667,
+      "clustered_patch_ratio": 0.6545454545454545
+    },
+    {
+      "image_name": "mix_0102.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.6927083333333334,
+      "pure_patch_ratio": 0.7696969696969697,
+      "clustered_patch_ratio": 0.6363636363636364
+    },
+    {
+      "image_name": "mix_0105.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.6666666666666666,
+      "pure_patch_ratio": 0.5575757575757576,
+      "clustered_patch_ratio": 0.48484848484848486
+    },
+    {
+      "image_name": "mix_0106.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.6354166666666666,
+      "pure_patch_ratio": 0.5575757575757576,
+      "clustered_patch_ratio": 0.40606060606060607
+    },
+    {
+      "image_name": "mix_0107.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.671875,
+      "pure_patch_ratio": 0.5393939393939394,
+      "clustered_patch_ratio": 0.5212121212121212
+    },
+    {
+      "image_name": "mix_0112.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.6354166666666666,
+      "pure_patch_ratio": 1.0,
+      "clustered_patch_ratio": 0.6060606060606061
+    },
+    {
+      "image_name": "mix_0120.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.9635416666666666,
+      "pure_patch_ratio": 0.8848484848484849,
+      "clustered_patch_ratio": 0.8545454545454545
+    },
+    {
+      "image_name": "mix_0122.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.8854166666666666,
+      "pure_patch_ratio": 0.9090909090909091,
+      "clustered_patch_ratio": 0.793939393939394
+    },
+    {
+      "image_name": "mix_0132.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.7447916666666666,
+      "pure_patch_ratio": 0.8727272727272727,
+      "clustered_patch_ratio": 0.6363636363636364
+    },
+    {
+      "image_name": "mix_0134.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.71875,
+      "pure_patch_ratio": 0.7393939393939394,
+      "clustered_patch_ratio": 0.6909090909090909
+    },
+    {
+      "image_name": "mix_0136.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.7291666666666666,
+      "pure_patch_ratio": 0.7272727272727273,
+      "clustered_patch_ratio": 0.6121212121212121
+    },
+    {
+      "image_name": "mix_0139.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.7447916666666666,
+      "pure_patch_ratio": 0.9515151515151515,
+      "clustered_patch_ratio": 0.6787878787878788
+    },
+    {
+      "image_name": "mix_0140.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.9010416666666666,
+      "pure_patch_ratio": 0.9757575757575757,
+      "clustered_patch_ratio": 0.806060606060606
+    },
+    {
+      "image_name": "mix_0146.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.78125,
+      "pure_patch_ratio": 0.9151515151515152,
+      "clustered_patch_ratio": 0.6181818181818182
+    },
+    {
+      "image_name": "mix_0149.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.9114583333333334,
+      "pure_patch_ratio": 0.8909090909090909,
+      "clustered_patch_ratio": 0.8242424242424242
+    },
+    {
+      "image_name": "mix_0155.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.6614583333333334,
+      "pure_patch_ratio": 0.8121212121212121,
+      "clustered_patch_ratio": 0.5272727272727272
+    },
+    {
+      "image_name": "mix_0160.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.7708333333333334,
+      "pure_patch_ratio": 0.6424242424242425,
+      "clustered_patch_ratio": 0.5212121212121212
+    },
+    {
+      "image_name": "mix_0166.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.875,
+      "pure_patch_ratio": 0.7151515151515152,
+      "clustered_patch_ratio": 0.6848484848484848
+    },
+    {
+      "image_name": "mix_0168.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.6510416666666666,
+      "pure_patch_ratio": 0.793939393939394,
+      "clustered_patch_ratio": 0.5212121212121212
+    },
+    {
+      "image_name": "mix_0170.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.625,
+      "pure_patch_ratio": 0.6363636363636364,
+      "clustered_patch_ratio": 0.5333333333333333
+    },
+    {
+      "image_name": "mix_0171.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.8645833333333334,
+      "pure_patch_ratio": 0.7696969696969697,
+      "clustered_patch_ratio": 0.7090909090909091
+    },
+    {
+      "image_name": "mix_0175.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.6822916666666666,
+      "pure_patch_ratio": 0.8303030303030303,
+      "clustered_patch_ratio": 0.5393939393939394
+    },
+    {
+      "image_name": "mix_0176.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.6302083333333334,
+      "pure_patch_ratio": 0.6909090909090909,
+      "clustered_patch_ratio": 0.5757575757575758
+    },
+    {
+      "image_name": "mix_0177.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.6041666666666666,
+      "pure_patch_ratio": 0.6,
+      "clustered_patch_ratio": 0.40606060606060607
+    },
+    {
+      "image_name": "mix_0184.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.9791666666666666,
+      "pure_patch_ratio": 0.9151515151515152,
+      "clustered_patch_ratio": 0.896969696969697
+    },
+    {
+      "image_name": "mix_0186.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.703125,
+      "pure_patch_ratio": 0.5454545454545454,
+      "clustered_patch_ratio": 0.5272727272727272
+    },
+    {
+      "image_name": "mix_0187.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.9947916666666666,
+      "pure_patch_ratio": 0.9878787878787879,
+      "clustered_patch_ratio": 0.9878787878787879
+    },
+    {
+      "image_name": "mix_0195.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.7864583333333334,
+      "pure_patch_ratio": 0.6606060606060606,
+      "clustered_patch_ratio": 0.6
+    },
+    {
+      "image_name": "mix_0196.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.75,
+      "pure_patch_ratio": 0.7636363636363637,
+      "clustered_patch_ratio": 0.6181818181818182
+    },
+    {
+      "image_name": "mix_0200.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.9739583333333334,
+      "pure_patch_ratio": 0.9212121212121213,
+      "clustered_patch_ratio": 0.9212121212121213
+    },
+    {
+      "image_name": "mix_0203.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.8177083333333334,
+      "pure_patch_ratio": 0.9151515151515152,
+      "clustered_patch_ratio": 0.7878787878787878
+    },
+    {
+      "image_name": "mix_0205.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.9635416666666666,
+      "pure_patch_ratio": 0.8121212121212121,
+      "clustered_patch_ratio": 0.8
+    },
+    {
+      "image_name": "mix_0207.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.8385416666666666,
+      "pure_patch_ratio": 0.6484848484848484,
+      "clustered_patch_ratio": 0.6484848484848484
+    },
+    {
+      "image_name": "mix_0211.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.7083333333333334,
+      "pure_patch_ratio": 0.5818181818181818,
+      "clustered_patch_ratio": 0.5575757575757576
+    },
+    {
+      "image_name": "mix_0212.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.9947916666666666,
+      "pure_patch_ratio": 0.9575757575757575,
+      "clustered_patch_ratio": 0.9575757575757575
+    },
+    {
+      "image_name": "mix_0215.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.7864583333333334,
+      "pure_patch_ratio": 0.6424242424242425,
+      "clustered_patch_ratio": 0.5151515151515151
+    },
+    {
+      "image_name": "mix_0219.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.8385416666666666,
+      "pure_patch_ratio": 0.7757575757575758,
+      "clustered_patch_ratio": 0.7757575757575758
+    },
+    {
+      "image_name": "mix_0222.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.8541666666666666,
+      "pure_patch_ratio": 0.9515151515151515,
+      "clustered_patch_ratio": 0.7818181818181819
+    },
+    {
+      "image_name": "mix_0223.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.6927083333333334,
+      "pure_patch_ratio": 0.6727272727272727,
+      "clustered_patch_ratio": 0.4727272727272727
+    },
+    {
+      "image_name": "mix_0232.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.8229166666666666,
+      "pure_patch_ratio": 0.696969696969697,
+      "clustered_patch_ratio": 0.6848484848484848
+    },
+    {
+      "image_name": "mix_0233.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.6979166666666666,
+      "pure_patch_ratio": 0.8303030303030303,
+      "clustered_patch_ratio": 0.5272727272727272
+    },
+    {
+      "image_name": "mix_0242.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.6458333333333334,
+      "pure_patch_ratio": 0.5575757575757576,
+      "clustered_patch_ratio": 0.45454545454545453
+    },
+    {
+      "image_name": "mix_0247.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.7447916666666666,
+      "pure_patch_ratio": 0.7090909090909091,
+      "clustered_patch_ratio": 0.6121212121212121
+    },
+    {
+      "image_name": "mix_0262.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.828125,
+      "pure_patch_ratio": 0.8181818181818182,
+      "clustered_patch_ratio": 0.6727272727272727
+    },
+    {
+      "image_name": "mix_0282.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.9479166666666666,
+      "pure_patch_ratio": 0.8424242424242424,
+      "clustered_patch_ratio": 0.8181818181818182
+    },
+    {
+      "image_name": "mix_0285.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.6510416666666666,
+      "pure_patch_ratio": 0.7090909090909091,
+      "clustered_patch_ratio": 0.38181818181818183
+    },
+    {
+      "image_name": "mix_0288.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.6666666666666666,
+      "pure_patch_ratio": 0.8787878787878788,
+      "clustered_patch_ratio": 0.5636363636363636
+    },
+    {
+      "image_name": "mix_0292.png",
+      "gt_label": "mix",
+      "pred_label": "pure",
+      "pure_area_ratio": 0.7864583333333334,
+      "pure_patch_ratio": 0.8363636363636363,
+      "clustered_patch_ratio": 0.6666666666666666
+    },
+    {
+      "image_name": "pure_0001.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.078125,
+      "pure_patch_ratio": 0.09696969696969697,
+      "clustered_patch_ratio": 0.04242424242424243
+    },
+    {
+      "image_name": "pure_0002.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.4166666666666667,
+      "pure_patch_ratio": 0.3090909090909091,
+      "clustered_patch_ratio": 0.2909090909090909
+    },
+    {
+      "image_name": "pure_0007.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.5416666666666666,
+      "pure_patch_ratio": 0.9636363636363636,
+      "clustered_patch_ratio": 0.509090909090909
+    },
+    {
+      "image_name": "pure_0011.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.5572916666666666,
+      "pure_patch_ratio": 0.6666666666666666,
+      "clustered_patch_ratio": 0.45454545454545453
+    },
+    {
+      "image_name": "pure_0018.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.16145833333333334,
+      "pure_patch_ratio": 0.7515151515151515,
+      "clustered_patch_ratio": 0.07878787878787878
+    },
+    {
+      "image_name": "pure_0024.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.4270833333333333,
+      "pure_patch_ratio": 0.23636363636363636,
+      "clustered_patch_ratio": 0.18787878787878787
+    },
+    {
+      "image_name": "pure_0030.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.3541666666666667,
+      "pure_patch_ratio": 0.5696969696969697,
+      "clustered_patch_ratio": 0.24848484848484848
+    },
+    {
+      "image_name": "pure_0031.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.546875,
+      "pure_patch_ratio": 0.7575757575757576,
+      "clustered_patch_ratio": 0.45454545454545453
+    },
+    {
+      "image_name": "pure_0032.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.5833333333333334,
+      "pure_patch_ratio": 0.7454545454545455,
+      "clustered_patch_ratio": 0.48484848484848486
+    },
+    {
+      "image_name": "pure_0036.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.1875,
+      "pure_patch_ratio": 0.7454545454545455,
+      "clustered_patch_ratio": 0.13333333333333333
+    },
+    {
+      "image_name": "pure_0042.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.5052083333333334,
+      "pure_patch_ratio": 0.37575757575757573,
+      "clustered_patch_ratio": 0.37575757575757573
+    },
+    {
+      "image_name": "pure_0044.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.4114583333333333,
+      "pure_patch_ratio": 0.4666666666666667,
+      "clustered_patch_ratio": 0.2787878787878788
+    },
+    {
+      "image_name": "pure_0045.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.25,
+      "pure_patch_ratio": 0.9878787878787879,
+      "clustered_patch_ratio": 0.14545454545454545
+    },
+    {
+      "image_name": "pure_0054.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.13541666666666666,
+      "pure_patch_ratio": 0.2,
+      "clustered_patch_ratio": 0.05454545454545454
+    },
+    {
+      "image_name": "pure_0055.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.5625,
+      "pure_patch_ratio": 0.8424242424242424,
+      "clustered_patch_ratio": 0.4
+    },
+    {
+      "image_name": "pure_0060.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.0,
+      "pure_patch_ratio": 0.012121212121212121,
+      "clustered_patch_ratio": 0.0
+    },
+    {
+      "image_name": "pure_0069.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.4739583333333333,
+      "pure_patch_ratio": 0.7212121212121212,
+      "clustered_patch_ratio": 0.2606060606060606
+    },
+    {
+      "image_name": "pure_0070.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.23958333333333334,
+      "pure_patch_ratio": 0.7212121212121212,
+      "clustered_patch_ratio": 0.07272727272727272
+    },
+    {
+      "image_name": "pure_0071.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.5260416666666666,
+      "pure_patch_ratio": 0.696969696969697,
+      "clustered_patch_ratio": 0.47878787878787876
+    },
+    {
+      "image_name": "pure_0072.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.5520833333333334,
+      "pure_patch_ratio": 0.4666666666666667,
+      "clustered_patch_ratio": 0.4
+    },
+    {
+      "image_name": "pure_0076.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.5885416666666666,
+      "pure_patch_ratio": 0.6242424242424243,
+      "clustered_patch_ratio": 0.44242424242424244
+    },
+    {
+      "image_name": "pure_0077.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.5364583333333334,
+      "pure_patch_ratio": 0.8424242424242424,
+      "clustered_patch_ratio": 0.45454545454545453
+    },
+    {
+      "image_name": "pure_0086.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.5625,
+      "pure_patch_ratio": 0.7878787878787878,
+      "clustered_patch_ratio": 0.5212121212121212
+    },
+    {
+      "image_name": "pure_0087.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.265625,
+      "pure_patch_ratio": 0.806060606060606,
+      "clustered_patch_ratio": 0.2
+    },
+    {
+      "image_name": "pure_0090.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.041666666666666664,
+      "pure_patch_ratio": 0.03636363636363636,
+      "clustered_patch_ratio": 0.012121212121212121
+    },
+    {
+      "image_name": "pure_0094.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.359375,
+      "pure_patch_ratio": 0.7696969696969697,
+      "clustered_patch_ratio": 0.2727272727272727
+    },
+    {
+      "image_name": "pure_0095.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.4947916666666667,
+      "pure_patch_ratio": 0.6484848484848484,
+      "clustered_patch_ratio": 0.46060606060606063
+    },
+    {
+      "image_name": "pure_0100.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.5572916666666666,
+      "pure_patch_ratio": 0.8787878787878788,
+      "clustered_patch_ratio": 0.5212121212121212
+    },
+    {
+      "image_name": "pure_0110.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.4635416666666667,
+      "pure_patch_ratio": 0.32727272727272727,
+      "clustered_patch_ratio": 0.2606060606060606
+    },
+    {
+      "image_name": "pure_0119.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.125,
+      "pure_patch_ratio": 0.4909090909090909,
+      "clustered_patch_ratio": 0.06060606060606061
+    },
+    {
+      "image_name": "pure_0121.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.5,
+      "pure_patch_ratio": 0.8787878787878788,
+      "clustered_patch_ratio": 0.46060606060606063
+    },
+    {
+      "image_name": "pure_0123.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.515625,
+      "pure_patch_ratio": 0.5393939393939394,
+      "clustered_patch_ratio": 0.3151515151515151
+    },
+    {
+      "image_name": "pure_0127.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.53125,
+      "pure_patch_ratio": 0.896969696969697,
+      "clustered_patch_ratio": 0.46060606060606063
+    },
+    {
+      "image_name": "pure_0132.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.3020833333333333,
+      "pure_patch_ratio": 0.7636363636363637,
+      "clustered_patch_ratio": 0.23636363636363636
+    },
+    {
+      "image_name": "pure_0134.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.4739583333333333,
+      "pure_patch_ratio": 0.48484848484848486,
+      "clustered_patch_ratio": 0.30303030303030304
+    },
+    {
+      "image_name": "pure_0138.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.515625,
+      "pure_patch_ratio": 0.7818181818181819,
+      "clustered_patch_ratio": 0.4303030303030303
+    },
+    {
+      "image_name": "pure_0139.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.5260416666666666,
+      "pure_patch_ratio": 1.0,
+      "clustered_patch_ratio": 0.42424242424242425
+    },
+    {
+      "image_name": "pure_0146.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.59375,
+      "pure_patch_ratio": 0.8727272727272727,
+      "clustered_patch_ratio": 0.5393939393939394
+    },
+    {
+      "image_name": "pure_0150.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.578125,
+      "pure_patch_ratio": 0.9212121212121213,
+      "clustered_patch_ratio": 0.5333333333333333
+    },
+    {
+      "image_name": "pure_0151.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.5833333333333334,
+      "pure_patch_ratio": 0.5757575757575758,
+      "clustered_patch_ratio": 0.3878787878787879
+    },
+    {
+      "image_name": "pure_0154.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.2552083333333333,
+      "pure_patch_ratio": 0.6545454545454545,
+      "clustered_patch_ratio": 0.1393939393939394
+    },
+    {
+      "image_name": "pure_0156.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.4166666666666667,
+      "pure_patch_ratio": 0.9757575757575757,
+      "clustered_patch_ratio": 0.3515151515151515
+    },
+    {
+      "image_name": "pure_0157.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.3697916666666667,
+      "pure_patch_ratio": 0.24848484848484848,
+      "clustered_patch_ratio": 0.20606060606060606
+    },
+    {
+      "image_name": "pure_0160.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.3958333333333333,
+      "pure_patch_ratio": 0.5393939393939394,
+      "clustered_patch_ratio": 0.2606060606060606
+    },
+    {
+      "image_name": "pure_0166.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.3333333333333333,
+      "pure_patch_ratio": 0.8303030303030303,
+      "clustered_patch_ratio": 0.18181818181818182
+    },
+    {
+      "image_name": "pure_0168.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.453125,
+      "pure_patch_ratio": 0.5515151515151515,
+      "clustered_patch_ratio": 0.34545454545454546
+    },
+    {
+      "image_name": "pure_0170.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.421875,
+      "pure_patch_ratio": 0.8484848484848485,
+      "clustered_patch_ratio": 0.2909090909090909
+    },
+    {
+      "image_name": "pure_0172.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.125,
+      "pure_patch_ratio": 0.2545454545454545,
+      "clustered_patch_ratio": 0.06060606060606061
+    },
+    {
+      "image_name": "pure_0176.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.2604166666666667,
+      "pure_patch_ratio": 0.4666666666666667,
+      "clustered_patch_ratio": 0.12727272727272726
+    },
+    {
+      "image_name": "pure_0177.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.13541666666666666,
+      "pure_patch_ratio": 0.24848484848484848,
+      "clustered_patch_ratio": 0.07272727272727272
+    },
+    {
+      "image_name": "pure_0181.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.3125,
+      "pure_patch_ratio": 0.5212121212121212,
+      "clustered_patch_ratio": 0.20606060606060606
+    },
+    {
+      "image_name": "pure_0184.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.2708333333333333,
+      "pure_patch_ratio": 0.4,
+      "clustered_patch_ratio": 0.18181818181818182
+    },
+    {
+      "image_name": "pure_0187.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.15625,
+      "pure_patch_ratio": 0.07272727272727272,
+      "clustered_patch_ratio": 0.07272727272727272
+    },
+    {
+      "image_name": "pure_0191.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.265625,
+      "pure_patch_ratio": 0.5515151515151515,
+      "clustered_patch_ratio": 0.20606060606060606
+    },
+    {
+      "image_name": "pure_0193.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.1875,
+      "pure_patch_ratio": 0.6787878787878788,
+      "clustered_patch_ratio": 0.14545454545454545
+    },
+    {
+      "image_name": "pure_0195.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.359375,
+      "pure_patch_ratio": 0.38181818181818183,
+      "clustered_patch_ratio": 0.22424242424242424
+    },
+    {
+      "image_name": "pure_0196.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.3072916666666667,
+      "pure_patch_ratio": 0.47878787878787876,
+      "clustered_patch_ratio": 0.1696969696969697
+    },
+    {
+      "image_name": "pure_0202.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.4947916666666667,
+      "pure_patch_ratio": 0.5454545454545454,
+      "clustered_patch_ratio": 0.4484848484848485
+    },
+    {
+      "image_name": "pure_0204.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.5625,
+      "pure_patch_ratio": 0.593939393939394,
+      "clustered_patch_ratio": 0.3878787878787879
+    },
+    {
+      "image_name": "pure_0209.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.24479166666666666,
+      "pure_patch_ratio": 0.4303030303030303,
+      "clustered_patch_ratio": 0.10909090909090909
+    },
+    {
+      "image_name": "pure_0210.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.359375,
+      "pure_patch_ratio": 0.6303030303030303,
+      "clustered_patch_ratio": 0.2545454545454545
+    },
+    {
+      "image_name": "pure_0211.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.109375,
+      "pure_patch_ratio": 0.6727272727272727,
+      "clustered_patch_ratio": 0.05454545454545454
+    },
+    {
+      "image_name": "pure_0216.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.4479166666666667,
+      "pure_patch_ratio": 0.26666666666666666,
+      "clustered_patch_ratio": 0.26666666666666666
+    },
+    {
+      "image_name": "pure_0226.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.13541666666666666,
+      "pure_patch_ratio": 0.48484848484848486,
+      "clustered_patch_ratio": 0.04242424242424243
+    },
+    {
+      "image_name": "pure_0228.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.5572916666666666,
+      "pure_patch_ratio": 0.696969696969697,
+      "clustered_patch_ratio": 0.5272727272727272
+    },
+    {
+      "image_name": "pure_0231.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.3177083333333333,
+      "pure_patch_ratio": 0.5818181818181818,
+      "clustered_patch_ratio": 0.18181818181818182
+    },
+    {
+      "image_name": "pure_0232.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.4010416666666667,
+      "pure_patch_ratio": 0.6666666666666666,
+      "clustered_patch_ratio": 0.3393939393939394
+    },
+    {
+      "image_name": "pure_0237.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.4791666666666667,
+      "pure_patch_ratio": 0.43636363636363634,
+      "clustered_patch_ratio": 0.2787878787878788
+    },
+    {
+      "image_name": "pure_0239.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.15104166666666666,
+      "pure_patch_ratio": 0.37575757575757573,
+      "clustered_patch_ratio": 0.06666666666666667
+    },
+    {
+      "image_name": "pure_0240.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.578125,
+      "pure_patch_ratio": 0.8606060606060606,
+      "clustered_patch_ratio": 0.40606060606060607
+    },
+    {
+      "image_name": "pure_0241.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.4322916666666667,
+      "pure_patch_ratio": 0.7212121212121212,
+      "clustered_patch_ratio": 0.36363636363636365
+    },
+    {
+      "image_name": "pure_0243.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.07291666666666667,
+      "pure_patch_ratio": 0.3393939393939394,
+      "clustered_patch_ratio": 0.04242424242424243
+    },
+    {
+      "image_name": "pure_0246.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.2708333333333333,
+      "pure_patch_ratio": 0.7090909090909091,
+      "clustered_patch_ratio": 0.10909090909090909
+    },
+    {
+      "image_name": "pure_0250.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.4895833333333333,
+      "pure_patch_ratio": 0.5878787878787879,
+      "clustered_patch_ratio": 0.4
+    },
+    {
+      "image_name": "pure_0253.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.5677083333333334,
+      "pure_patch_ratio": 0.5575757575757576,
+      "clustered_patch_ratio": 0.40606060606060607
+    },
+    {
+      "image_name": "pure_0258.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.5833333333333334,
+      "pure_patch_ratio": 0.7818181818181819,
+      "clustered_patch_ratio": 0.46060606060606063
+    },
+    {
+      "image_name": "pure_0262.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.515625,
+      "pure_patch_ratio": 0.9212121212121213,
+      "clustered_patch_ratio": 0.46060606060606063
+    },
+    {
+      "image_name": "pure_0266.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.3489583333333333,
+      "pure_patch_ratio": 0.6060606060606061,
+      "clustered_patch_ratio": 0.24242424242424243
+    },
+    {
+      "image_name": "pure_0282.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.5208333333333334,
+      "pure_patch_ratio": 0.6606060606060606,
+      "clustered_patch_ratio": 0.36363636363636365
+    },
+    {
+      "image_name": "pure_0284.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.2760416666666667,
+      "pure_patch_ratio": 0.26666666666666666,
+      "clustered_patch_ratio": 0.14545454545454545
+    },
+    {
+      "image_name": "pure_0286.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.23958333333333334,
+      "pure_patch_ratio": 0.5151515151515151,
+      "clustered_patch_ratio": 0.15757575757575756
+    },
+    {
+      "image_name": "pure_0287.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.03125,
+      "pure_patch_ratio": 0.05454545454545454,
+      "clustered_patch_ratio": 0.012121212121212121
+    },
+    {
+      "image_name": "pure_0299.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.4947916666666667,
+      "pure_patch_ratio": 0.6848484848484848,
+      "clustered_patch_ratio": 0.26666666666666666
+    },
+    {
+      "image_name": "pure_0300.png",
+      "gt_label": "pure",
+      "pred_label": "mix",
+      "pure_area_ratio": 0.359375,
+      "pure_patch_ratio": 0.48484848484848486,
+      "clustered_patch_ratio": 0.24242424242424243
+    }
+  ]
+}

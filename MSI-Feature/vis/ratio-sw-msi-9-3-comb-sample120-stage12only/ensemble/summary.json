@@ -1,0 +1,2282 @@
+[
+  {
+    "image_name": "IMG20260101054907_1024x768_frameId_1575.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101054907_1024x768_frameId_1575.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 0,
+    "mix_votes": 6,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260101054956_1024x768_frameId_3015.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101054956_1024x768_frameId_3015.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 0,
+    "mix_votes": 6,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260101055226_1024x768_frameId_2511.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101055226_1024x768_frameId_2511.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 0,
+    "mix_votes": 6,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260101055257_1024x768_frameId_3397.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055257_1024x768_frameId_3397.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260101055308_1024x768_frameId_3703.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055308_1024x768_frameId_3703.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260101055356_1024x768_frameId_4981.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101055356_1024x768_frameId_4981.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 2,
+    "mix_votes": 4,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "pure",
+      "789": "mix",
+      "147": "pure",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260101055432_1024x768_frameId_6002.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055432_1024x768_frameId_6002.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260101055547_1024x768_frameId_8240.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101055547_1024x768_frameId_8240.npy",
+    "label": "mix",
+    "pred_label_final": "pure",
+    "is_correct_final": 0,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260101055607_1024x768_frameId_8836.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101055607_1024x768_frameId_8836.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 1,
+    "mix_votes": 5,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "pure",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260101055641_1024x768_frameId_9838.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055641_1024x768_frameId_9838.npy",
+    "label": "pure",
+    "pred_label_final": "mix",
+    "is_correct_final": 0,
+    "pure_votes": 0,
+    "mix_votes": 6,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260101060017_1024x768_frameId_16048.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101060017_1024x768_frameId_16048.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260101060110_1024x768_frameId_17388.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101060110_1024x768_frameId_17388.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 0,
+    "mix_votes": 6,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260101060215_1024x768_frameId_19259.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101060215_1024x768_frameId_19259.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260101060233_1024x768_frameId_19822.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101060233_1024x768_frameId_19822.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 2,
+    "mix_votes": 4,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "pure",
+      "789": "pure",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260101063547_1024x768_frameId_276.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101063547_1024x768_frameId_276.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 3,
+    "mix_votes": 3,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260101063808_1024x768_frameId_330.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101063808_1024x768_frameId_330.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 0,
+    "mix_votes": 6,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260101063900_1024x768_frameId_1889.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101063900_1024x768_frameId_1889.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 1,
+    "mix_votes": 5,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "pure",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260101064819_1024x768_frameId_781.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101064819_1024x768_frameId_781.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 0,
+    "mix_votes": 6,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260101083843_1024x768_frameId_2358.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101083843_1024x768_frameId_2358.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 0,
+    "mix_votes": 6,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260101084031_1024x768_frameId_1869.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101084031_1024x768_frameId_1869.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 0,
+    "mix_votes": 6,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260101084340_1024x768_frameId_1211.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101084340_1024x768_frameId_1211.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260101213426_1024x768_frameId_1782.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101213426_1024x768_frameId_1782.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 0,
+    "mix_votes": 6,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260101213624_1024x768_frameId_5317.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101213624_1024x768_frameId_5317.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260101213643_1024x768_frameId_5889.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101213643_1024x768_frameId_5889.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 2,
+    "mix_votes": 4,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "pure",
+      "147": "mix",
+      "258": "mix",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260101213801_1024x768_frameId_7932.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101213801_1024x768_frameId_7932.npy",
+    "label": "mix",
+    "pred_label_final": "pure",
+    "is_correct_final": 0,
+    "pure_votes": 5,
+    "mix_votes": 1,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "mix",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260101225619_1024x768_frameId_400.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101225619_1024x768_frameId_400.npy",
+    "label": "mix",
+    "pred_label_final": "pure",
+    "is_correct_final": 0,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260101225926_1024x768_frameId_382.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101225926_1024x768_frameId_382.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 0,
+    "mix_votes": 6,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260101230644_1024x768_frameId_3069.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101230644_1024x768_frameId_3069.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 3,
+    "mix_votes": 3,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "pure",
+      "789": "pure",
+      "147": "mix",
+      "258": "mix",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260101230735_1024x768_frameId_4597.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101230735_1024x768_frameId_4597.npy",
+    "label": "mix",
+    "pred_label_final": "pure",
+    "is_correct_final": 0,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260101230820_1024x768_frameId_5954.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101230820_1024x768_frameId_5954.npy",
+    "label": "pure",
+    "pred_label_final": "mix",
+    "is_correct_final": 0,
+    "pure_votes": 0,
+    "mix_votes": 6,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260101231339_1024x768_frameId_15536.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101231339_1024x768_frameId_15536.npy",
+    "label": "mix",
+    "pred_label_final": "pure",
+    "is_correct_final": 0,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260101231355_1024x768_frameId_16031.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101231355_1024x768_frameId_16031.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 5,
+    "mix_votes": 1,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260101231537_1024x768_frameId_19074.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101231537_1024x768_frameId_19074.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260101231848_1024x768_frameId_24796.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101231848_1024x768_frameId_24796.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 0,
+    "mix_votes": 6,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260101231906_1024x768_frameId_25327.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101231906_1024x768_frameId_25327.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 2,
+    "mix_votes": 4,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260101232520_1024x768_frameId_6365.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101232520_1024x768_frameId_6365.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 3,
+    "mix_votes": 3,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260101232726_1024x768_frameId_10163.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101232726_1024x768_frameId_10163.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 5,
+    "mix_votes": 1,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "mix",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260101233227_1024x768_frameId_1459.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101233227_1024x768_frameId_1459.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 0,
+    "mix_votes": 6,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260101233742_1024x768_frameId_1106.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101233742_1024x768_frameId_1106.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 3,
+    "mix_votes": 3,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260102012038_1024x768_frameId_452.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260102012038_1024x768_frameId_452.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 4,
+    "mix_votes": 2,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "mix",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102012058_1024x768_frameId_1031.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102012058_1024x768_frameId_1031.npy",
+    "label": "mix",
+    "pred_label_final": "pure",
+    "is_correct_final": 0,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102012332_1024x768_frameId_1528.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260102012332_1024x768_frameId_1528.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102012559_1024x768_frameId_680.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102012559_1024x768_frameId_680.npy",
+    "label": "mix",
+    "pred_label_final": "pure",
+    "is_correct_final": 0,
+    "pure_votes": 5,
+    "mix_votes": 1,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "mix",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102012613_1024x768_frameId_1099.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102012613_1024x768_frameId_1099.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 2,
+    "mix_votes": 4,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "pure",
+      "147": "mix",
+      "258": "mix",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102012648_1024x768_frameId_2147.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102012648_1024x768_frameId_2147.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 3,
+    "mix_votes": 3,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "mix",
+      "789": "pure",
+      "147": "mix",
+      "258": "mix",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102012922_1024x768_frameId_1152.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260102012922_1024x768_frameId_1152.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 4,
+    "mix_votes": 2,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "mix",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102012940_1024x768_frameId_1675.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102012940_1024x768_frameId_1675.npy",
+    "label": "mix",
+    "pred_label_final": "pure",
+    "is_correct_final": 0,
+    "pure_votes": 5,
+    "mix_votes": 1,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "mix",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102013326_1024x768_frameId_827.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102013326_1024x768_frameId_827.npy",
+    "label": "mix",
+    "pred_label_final": "pure",
+    "is_correct_final": 0,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102013416_1024x768_frameId_278.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102013416_1024x768_frameId_278.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 0,
+    "mix_votes": 6,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260102013606_1024x768_frameId_665.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102013606_1024x768_frameId_665.npy",
+    "label": "mix",
+    "pred_label_final": "pure",
+    "is_correct_final": 0,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102013616_1024x768_frameId_968.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260102013616_1024x768_frameId_968.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102024331_1024x768_frameId_2120.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260102024331_1024x768_frameId_2120.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102024543_1024x768_frameId_6124.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260102024543_1024x768_frameId_6124.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102024722_1024x768_frameId_9071.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260102024722_1024x768_frameId_9071.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102024923_1024x768_frameId_445.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102024923_1024x768_frameId_445.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 0,
+    "mix_votes": 6,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260102025225_1024x768_frameId_394.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102025225_1024x768_frameId_394.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 3,
+    "mix_votes": 3,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260102030339_1024x768_frameId_2766.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260102030339_1024x768_frameId_2766.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102030605_1024x768_frameId_2314.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102030605_1024x768_frameId_2314.npy",
+    "label": "mix",
+    "pred_label_final": "pure",
+    "is_correct_final": 0,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102033207_1024x768_frameId_1011.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260102033207_1024x768_frameId_1011.npy",
+    "label": "pure",
+    "pred_label_final": "mix",
+    "is_correct_final": 0,
+    "pure_votes": 2,
+    "mix_votes": 4,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "pure",
+      "147": "mix",
+      "258": "mix",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102033345_1024x768_frameId_3936.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102033345_1024x768_frameId_3936.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 0,
+    "mix_votes": 6,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260102034457_1024x768_frameId_4346.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102034457_1024x768_frameId_4346.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 2,
+    "mix_votes": 4,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "pure",
+      "147": "pure",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260102050018_1024x768_frameId_2228.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102050018_1024x768_frameId_2228.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 1,
+    "mix_votes": 5,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "pure",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260102050029_1024x768_frameId_2556.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102050029_1024x768_frameId_2556.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 3,
+    "mix_votes": 3,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260102050842_1024x768_frameId_304.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102050842_1024x768_frameId_304.npy",
+    "label": "mix",
+    "pred_label_final": "pure",
+    "is_correct_final": 0,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102051059_1024x768_frameId_331.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102051059_1024x768_frameId_331.npy",
+    "label": "mix",
+    "pred_label_final": "pure",
+    "is_correct_final": 0,
+    "pure_votes": 5,
+    "mix_votes": 1,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "mix",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102074200_1024x768_frameId_479.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260102074200_1024x768_frameId_479.npy",
+    "label": "pure",
+    "pred_label_final": "mix",
+    "is_correct_final": 0,
+    "pure_votes": 2,
+    "mix_votes": 4,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "pure",
+      "789": "mix",
+      "147": "pure",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260102074211_1024x768_frameId_814.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260102074211_1024x768_frameId_814.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102074221_1024x768_frameId_1119.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260102074221_1024x768_frameId_1119.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102074553_1024x768_frameId_7036.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260102074553_1024x768_frameId_7036.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102074731_1024x768_frameId_9952.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260102074731_1024x768_frameId_9952.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102074742_1024x768_frameId_10287.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260102074742_1024x768_frameId_10287.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102074927_1024x768_frameId_13404.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260102074927_1024x768_frameId_13404.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 5,
+    "mix_votes": 1,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102075107_1024x768_frameId_16221.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260102075107_1024x768_frameId_16221.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102075311_1024x768_frameId_19804.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102075311_1024x768_frameId_19804.npy",
+    "label": "mix",
+    "pred_label_final": "pure",
+    "is_correct_final": 0,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102075340_1024x768_frameId_20675.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102075340_1024x768_frameId_20675.npy",
+    "label": "mix",
+    "pred_label_final": "pure",
+    "is_correct_final": 0,
+    "pure_votes": 4,
+    "mix_votes": 2,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "mix",
+      "147": "pure",
+      "258": "mix",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102075520_1024x768_frameId_22997.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260102075520_1024x768_frameId_22997.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102080001_1024x768_frameId_30857.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102080001_1024x768_frameId_30857.npy",
+    "label": "mix",
+    "pred_label_final": "pure",
+    "is_correct_final": 0,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102080056_1024x768_frameId_32216.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102080056_1024x768_frameId_32216.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 0,
+    "mix_votes": 6,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260102080142_1024x768_frameId_33580.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102080142_1024x768_frameId_33580.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 0,
+    "mix_votes": 6,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260102080237_1024x768_frameId_35208.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102080237_1024x768_frameId_35208.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 0,
+    "mix_votes": 6,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260102112820_1024x768_frameId_4731.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260102112820_1024x768_frameId_4731.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102113058_1024x768_frameId_8297.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260102113058_1024x768_frameId_8297.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260102113601_1024x768_frameId_4948.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102113601_1024x768_frameId_4948.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 1,
+    "mix_votes": 5,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "pure",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260103093203_1024x768_frameId_2161.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260103093203_1024x768_frameId_2161.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 5,
+    "mix_votes": 1,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260103093355_1024x768_frameId_2998.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260103093355_1024x768_frameId_2998.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260103093603_1024x768_frameId_6818.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260103093603_1024x768_frameId_6818.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 5,
+    "mix_votes": 1,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "mix",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260103093848_1024x768_frameId_11288.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260103093848_1024x768_frameId_11288.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260103201459_1024x768_frameId_7061.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260103201459_1024x768_frameId_7061.npy",
+    "label": "mix",
+    "pred_label_final": "pure",
+    "is_correct_final": 0,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260106073756_1024x768_frameId_5470.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260106073756_1024x768_frameId_5470.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 0,
+    "mix_votes": 6,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260106073830_1024x768_frameId_6527.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260106073830_1024x768_frameId_6527.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 0,
+    "mix_votes": 6,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260106073909_1024x768_frameId_7634.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260106073909_1024x768_frameId_7634.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260106074034_1024x768_frameId_10098.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260106074034_1024x768_frameId_10098.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260106074351_1024x768_frameId_2329.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260106074351_1024x768_frameId_2329.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260106074432_1024x768_frameId_3415.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260106074432_1024x768_frameId_3415.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260106074554_1024x768_frameId_5134.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260106074554_1024x768_frameId_5134.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260106074850_1024x768_frameId_603.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260106074850_1024x768_frameId_603.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260107231529_1024x768_frameId_1334.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260107231529_1024x768_frameId_1334.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260107233251_1024x768_frameId_2763.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260107233251_1024x768_frameId_2763.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 0,
+    "mix_votes": 6,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260111021857_1024x768_frameId_2384.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260111021857_1024x768_frameId_2384.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260111022008_1024x768_frameId_4473.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260111022008_1024x768_frameId_4473.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260111022151_1024x768_frameId_7553.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260111022151_1024x768_frameId_7553.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260111022238_1024x768_frameId_8940.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260111022238_1024x768_frameId_8940.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260111022600_1024x768_frameId_14974.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260111022600_1024x768_frameId_14974.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260111024014_1024x768_frameId_1109.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260111024014_1024x768_frameId_1109.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260111055004_1024x768_frameId_8302.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260111055004_1024x768_frameId_8302.npy",
+    "label": "mix",
+    "pred_label_final": "pure",
+    "is_correct_final": 0,
+    "pure_votes": 4,
+    "mix_votes": 2,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "mix",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260111055130_1024x768_frameId_10888.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260111055130_1024x768_frameId_10888.npy",
+    "label": "mix",
+    "pred_label_final": "pure",
+    "is_correct_final": 0,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260111075900_1024x768_frameId_6347.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260111075900_1024x768_frameId_6347.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260114230356_1024x768_frameId_463.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260114230356_1024x768_frameId_463.npy",
+    "label": "mix",
+    "pred_label_final": "mix",
+    "is_correct_final": 1,
+    "pure_votes": 0,
+    "mix_votes": 6,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "mix",
+      "789": "mix",
+      "147": "mix",
+      "258": "mix",
+      "369": "mix"
+    }
+  },
+  {
+    "image_name": "IMG20260114230924_1024x768_frameId_1330.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260114230924_1024x768_frameId_1330.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260122031946_1024x768_frameId_1465.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260122031946_1024x768_frameId_1465.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260122032053_1024x768_frameId_246.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260122032053_1024x768_frameId_246.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260122032743_1024x768_frameId_12579.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260122032743_1024x768_frameId_12579.npy",
+    "label": "mix",
+    "pred_label_final": "pure",
+    "is_correct_final": 0,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260126212202_1024x768_frameId_1764.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260126212202_1024x768_frameId_1764.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260127074723_1024x768_frameId_7393.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260127074723_1024x768_frameId_7393.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260130045511_1024x768_frameId_579.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260130045511_1024x768_frameId_579.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260130045531_1024x768_frameId_1192.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260130045531_1024x768_frameId_1192.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260130045752_1024x768_frameId_5424.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260130045752_1024x768_frameId_5424.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260130045828_1024x768_frameId_6507.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260130045828_1024x768_frameId_6507.npy",
+    "label": "mix",
+    "pred_label_final": "pure",
+    "is_correct_final": 0,
+    "pure_votes": 4,
+    "mix_votes": 2,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "mix",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260130050132_1024x768_frameId_460.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260130050132_1024x768_frameId_460.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 6,
+    "mix_votes": 0,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "pure",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  },
+  {
+    "image_name": "IMG20260202181614_1024x768_frameId_795.npy",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260202181614_1024x768_frameId_795.npy",
+    "label": "pure",
+    "pred_label_final": "pure",
+    "is_correct_final": 1,
+    "pure_votes": 5,
+    "mix_votes": 1,
+    "vote_threshold": 3,
+    "available_combo_count": 6,
+    "combo_predictions": {
+      "123": "mix",
+      "456": "pure",
+      "789": "pure",
+      "147": "pure",
+      "258": "pure",
+      "369": "pure"
+    }
+  }
+]

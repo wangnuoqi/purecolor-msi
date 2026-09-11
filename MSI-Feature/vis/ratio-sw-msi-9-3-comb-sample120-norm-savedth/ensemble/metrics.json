@@ -1,0 +1,36 @@
+{
+  "combo_tokens": [
+    "123",
+    "456",
+    "789",
+    "147",
+    "258",
+    "369"
+  ],
+  "majority_rule": "at_least_3_same_combo_predictions",
+  "summary": {
+    "total_images": 120,
+    "accuracy_all": 0.575,
+    "accuracy_pure": 0.7,
+    "accuracy_mix": 0.45,
+    "mix_precision": 0.6,
+    "mix_recall": 0.45,
+    "mix_f1": 0.5142857142857143,
+    "confusion_matrix": {
+      "labels": [
+        "pure",
+        "mix"
+      ],
+      "rows_gt_cols_pred": [
+        [
+          42,
+          18
+        ],
+        [
+          33,
+          27
+        ]
+      ]
+    }
+  }
+}

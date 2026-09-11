@@ -1,0 +1,225 @@
+{
+  "input_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/try2-l2norm-thsearch/percentile_rank_results/pure_p50_p90_percentile_rank_summary.json",
+  "percentile": 80.0,
+  "group_size": 3,
+  "threshold_groups": [
+    {
+      "group_size": 3,
+      "combo_tokens": [
+        "356",
+        "457",
+        "467"
+      ],
+      "combo_channels": [
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          7
+        ],
+        [
+          4,
+          6,
+          7
+        ]
+      ],
+      "threshold_values": [
+        0.8484481110533396,
+        0.8494667315735335,
+        0.8508164816411073
+      ],
+      "threshold_min": 0.8484481110533396,
+      "threshold_max": 0.8508164816411073,
+      "threshold_span": 0.002368370587767732
+    },
+    {
+      "group_size": 3,
+      "combo_tokens": [
+        "235",
+        "256",
+        "248"
+      ],
+      "combo_channels": [
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          2,
+          4,
+          8
+        ]
+      ],
+      "threshold_values": [
+        1.7061000798857342,
+        1.7073742464355444,
+        1.7097504608252594
+      ],
+      "threshold_min": 1.7061000798857342,
+      "threshold_max": 1.7097504608252594,
+      "threshold_span": 0.0036503809395251885
+    },
+    {
+      "group_size": 3,
+      "combo_tokens": [
+        "124",
+        "139",
+        "268"
+      ],
+      "combo_channels": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          9
+        ],
+        [
+          2,
+          6,
+          8
+        ]
+      ],
+      "threshold_values": [
+        1.5896023389938152,
+        1.5918715161440244,
+        1.5935496020734008
+      ],
+      "threshold_min": 1.5896023389938152,
+      "threshold_max": 1.5935496020734008,
+      "threshold_span": 0.0039472630795855945
+    },
+    {
+      "group_size": 3,
+      "combo_tokens": [
+        "278",
+        "267",
+        "249"
+      ],
+      "combo_channels": [
+        [
+          2,
+          7,
+          8
+        ],
+        [
+          2,
+          6,
+          7
+        ],
+        [
+          2,
+          4,
+          9
+        ]
+      ],
+      "threshold_values": [
+        1.6821645537686452,
+        1.6858873667760477,
+        1.6868669146244009
+      ],
+      "threshold_min": 1.6821645537686452,
+      "threshold_max": 1.6868669146244009,
+      "threshold_span": 0.004702360855755705
+    }
+  ],
+  "point_rows": [
+    {
+      "group_index": 0,
+      "combo_token": "356",
+      "threshold": 0.8484481110533396,
+      "mix_percentile": 48.45238095238095,
+      "mix_gap": 0.0
+    },
+    {
+      "group_index": 0,
+      "combo_token": "457",
+      "threshold": 0.8494667315735335,
+      "mix_percentile": 57.714285714285715,
+      "mix_gap": 9.261904761904766
+    },
+    {
+      "group_index": 0,
+      "combo_token": "467",
+      "threshold": 0.8508164816411073,
+      "mix_percentile": 65.86904761904762,
+      "mix_gap": 17.41666666666667
+    },
+    {
+      "group_index": 1,
+      "combo_token": "235",
+      "threshold": 1.7061000798857342,
+      "mix_percentile": 51.61904761904762,
+      "mix_gap": 0.0
+    },
+    {
+      "group_index": 1,
+      "combo_token": "256",
+      "threshold": 1.7073742464355444,
+      "mix_percentile": 54.892857142857146,
+      "mix_gap": 3.2738095238095255
+    },
+    {
+      "group_index": 1,
+      "combo_token": "248",
+      "threshold": 1.7097504608252594,
+      "mix_percentile": 57.03571428571429,
+      "mix_gap": 5.416666666666671
+    },
+    {
+      "group_index": 2,
+      "combo_token": "124",
+      "threshold": 1.5896023389938152,
+      "mix_percentile": 55.58333333333333,
+      "mix_gap": 0.0
+    },
+    {
+      "group_index": 2,
+      "combo_token": "139",
+      "threshold": 1.5918715161440244,
+      "mix_percentile": 61.035714285714285,
+      "mix_gap": 5.452380952380956
+    },
+    {
+      "group_index": 2,
+      "combo_token": "268",
+      "threshold": 1.5935496020734008,
+      "mix_percentile": 56.17857142857143,
+      "mix_gap": 0.595238095238102
+    },
+    {
+      "group_index": 3,
+      "combo_token": "278",
+      "threshold": 1.6821645537686452,
+      "mix_percentile": 56.05952380952382,
+      "mix_gap": 0.6904761904761969
+    },
+    {
+      "group_index": 3,
+      "combo_token": "267",
+      "threshold": 1.6858873667760477,
+      "mix_percentile": 55.92857142857143,
+      "mix_gap": 0.5595238095238102
+    },
+    {
+      "group_index": 3,
+      "combo_token": "249",
+      "threshold": 1.6868669146244009,
+      "mix_percentile": 55.36904761904762,
+      "mix_gap": 0.0
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "pure_dir": "/mnt/d/nuoqi/Pure-Color/RGB-RGB-pipeline/data/purecolor_new_blf",
+  "mix_dir": "/mnt/d/nuoqi/Pure-Color/RGB-RGB-pipeline/data/mixcolor_new_blf",
+  "selected_images_path": "/mnt/d/nuoqi/Pure-Color/RGB-RGB-pipeline/l2norm_result/step1 result l2norm/selected_images.json",
+  "threshold_json": "/mnt/d/nuoqi/Pure-Color/RGB-RGB-pipeline/l2norm_result/step1 threshold l2norm/threshold_search.json",
+  "step2_json": "/mnt/d/nuoqi/Pure-Color/RGB-RGB-pipeline/l2norm_result/step2 accuracy result l2norm/step2_rgbcoord_accuracy_search.json",
+  "metric_name": "patch_q_ratio_l2norm_normalized_rgb_projection",
+  "metric_threshold": 1.005,
+  "dbscan_eps": 0.006,
+  "dbscan_min_samples": 2,
+  "image_pure_area_threshold": 0.6,
+  "win_h": 64,
+  "win_w": 64,
+  "stride_h": 32,
+  "stride_w": 32,
+  "holdout_pure": {
+    "count": 562,
+    "correct": 471,
+    "accuracy": 0.8380782918149466,
+    "pure_area_ratio_mean": 0.8407113393102611,
+    "pure_area_ratio_median": 0.9646854041877848
+  },
+  "holdout_mix": {
+    "count": 58,
+    "correct": 33,
+    "accuracy": 0.5689655172413793,
+    "pure_area_ratio_mean": 0.5386043424302286,
+    "pure_area_ratio_median": 0.5194081810269799
+  },
+  "holdout_overall": {
+    "count": 620,
+    "correct": 504,
+    "accuracy": 0.8129032258064516,
+    "pure_area_ratio_mean": 0.8124497170214839,
+    "pure_area_ratio_median": 0.9433061997645011
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "model_a": "epcc",
+  "model_b": "ours_v11",
+  "subsets": {
+    "a_only_best": [
+      "IMG20260102012352_1024x768_frameId_2113",
+      "IMG20260103070558_1024x768_frameId_712",
+      "IMG20260111021818_1024x768_frameId_1250"
+    ],
+    "a_only_worst": [
+      "IMG20260101232726_1024x768_frameId_10163",
+      "IMG20260103093603_1024x768_frameId_6818"
+    ],
+    "b_only_best": [
+      "IMG20260103093308_1024x768_frameId_1643",
+      "IMG20260202181654_1024x768_frameId_1980",
+      "IMG20260707165823"
+    ],
+    "b_only_worst": [
+      "IMG20260106074537_1024x768_frameId_4771",
+      "IMG20260111022700_1024x768_frameId_16721"
+    ],
+    "best_overlap": [
+      "IMG20260102112958_1024x768_frameId_7063",
+      "IMG20260111075900_1024x768_frameId_6347"
+    ],
+    "worst_overlap": [
+      "IMG20260101055756_1024x768_frameId_12075",
+      "IMG20260102074331_1024x768_frameId_2905",
+      "IMG20260106073814_1024x768_frameId_6030"
+    ]
+  }
+}

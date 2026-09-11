@@ -1,0 +1,17 @@
+{
+  "records": [
+    {
+      "scheme": "p70_size3",
+      "summary_file": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/combo_stage_pipeline/search_records/p70_size3_stage2_search_summary.json",
+      "sample_file": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/combo_stage_pipeline/search_records/p70_size3_sample_manifest.json",
+      "source_result_dir": "/tmp/stage2_eps_p70_size3/p70/size_3"
+    },
+    {
+      "scheme": "p80_size3",
+      "summary_file": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/combo_stage_pipeline/search_records/p80_size3_stage2_search_summary.json",
+      "sample_file": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/combo_stage_pipeline/search_records/p80_size3_sample_manifest.json",
+      "source_result_dir": "/tmp/stage2_eps_p80_size3/p80/size_3"
+    }
+  ],
+  "notes": "p70 and p80 stage2 epsilon search results; the 50+50 sampled images are reserved and should be excluded from later testing."
+}

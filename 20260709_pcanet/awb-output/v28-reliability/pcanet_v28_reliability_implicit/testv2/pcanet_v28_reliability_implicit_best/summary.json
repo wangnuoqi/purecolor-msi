@@ -1,0 +1,83 @@
+{
+  "checkpoint_path": "models/pcanet_v28_reliability_implicit/pcanet_v28_reliability_implicit_best.pth",
+  "official_epcc_checkpoint": "/mnt/d/nuoqi/Pure-Color/20260709_methods/epcc-master/epcc-master/checkpoints/epcc#renorm#rgb_input_resize16&training#val/best.ckpt",
+  "task_name": "pcanet_v28_reliability_implicit",
+  "split_txt": "/mnt/d/nuoqi/Pure-Color/20260709_pcanet/Dataset/testv2.txt",
+  "num_samples": 76,
+  "device": "cuda:0",
+  "angular_stats_deg": {
+    "epcc_base": {
+      "mean": 3.1804889073889506,
+      "median": 1.767459511756897,
+      "trimean": 2.0896862000226974,
+      "best25": 0.6428095643457613,
+      "worst25": 8.061551294828716
+    },
+    "branch": {
+      "mean": 13.237186847548736,
+      "median": 9.431872844696045,
+      "trimean": 9.890051037073135,
+      "best25": 3.62905174180081,
+      "worst25": 29.656660481503135
+    },
+    "candidate": {
+      "mean": 4.009546295592659,
+      "median": 2.9572391510009766,
+      "trimean": 3.0932088643312454,
+      "best25": 1.5072187498996132,
+      "worst25": 8.512025004939028
+    },
+    "v28_final": {
+      "mean": 3.1947591018519903,
+      "median": 1.8570384979248047,
+      "trimean": 2.1407250314950943,
+      "best25": 0.6603738618524451,
+      "worst25": 8.059805769669381
+    }
+  },
+  "safety_metrics": {
+    "final_better_than_base": 33,
+    "final_equal_to_base": 0,
+    "final_worse_than_base": 43,
+    "mean_final_minus_base_deg": 0.014270194463039699,
+    "max_final_minus_base_deg": 0.263272225856781,
+    "base_under_5deg_count": 62,
+    "base_under_5deg_final_worse": 36,
+    "base_under_5deg_final_mean_deg": 1.7903826654918733
+  },
+  "cross_worst25": {
+    "epcc_worst25_count": 19,
+    "epcc_worst25_epcc_mean_deg": 8.061551294828716,
+    "epcc_worst25_v28_mean_deg": 8.056564331054688,
+    "epcc_worst25_v28_better": 10,
+    "epcc_worst25_v28_worse": 9,
+    "v28_worst25_count": 19,
+    "v28_worst25_epcc_mean_deg": 8.05314342599166,
+    "v28_worst25_v28_mean_deg": 8.059805769669381,
+    "v28_worst25_epcc_better": 10,
+    "v28_worst25_v28_better": 9,
+    "base_worst25_and_v28_worst25_overlap": 18,
+    "v28_worst25_epcc_under_5deg": 5
+  },
+  "confidence_stats": {
+    "mean": 0.12455137181831033,
+    "min": 0.10193298757076263,
+    "max": 0.14137135446071625
+  },
+  "confidence_calibration": {
+    "spearman_with_epcc_base_error": 0.10936431989063568,
+    "spearman_with_realised_improvement": 0.23991797676008203,
+    "fixed_bins": [
+      {
+        "range": [
+          0.0,
+          0.25
+        ],
+        "count": 76,
+        "mean_base_error_deg": 3.1804889073889506,
+        "mean_improvement_deg": -0.014270194463039699,
+        "improved_count": 33
+      }
+    ]
+  }
+}

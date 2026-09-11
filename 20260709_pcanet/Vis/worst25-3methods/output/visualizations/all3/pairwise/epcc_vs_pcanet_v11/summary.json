@@ -1,0 +1,18 @@
+{
+  "model_a": "epcc",
+  "model_b": "pcanet_v11",
+  "subsets": {
+    "a_only_best": [
+      "IMG20260101055911_1024x768_frameId_14062"
+    ],
+    "a_only_worst": [],
+    "b_only_best": [
+      "IMG20260106074237_1024x768_frameId_267"
+    ],
+    "b_only_worst": [],
+    "best_overlap": [],
+    "worst_overlap": [
+      "IMG20260106073705_1024x768_frameId_3965"
+    ]
+  }
+}

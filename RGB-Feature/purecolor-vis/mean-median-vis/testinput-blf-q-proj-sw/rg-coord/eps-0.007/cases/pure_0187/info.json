@@ -1,0 +1,54 @@
+{
+  "image_name": "pure_0187.png",
+  "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/data/split_v1/testinput-blf/pure_0187.png",
+  "gt_label": "pure",
+  "metric_threshold": 2.2,
+  "image_pure_area_threshold": 0.6,
+  "dbscan_eps": 0.007,
+  "dbscan_min_samples": 2,
+  "win_h": 8,
+  "win_w": 8,
+  "stride_h": 4,
+  "stride_w": 4,
+  "total_patch_count": 165,
+  "q_ratio_summary": {
+    "mean": 3.459980322275323,
+    "median": 3.4743081403196814,
+    "min": 1.1329064767281025,
+    "max": 5.4647536570325554
+  },
+  "rg_bg": {
+    "pred_label": "mix",
+    "pure_area_ratio": 0.0625,
+    "pure_patch_ratio": 0.07272727272727272,
+    "clustered_patch_ratio": 0.030303030303030304,
+    "threshold_patch_count": 12,
+    "clustered_patch_count": 5,
+    "threshold_patch_ids": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      42,
+      43,
+      66,
+      67,
+      68
+    ],
+    "clustered_patch_ids": [
+      33,
+      34,
+      35,
+      36,
+      37
+    ]
+  },
+  "artifacts": {
+    "case_png": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/purecolor-vis/mean-median-vis/testinput-blf-q-proj-sw/rg-coord/eps-0.007/cases/pure_0187/case.png",
+    "info_json": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/purecolor-vis/mean-median-vis/testinput-blf-q-proj-sw/rg-coord/eps-0.007/cases/pure_0187/info.json",
+    "info_html": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/purecolor-vis/mean-median-vis/testinput-blf-q-proj-sw/rg-coord/eps-0.007/cases/pure_0187/info.html"
+  }
+}

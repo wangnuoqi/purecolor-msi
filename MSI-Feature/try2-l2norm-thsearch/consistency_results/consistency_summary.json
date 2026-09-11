@@ -1,0 +1,1258 @@
+{
+  "definition": "Consistency ratio = intersection patch count across combos / total patch count per image",
+  "search_results": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/try2-thsearch/l2results/sep_threshold_search_results.json",
+  "top_1_3_combo_count": 28,
+  "all_valid_combo_count": 84,
+  "pure_dataset": {
+    "top_1_3": {
+      "per_image": {
+        "IMG20260101055045_1024x768_frameId_4473.npy": {
+          "intersection_count": 116,
+          "patch_count": 140,
+          "intersection_ratio": 0.8285714285714286
+        },
+        "IMG20260101055013_1024x768_frameId_3511.npy": {
+          "intersection_count": 84,
+          "patch_count": 140,
+          "intersection_ratio": 0.6
+        },
+        "IMG20260101055123_1024x768_frameId_641.npy": {
+          "intersection_count": 25,
+          "patch_count": 140,
+          "intersection_ratio": 0.17857142857142858
+        },
+        "IMG20260101054942_1024x768_frameId_2611.npy": {
+          "intersection_count": 73,
+          "patch_count": 140,
+          "intersection_ratio": 0.5214285714285715
+        },
+        "IMG20260101055209_1024x768_frameId_1996.npy": {
+          "intersection_count": 71,
+          "patch_count": 140,
+          "intersection_ratio": 0.5071428571428571
+        },
+        "IMG20260101055257_1024x768_frameId_3397.npy": {
+          "intersection_count": 66,
+          "patch_count": 140,
+          "intersection_ratio": 0.4714285714285714
+        },
+        "IMG20260101055308_1024x768_frameId_3703.npy": {
+          "intersection_count": 73,
+          "patch_count": 140,
+          "intersection_ratio": 0.5214285714285715
+        },
+        "IMG20260101055320_1024x768_frameId_4071.npy": {
+          "intersection_count": 103,
+          "patch_count": 140,
+          "intersection_ratio": 0.7357142857142858
+        },
+        "IMG20260101055432_1024x768_frameId_6002.npy": {
+          "intersection_count": 80,
+          "patch_count": 140,
+          "intersection_ratio": 0.5714285714285714
+        },
+        "IMG20260101055332_1024x768_frameId_4430.npy": {
+          "intersection_count": 38,
+          "patch_count": 140,
+          "intersection_ratio": 0.2714285714285714
+        },
+        "IMG20260101055442_1024x768_frameId_6286.npy": {
+          "intersection_count": 62,
+          "patch_count": 140,
+          "intersection_ratio": 0.44285714285714284
+        },
+        "IMG20260101055452_1024x768_frameId_6584.npy": {
+          "intersection_count": 86,
+          "patch_count": 140,
+          "intersection_ratio": 0.6142857142857143
+        },
+        "IMG20260101055520_1024x768_frameId_7418.npy": {
+          "intersection_count": 57,
+          "patch_count": 140,
+          "intersection_ratio": 0.40714285714285714
+        },
+        "IMG20260101055532_1024x768_frameId_7787.npy": {
+          "intersection_count": 140,
+          "patch_count": 140,
+          "intersection_ratio": 1.0
+        },
+        "IMG20260101055641_1024x768_frameId_9838.npy": {
+          "intersection_count": 79,
+          "patch_count": 140,
+          "intersection_ratio": 0.5642857142857143
+        },
+        "IMG20260101055627_1024x768_frameId_9413.npy": {
+          "intersection_count": 28,
+          "patch_count": 140,
+          "intersection_ratio": 0.2
+        },
+        "IMG20260101055756_1024x768_frameId_12075.npy": {
+          "intersection_count": 33,
+          "patch_count": 140,
+          "intersection_ratio": 0.2357142857142857
+        },
+        "IMG20260101055733_1024x768_frameId_11388.npy": {
+          "intersection_count": 140,
+          "patch_count": 140,
+          "intersection_ratio": 1.0
+        },
+        "IMG20260101055834_1024x768_frameId_13123.npy": {
+          "intersection_count": 82,
+          "patch_count": 140,
+          "intersection_ratio": 0.5857142857142857
+        },
+        "IMG20260101055851_1024x768_frameId_13516.npy": {
+          "intersection_count": 105,
+          "patch_count": 140,
+          "intersection_ratio": 0.75
+        },
+        "IMG20260101055926_1024x768_frameId_14520.npy": {
+          "intersection_count": 96,
+          "patch_count": 140,
+          "intersection_ratio": 0.6857142857142857
+        },
+        "IMG20260101055911_1024x768_frameId_14062.npy": {
+          "intersection_count": 58,
+          "patch_count": 140,
+          "intersection_ratio": 0.4142857142857143
+        },
+        "IMG20260101055937_1024x768_frameId_14849.npy": {
+          "intersection_count": 85,
+          "patch_count": 140,
+          "intersection_ratio": 0.6071428571428571
+        },
+        "IMG20260101055948_1024x768_frameId_15188.npy": {
+          "intersection_count": 113,
+          "patch_count": 140,
+          "intersection_ratio": 0.8071428571428572
+        },
+        "IMG20260101060000_1024x768_frameId_15536.npy": {
+          "intersection_count": 98,
+          "patch_count": 140,
+          "intersection_ratio": 0.7
+        },
+        "IMG20260101060017_1024x768_frameId_16048.npy": {
+          "intersection_count": 0,
+          "patch_count": 140,
+          "intersection_ratio": 0.0
+        },
+        "IMG20260101060034_1024x768_frameId_16550.npy": {
+          "intersection_count": 66,
+          "patch_count": 140,
+          "intersection_ratio": 0.4714285714285714
+        },
+        "IMG20260101060052_1024x768_frameId_16952.npy": {
+          "intersection_count": 76,
+          "patch_count": 140,
+          "intersection_ratio": 0.5428571428571428
+        },
+        "IMG20260101060123_1024x768_frameId_17763.npy": {
+          "intersection_count": 65,
+          "patch_count": 140,
+          "intersection_ratio": 0.4642857142857143
+        },
+        "IMG20260101060200_1024x768_frameId_18827.npy": {
+          "intersection_count": 8,
+          "patch_count": 140,
+          "intersection_ratio": 0.05714285714285714
+        },
+        "IMG20260101060215_1024x768_frameId_19259.npy": {
+          "intersection_count": 57,
+          "patch_count": 140,
+          "intersection_ratio": 0.40714285714285714
+        },
+        "IMG20260101060315_1024x768_frameId_21052.npy": {
+          "intersection_count": 130,
+          "patch_count": 140,
+          "intersection_ratio": 0.9285714285714286
+        },
+        "IMG20260101060343_1024x768_frameId_21886.npy": {
+          "intersection_count": 7,
+          "patch_count": 140,
+          "intersection_ratio": 0.05
+        },
+        "IMG20260101060437_1024x768_frameId_23488.npy": {
+          "intersection_count": 1,
+          "patch_count": 140,
+          "intersection_ratio": 0.007142857142857143
+        },
+        "IMG20260101060447_1024x768_frameId_23770.npy": {
+          "intersection_count": 127,
+          "patch_count": 140,
+          "intersection_ratio": 0.9071428571428571
+        },
+        "IMG20260101063604_1024x768_frameId_544.npy": {
+          "intersection_count": 92,
+          "patch_count": 140,
+          "intersection_ratio": 0.6571428571428571
+        },
+        "IMG20260101063617_1024x768_frameId_827.npy": {
+          "intersection_count": 90,
+          "patch_count": 140,
+          "intersection_ratio": 0.6428571428571429
+        },
+        "IMG20260101063640_1024x768_frameId_1227.npy": {
+          "intersection_count": 92,
+          "patch_count": 140,
+          "intersection_ratio": 0.6571428571428571
+        },
+        "IMG20260101063818_1024x768_frameId_651.npy": {
+          "intersection_count": 69,
+          "patch_count": 140,
+          "intersection_ratio": 0.4928571428571429
+        },
+        "IMG20260101063843_1024x768_frameId_1380.npy": {
+          "intersection_count": 56,
+          "patch_count": 140,
+          "intersection_ratio": 0.4
+        },
+        "IMG20260101063912_1024x768_frameId_2257.npy": {
+          "intersection_count": 42,
+          "patch_count": 140,
+          "intersection_ratio": 0.3
+        },
+        "IMG20260101063935_1024x768_frameId_2922.npy": {
+          "intersection_count": 66,
+          "patch_count": 140,
+          "intersection_ratio": 0.4714285714285714
+        },
+        "IMG20260101083442_1024x768_frameId_1443.npy": {
+          "intersection_count": 76,
+          "patch_count": 140,
+          "intersection_ratio": 0.5428571428571428
+        },
+        "IMG20260101083612_1024x768_frameId_3922.npy": {
+          "intersection_count": 15,
+          "patch_count": 140,
+          "intersection_ratio": 0.10714285714285714
+        },
+        "IMG20260101083801_1024x768_frameId_1272.npy": {
+          "intersection_count": 52,
+          "patch_count": 140,
+          "intersection_ratio": 0.37142857142857144
+        },
+        "IMG20260101083725_1024x768_frameId_347.npy": {
+          "intersection_count": 1,
+          "patch_count": 140,
+          "intersection_ratio": 0.007142857142857143
+        },
+        "IMG20260101083827_1024x768_frameId_1935.npy": {
+          "intersection_count": 49,
+          "patch_count": 140,
+          "intersection_ratio": 0.35
+        },
+        "IMG20260101083859_1024x768_frameId_2796.npy": {
+          "intersection_count": 6,
+          "patch_count": 140,
+          "intersection_ratio": 0.04285714285714286
+        },
+        "IMG20260101084053_1024x768_frameId_2498.npy": {
+          "intersection_count": 17,
+          "patch_count": 140,
+          "intersection_ratio": 0.12142857142857143
+        },
+        "IMG20260101084007_1024x768_frameId_1180.npy": {
+          "intersection_count": 11,
+          "patch_count": 140,
+          "intersection_ratio": 0.07857142857142857
+        },
+        "IMG20260101084125_1024x768_frameId_3386.npy": {
+          "intersection_count": 90,
+          "patch_count": 140,
+          "intersection_ratio": 0.6428571428571429
+        },
+        "IMG20260101084146_1024x768_frameId_3998.npy": {
+          "intersection_count": 100,
+          "patch_count": 140,
+          "intersection_ratio": 0.7142857142857143
+        },
+        "IMG20260101084214_1024x768_frameId_4838.npy": {
+          "intersection_count": 76,
+          "patch_count": 140,
+          "intersection_ratio": 0.5428571428571428
+        },
+        "IMG20260101084317_1024x768_frameId_496.npy": {
+          "intersection_count": 104,
+          "patch_count": 140,
+          "intersection_ratio": 0.7428571428571429
+        },
+        "IMG20260101084340_1024x768_frameId_1211.npy": {
+          "intersection_count": 124,
+          "patch_count": 140,
+          "intersection_ratio": 0.8857142857142857
+        },
+        "IMG20260101102224_1024x768_frameId_1349.npy": {
+          "intersection_count": 80,
+          "patch_count": 140,
+          "intersection_ratio": 0.5714285714285714
+        },
+        "IMG20260101102309_1024x768_frameId_2342.npy": {
+          "intersection_count": 82,
+          "patch_count": 140,
+          "intersection_ratio": 0.5857142857142857
+        },
+        "IMG20260101102416_1024x768_frameId_3843.npy": {
+          "intersection_count": 56,
+          "patch_count": 140,
+          "intersection_ratio": 0.4
+        },
+        "IMG20260101102431_1024x768_frameId_4303.npy": {
+          "intersection_count": 75,
+          "patch_count": 140,
+          "intersection_ratio": 0.5357142857142857
+        },
+        "IMG20260101213357_1024x768_frameId_905.npy": {
+          "intersection_count": 103,
+          "patch_count": 140,
+          "intersection_ratio": 0.7357142857142858
+        }
+      },
+      "summary": {
+        "count": 60,
+        "mean": 0.49428571428571416,
+        "median": 0.5285714285714286,
+        "std": 0.2574825798215573,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    "all_valid": {
+      "per_image": {
+        "IMG20260101055045_1024x768_frameId_4473.npy": {
+          "intersection_count": 105,
+          "patch_count": 140,
+          "intersection_ratio": 0.75
+        },
+        "IMG20260101055013_1024x768_frameId_3511.npy": {
+          "intersection_count": 83,
+          "patch_count": 140,
+          "intersection_ratio": 0.5928571428571429
+        },
+        "IMG20260101055123_1024x768_frameId_641.npy": {
+          "intersection_count": 18,
+          "patch_count": 140,
+          "intersection_ratio": 0.12857142857142856
+        },
+        "IMG20260101054942_1024x768_frameId_2611.npy": {
+          "intersection_count": 64,
+          "patch_count": 140,
+          "intersection_ratio": 0.45714285714285713
+        },
+        "IMG20260101055209_1024x768_frameId_1996.npy": {
+          "intersection_count": 70,
+          "patch_count": 140,
+          "intersection_ratio": 0.5
+        },
+        "IMG20260101055257_1024x768_frameId_3397.npy": {
+          "intersection_count": 52,
+          "patch_count": 140,
+          "intersection_ratio": 0.37142857142857144
+        },
+        "IMG20260101055308_1024x768_frameId_3703.npy": {
+          "intersection_count": 16,
+          "patch_count": 140,
+          "intersection_ratio": 0.11428571428571428
+        },
+        "IMG20260101055320_1024x768_frameId_4071.npy": {
+          "intersection_count": 94,
+          "patch_count": 140,
+          "intersection_ratio": 0.6714285714285714
+        },
+        "IMG20260101055432_1024x768_frameId_6002.npy": {
+          "intersection_count": 76,
+          "patch_count": 140,
+          "intersection_ratio": 0.5428571428571428
+        },
+        "IMG20260101055332_1024x768_frameId_4430.npy": {
+          "intersection_count": 31,
+          "patch_count": 140,
+          "intersection_ratio": 0.22142857142857142
+        },
+        "IMG20260101055442_1024x768_frameId_6286.npy": {
+          "intersection_count": 58,
+          "patch_count": 140,
+          "intersection_ratio": 0.4142857142857143
+        },
+        "IMG20260101055452_1024x768_frameId_6584.npy": {
+          "intersection_count": 24,
+          "patch_count": 140,
+          "intersection_ratio": 0.17142857142857143
+        },
+        "IMG20260101055520_1024x768_frameId_7418.npy": {
+          "intersection_count": 56,
+          "patch_count": 140,
+          "intersection_ratio": 0.4
+        },
+        "IMG20260101055532_1024x768_frameId_7787.npy": {
+          "intersection_count": 140,
+          "patch_count": 140,
+          "intersection_ratio": 1.0
+        },
+        "IMG20260101055641_1024x768_frameId_9838.npy": {
+          "intersection_count": 64,
+          "patch_count": 140,
+          "intersection_ratio": 0.45714285714285713
+        },
+        "IMG20260101055627_1024x768_frameId_9413.npy": {
+          "intersection_count": 24,
+          "patch_count": 140,
+          "intersection_ratio": 0.17142857142857143
+        },
+        "IMG20260101055756_1024x768_frameId_12075.npy": {
+          "intersection_count": 30,
+          "patch_count": 140,
+          "intersection_ratio": 0.21428571428571427
+        },
+        "IMG20260101055733_1024x768_frameId_11388.npy": {
+          "intersection_count": 140,
+          "patch_count": 140,
+          "intersection_ratio": 1.0
+        },
+        "IMG20260101055834_1024x768_frameId_13123.npy": {
+          "intersection_count": 81,
+          "patch_count": 140,
+          "intersection_ratio": 0.5785714285714286
+        },
+        "IMG20260101055851_1024x768_frameId_13516.npy": {
+          "intersection_count": 104,
+          "patch_count": 140,
+          "intersection_ratio": 0.7428571428571429
+        },
+        "IMG20260101055926_1024x768_frameId_14520.npy": {
+          "intersection_count": 88,
+          "patch_count": 140,
+          "intersection_ratio": 0.6285714285714286
+        },
+        "IMG20260101055911_1024x768_frameId_14062.npy": {
+          "intersection_count": 44,
+          "patch_count": 140,
+          "intersection_ratio": 0.3142857142857143
+        },
+        "IMG20260101055937_1024x768_frameId_14849.npy": {
+          "intersection_count": 81,
+          "patch_count": 140,
+          "intersection_ratio": 0.5785714285714286
+        },
+        "IMG20260101055948_1024x768_frameId_15188.npy": {
+          "intersection_count": 105,
+          "patch_count": 140,
+          "intersection_ratio": 0.75
+        },
+        "IMG20260101060000_1024x768_frameId_15536.npy": {
+          "intersection_count": 96,
+          "patch_count": 140,
+          "intersection_ratio": 0.6857142857142857
+        },
+        "IMG20260101060017_1024x768_frameId_16048.npy": {
+          "intersection_count": 0,
+          "patch_count": 140,
+          "intersection_ratio": 0.0
+        },
+        "IMG20260101060034_1024x768_frameId_16550.npy": {
+          "intersection_count": 50,
+          "patch_count": 140,
+          "intersection_ratio": 0.35714285714285715
+        },
+        "IMG20260101060052_1024x768_frameId_16952.npy": {
+          "intersection_count": 56,
+          "patch_count": 140,
+          "intersection_ratio": 0.4
+        },
+        "IMG20260101060123_1024x768_frameId_17763.npy": {
+          "intersection_count": 63,
+          "patch_count": 140,
+          "intersection_ratio": 0.45
+        },
+        "IMG20260101060200_1024x768_frameId_18827.npy": {
+          "intersection_count": 8,
+          "patch_count": 140,
+          "intersection_ratio": 0.05714285714285714
+        },
+        "IMG20260101060215_1024x768_frameId_19259.npy": {
+          "intersection_count": 54,
+          "patch_count": 140,
+          "intersection_ratio": 0.38571428571428573
+        },
+        "IMG20260101060315_1024x768_frameId_21052.npy": {
+          "intersection_count": 130,
+          "patch_count": 140,
+          "intersection_ratio": 0.9285714285714286
+        },
+        "IMG20260101060343_1024x768_frameId_21886.npy": {
+          "intersection_count": 7,
+          "patch_count": 140,
+          "intersection_ratio": 0.05
+        },
+        "IMG20260101060437_1024x768_frameId_23488.npy": {
+          "intersection_count": 1,
+          "patch_count": 140,
+          "intersection_ratio": 0.007142857142857143
+        },
+        "IMG20260101060447_1024x768_frameId_23770.npy": {
+          "intersection_count": 125,
+          "patch_count": 140,
+          "intersection_ratio": 0.8928571428571429
+        },
+        "IMG20260101063604_1024x768_frameId_544.npy": {
+          "intersection_count": 83,
+          "patch_count": 140,
+          "intersection_ratio": 0.5928571428571429
+        },
+        "IMG20260101063617_1024x768_frameId_827.npy": {
+          "intersection_count": 75,
+          "patch_count": 140,
+          "intersection_ratio": 0.5357142857142857
+        },
+        "IMG20260101063640_1024x768_frameId_1227.npy": {
+          "intersection_count": 72,
+          "patch_count": 140,
+          "intersection_ratio": 0.5142857142857142
+        },
+        "IMG20260101063818_1024x768_frameId_651.npy": {
+          "intersection_count": 41,
+          "patch_count": 140,
+          "intersection_ratio": 0.29285714285714287
+        },
+        "IMG20260101063843_1024x768_frameId_1380.npy": {
+          "intersection_count": 31,
+          "patch_count": 140,
+          "intersection_ratio": 0.22142857142857142
+        },
+        "IMG20260101063912_1024x768_frameId_2257.npy": {
+          "intersection_count": 19,
+          "patch_count": 140,
+          "intersection_ratio": 0.1357142857142857
+        },
+        "IMG20260101063935_1024x768_frameId_2922.npy": {
+          "intersection_count": 37,
+          "patch_count": 140,
+          "intersection_ratio": 0.2642857142857143
+        },
+        "IMG20260101083442_1024x768_frameId_1443.npy": {
+          "intersection_count": 68,
+          "patch_count": 140,
+          "intersection_ratio": 0.4857142857142857
+        },
+        "IMG20260101083612_1024x768_frameId_3922.npy": {
+          "intersection_count": 8,
+          "patch_count": 140,
+          "intersection_ratio": 0.05714285714285714
+        },
+        "IMG20260101083801_1024x768_frameId_1272.npy": {
+          "intersection_count": 27,
+          "patch_count": 140,
+          "intersection_ratio": 0.19285714285714287
+        },
+        "IMG20260101083725_1024x768_frameId_347.npy": {
+          "intersection_count": 0,
+          "patch_count": 140,
+          "intersection_ratio": 0.0
+        },
+        "IMG20260101083827_1024x768_frameId_1935.npy": {
+          "intersection_count": 16,
+          "patch_count": 140,
+          "intersection_ratio": 0.11428571428571428
+        },
+        "IMG20260101083859_1024x768_frameId_2796.npy": {
+          "intersection_count": 0,
+          "patch_count": 140,
+          "intersection_ratio": 0.0
+        },
+        "IMG20260101084053_1024x768_frameId_2498.npy": {
+          "intersection_count": 10,
+          "patch_count": 140,
+          "intersection_ratio": 0.07142857142857142
+        },
+        "IMG20260101084007_1024x768_frameId_1180.npy": {
+          "intersection_count": 7,
+          "patch_count": 140,
+          "intersection_ratio": 0.05
+        },
+        "IMG20260101084125_1024x768_frameId_3386.npy": {
+          "intersection_count": 59,
+          "patch_count": 140,
+          "intersection_ratio": 0.42142857142857143
+        },
+        "IMG20260101084146_1024x768_frameId_3998.npy": {
+          "intersection_count": 91,
+          "patch_count": 140,
+          "intersection_ratio": 0.65
+        },
+        "IMG20260101084214_1024x768_frameId_4838.npy": {
+          "intersection_count": 55,
+          "patch_count": 140,
+          "intersection_ratio": 0.39285714285714285
+        },
+        "IMG20260101084317_1024x768_frameId_496.npy": {
+          "intersection_count": 88,
+          "patch_count": 140,
+          "intersection_ratio": 0.6285714285714286
+        },
+        "IMG20260101084340_1024x768_frameId_1211.npy": {
+          "intersection_count": 93,
+          "patch_count": 140,
+          "intersection_ratio": 0.6642857142857143
+        },
+        "IMG20260101102224_1024x768_frameId_1349.npy": {
+          "intersection_count": 57,
+          "patch_count": 140,
+          "intersection_ratio": 0.40714285714285714
+        },
+        "IMG20260101102309_1024x768_frameId_2342.npy": {
+          "intersection_count": 57,
+          "patch_count": 140,
+          "intersection_ratio": 0.40714285714285714
+        },
+        "IMG20260101102416_1024x768_frameId_3843.npy": {
+          "intersection_count": 34,
+          "patch_count": 140,
+          "intersection_ratio": 0.24285714285714285
+        },
+        "IMG20260101102431_1024x768_frameId_4303.npy": {
+          "intersection_count": 54,
+          "patch_count": 140,
+          "intersection_ratio": 0.38571428571428573
+        },
+        "IMG20260101213357_1024x768_frameId_905.npy": {
+          "intersection_count": 103,
+          "patch_count": 140,
+          "intersection_ratio": 0.7357142857142858
+        }
+      },
+      "summary": {
+        "count": 60,
+        "mean": 0.40750000000000003,
+        "median": 0.4035714285714286,
+        "std": 0.26342015597032165,
+        "min": 0.0,
+        "max": 1.0
+      }
+    }
+  },
+  "mix_dataset": {
+    "top_1_3": {
+      "per_image": {
+        "IMG20260101055154_1024x768_frameId_1567.npy": {
+          "intersection_count": 0,
+          "patch_count": 140,
+          "intersection_ratio": 0.0
+        },
+        "IMG20260101054956_1024x768_frameId_3015.npy": {
+          "intersection_count": 24,
+          "patch_count": 140,
+          "intersection_ratio": 0.17142857142857143
+        },
+        "IMG20260101054907_1024x768_frameId_1575.npy": {
+          "intersection_count": 15,
+          "patch_count": 140,
+          "intersection_ratio": 0.10714285714285714
+        },
+        "IMG20260101055108_1024x768_frameId_226.npy": {
+          "intersection_count": 21,
+          "patch_count": 140,
+          "intersection_ratio": 0.15
+        },
+        "IMG20260101055246_1024x768_frameId_3067.npy": {
+          "intersection_count": 21,
+          "patch_count": 140,
+          "intersection_ratio": 0.15
+        },
+        "IMG20260101055226_1024x768_frameId_2511.npy": {
+          "intersection_count": 19,
+          "patch_count": 140,
+          "intersection_ratio": 0.1357142857142857
+        },
+        "IMG20260101055356_1024x768_frameId_4981.npy": {
+          "intersection_count": 10,
+          "patch_count": 140,
+          "intersection_ratio": 0.07142857142857142
+        },
+        "IMG20260101055547_1024x768_frameId_8240.npy": {
+          "intersection_count": 56,
+          "patch_count": 140,
+          "intersection_ratio": 0.4
+        },
+        "IMG20260101060110_1024x768_frameId_17388.npy": {
+          "intersection_count": 23,
+          "patch_count": 140,
+          "intersection_ratio": 0.16428571428571428
+        },
+        "IMG20260101055709_1024x768_frameId_10676.npy": {
+          "intersection_count": 55,
+          "patch_count": 140,
+          "intersection_ratio": 0.39285714285714285
+        },
+        "IMG20260101055607_1024x768_frameId_8836.npy": {
+          "intersection_count": 64,
+          "patch_count": 140,
+          "intersection_ratio": 0.45714285714285713
+        },
+        "IMG20260101060233_1024x768_frameId_19822.npy": {
+          "intersection_count": 9,
+          "patch_count": 140,
+          "intersection_ratio": 0.06428571428571428
+        },
+        "IMG20260101063900_1024x768_frameId_1889.npy": {
+          "intersection_count": 18,
+          "patch_count": 140,
+          "intersection_ratio": 0.12857142857142856
+        },
+        "IMG20260101063808_1024x768_frameId_330.npy": {
+          "intersection_count": 13,
+          "patch_count": 140,
+          "intersection_ratio": 0.09285714285714286
+        },
+        "IMG20260101063657_1024x768_frameId_1533.npy": {
+          "intersection_count": 39,
+          "patch_count": 140,
+          "intersection_ratio": 0.2785714285714286
+        },
+        "IMG20260101063547_1024x768_frameId_276.npy": {
+          "intersection_count": 18,
+          "patch_count": 140,
+          "intersection_ratio": 0.12857142857142856
+        },
+        "IMG20260101064819_1024x768_frameId_781.npy": {
+          "intersection_count": 3,
+          "patch_count": 140,
+          "intersection_ratio": 0.02142857142857143
+        },
+        "IMG20260101084031_1024x768_frameId_1869.npy": {
+          "intersection_count": 1,
+          "patch_count": 140,
+          "intersection_ratio": 0.007142857142857143
+        },
+        "IMG20260101083843_1024x768_frameId_2358.npy": {
+          "intersection_count": 9,
+          "patch_count": 140,
+          "intersection_ratio": 0.06428571428571428
+        },
+        "IMG20260101102505_1024x768_frameId_5223.npy": {
+          "intersection_count": 0,
+          "patch_count": 140,
+          "intersection_ratio": 0.0
+        },
+        "IMG20260101213426_1024x768_frameId_1782.npy": {
+          "intersection_count": 4,
+          "patch_count": 140,
+          "intersection_ratio": 0.02857142857142857
+        },
+        "IMG20260101213439_1024x768_frameId_2166.npy": {
+          "intersection_count": 17,
+          "patch_count": 140,
+          "intersection_ratio": 0.12142857142857143
+        },
+        "IMG20260101213801_1024x768_frameId_7932.npy": {
+          "intersection_count": 8,
+          "patch_count": 140,
+          "intersection_ratio": 0.05714285714285714
+        },
+        "IMG20260101213643_1024x768_frameId_5889.npy": {
+          "intersection_count": 18,
+          "patch_count": 140,
+          "intersection_ratio": 0.12857142857142856
+        },
+        "IMG20260101230644_1024x768_frameId_3069.npy": {
+          "intersection_count": 20,
+          "patch_count": 140,
+          "intersection_ratio": 0.14285714285714285
+        },
+        "IMG20260101225926_1024x768_frameId_382.npy": {
+          "intersection_count": 13,
+          "patch_count": 140,
+          "intersection_ratio": 0.09285714285714286
+        },
+        "IMG20260101225619_1024x768_frameId_400.npy": {
+          "intersection_count": 81,
+          "patch_count": 140,
+          "intersection_ratio": 0.5785714285714286
+        },
+        "IMG20260101230735_1024x768_frameId_4597.npy": {
+          "intersection_count": 8,
+          "patch_count": 140,
+          "intersection_ratio": 0.05714285714285714
+        },
+        "IMG20260101231339_1024x768_frameId_15536.npy": {
+          "intersection_count": 40,
+          "patch_count": 140,
+          "intersection_ratio": 0.2857142857142857
+        },
+        "IMG20260101231700_1024x768_frameId_21561.npy": {
+          "intersection_count": 9,
+          "patch_count": 140,
+          "intersection_ratio": 0.06428571428571428
+        },
+        "IMG20260101231848_1024x768_frameId_24796.npy": {
+          "intersection_count": 17,
+          "patch_count": 140,
+          "intersection_ratio": 0.12142857142857143
+        },
+        "IMG20260101231906_1024x768_frameId_25327.npy": {
+          "intersection_count": 54,
+          "patch_count": 140,
+          "intersection_ratio": 0.38571428571428573
+        },
+        "IMG20260101233149_1024x768_frameId_314.npy": {
+          "intersection_count": 36,
+          "patch_count": 140,
+          "intersection_ratio": 0.2571428571428571
+        },
+        "IMG20260101233227_1024x768_frameId_1459.npy": {
+          "intersection_count": 9,
+          "patch_count": 140,
+          "intersection_ratio": 0.06428571428571428
+        },
+        "IMG20260101232520_1024x768_frameId_6365.npy": {
+          "intersection_count": 24,
+          "patch_count": 140,
+          "intersection_ratio": 0.17142857142857143
+        },
+        "IMG20260101233720_1024x768_frameId_445.npy": {
+          "intersection_count": 35,
+          "patch_count": 140,
+          "intersection_ratio": 0.25
+        },
+        "IMG20260101233742_1024x768_frameId_1106.npy": {
+          "intersection_count": 22,
+          "patch_count": 140,
+          "intersection_ratio": 0.15714285714285714
+        },
+        "IMG20260102012544_1024x768_frameId_245.npy": {
+          "intersection_count": 43,
+          "patch_count": 140,
+          "intersection_ratio": 0.30714285714285716
+        },
+        "IMG20260102012058_1024x768_frameId_1031.npy": {
+          "intersection_count": 52,
+          "patch_count": 140,
+          "intersection_ratio": 0.37142857142857144
+        },
+        "IMG20260102012559_1024x768_frameId_680.npy": {
+          "intersection_count": 54,
+          "patch_count": 140,
+          "intersection_ratio": 0.38571428571428573
+        },
+        "IMG20260102012613_1024x768_frameId_1099.npy": {
+          "intersection_count": 41,
+          "patch_count": 140,
+          "intersection_ratio": 0.29285714285714287
+        },
+        "IMG20260102012808_1024x768_frameId_4496.npy": {
+          "intersection_count": 23,
+          "patch_count": 140,
+          "intersection_ratio": 0.16428571428571428
+        },
+        "IMG20260102012648_1024x768_frameId_2147.npy": {
+          "intersection_count": 95,
+          "patch_count": 140,
+          "intersection_ratio": 0.6785714285714286
+        },
+        "IMG20260102012903_1024x768_frameId_583.npy": {
+          "intersection_count": 51,
+          "patch_count": 140,
+          "intersection_ratio": 0.36428571428571427
+        },
+        "IMG20260102012940_1024x768_frameId_1675.npy": {
+          "intersection_count": 6,
+          "patch_count": 140,
+          "intersection_ratio": 0.04285714285714286
+        },
+        "IMG20260102013416_1024x768_frameId_278.npy": {
+          "intersection_count": 11,
+          "patch_count": 140,
+          "intersection_ratio": 0.07857142857142857
+        },
+        "IMG20260102013326_1024x768_frameId_827.npy": {
+          "intersection_count": 61,
+          "patch_count": 140,
+          "intersection_ratio": 0.4357142857142857
+        },
+        "IMG20260102013606_1024x768_frameId_665.npy": {
+          "intersection_count": 109,
+          "patch_count": 140,
+          "intersection_ratio": 0.7785714285714286
+        },
+        "IMG20260102024923_1024x768_frameId_445.npy": {
+          "intersection_count": 23,
+          "patch_count": 140,
+          "intersection_ratio": 0.16428571428571428
+        },
+        "IMG20260102030506_1024x768_frameId_535.npy": {
+          "intersection_count": 140,
+          "patch_count": 140,
+          "intersection_ratio": 1.0
+        },
+        "IMG20260102025225_1024x768_frameId_394.npy": {
+          "intersection_count": 99,
+          "patch_count": 140,
+          "intersection_ratio": 0.7071428571428572
+        },
+        "IMG20260102030605_1024x768_frameId_2314.npy": {
+          "intersection_count": 17,
+          "patch_count": 140,
+          "intersection_ratio": 0.12142857142857143
+        },
+        "IMG20260102033345_1024x768_frameId_3936.npy": {
+          "intersection_count": 3,
+          "patch_count": 140,
+          "intersection_ratio": 0.02142857142857143
+        },
+        "IMG20260102033429_1024x768_frameId_331.npy": {
+          "intersection_count": 41,
+          "patch_count": 140,
+          "intersection_ratio": 0.29285714285714287
+        },
+        "IMG20260102050018_1024x768_frameId_2228.npy": {
+          "intersection_count": 31,
+          "patch_count": 140,
+          "intersection_ratio": 0.22142857142857142
+        },
+        "IMG20260102034457_1024x768_frameId_4346.npy": {
+          "intersection_count": 56,
+          "patch_count": 140,
+          "intersection_ratio": 0.4
+        },
+        "IMG20260102050029_1024x768_frameId_2556.npy": {
+          "intersection_count": 51,
+          "patch_count": 140,
+          "intersection_ratio": 0.36428571428571427
+        },
+        "IMG20260102050842_1024x768_frameId_304.npy": {
+          "intersection_count": 47,
+          "patch_count": 140,
+          "intersection_ratio": 0.3357142857142857
+        },
+        "IMG20260102074608_1024x768_frameId_7463.npy": {
+          "intersection_count": 61,
+          "patch_count": 140,
+          "intersection_ratio": 0.4357142857142857
+        },
+        "IMG20260102051059_1024x768_frameId_331.npy": {
+          "intersection_count": 96,
+          "patch_count": 140,
+          "intersection_ratio": 0.6857142857142857
+        }
+      },
+      "summary": {
+        "count": 60,
+        "mean": 0.2433333333333333,
+        "median": 0.16428571428571428,
+        "std": 0.21241191318209537,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    "all_valid": {
+      "per_image": {
+        "IMG20260101055154_1024x768_frameId_1567.npy": {
+          "intersection_count": 0,
+          "patch_count": 140,
+          "intersection_ratio": 0.0
+        },
+        "IMG20260101054956_1024x768_frameId_3015.npy": {
+          "intersection_count": 24,
+          "patch_count": 140,
+          "intersection_ratio": 0.17142857142857143
+        },
+        "IMG20260101054907_1024x768_frameId_1575.npy": {
+          "intersection_count": 13,
+          "patch_count": 140,
+          "intersection_ratio": 0.09285714285714286
+        },
+        "IMG20260101055108_1024x768_frameId_226.npy": {
+          "intersection_count": 19,
+          "patch_count": 140,
+          "intersection_ratio": 0.1357142857142857
+        },
+        "IMG20260101055246_1024x768_frameId_3067.npy": {
+          "intersection_count": 14,
+          "patch_count": 140,
+          "intersection_ratio": 0.1
+        },
+        "IMG20260101055226_1024x768_frameId_2511.npy": {
+          "intersection_count": 16,
+          "patch_count": 140,
+          "intersection_ratio": 0.11428571428571428
+        },
+        "IMG20260101055356_1024x768_frameId_4981.npy": {
+          "intersection_count": 5,
+          "patch_count": 140,
+          "intersection_ratio": 0.03571428571428571
+        },
+        "IMG20260101055547_1024x768_frameId_8240.npy": {
+          "intersection_count": 56,
+          "patch_count": 140,
+          "intersection_ratio": 0.4
+        },
+        "IMG20260101060110_1024x768_frameId_17388.npy": {
+          "intersection_count": 18,
+          "patch_count": 140,
+          "intersection_ratio": 0.12857142857142856
+        },
+        "IMG20260101055709_1024x768_frameId_10676.npy": {
+          "intersection_count": 55,
+          "patch_count": 140,
+          "intersection_ratio": 0.39285714285714285
+        },
+        "IMG20260101055607_1024x768_frameId_8836.npy": {
+          "intersection_count": 63,
+          "patch_count": 140,
+          "intersection_ratio": 0.45
+        },
+        "IMG20260101060233_1024x768_frameId_19822.npy": {
+          "intersection_count": 8,
+          "patch_count": 140,
+          "intersection_ratio": 0.05714285714285714
+        },
+        "IMG20260101063900_1024x768_frameId_1889.npy": {
+          "intersection_count": 10,
+          "patch_count": 140,
+          "intersection_ratio": 0.07142857142857142
+        },
+        "IMG20260101063808_1024x768_frameId_330.npy": {
+          "intersection_count": 4,
+          "patch_count": 140,
+          "intersection_ratio": 0.02857142857142857
+        },
+        "IMG20260101063657_1024x768_frameId_1533.npy": {
+          "intersection_count": 36,
+          "patch_count": 140,
+          "intersection_ratio": 0.2571428571428571
+        },
+        "IMG20260101063547_1024x768_frameId_276.npy": {
+          "intersection_count": 11,
+          "patch_count": 140,
+          "intersection_ratio": 0.07857142857142857
+        },
+        "IMG20260101064819_1024x768_frameId_781.npy": {
+          "intersection_count": 3,
+          "patch_count": 140,
+          "intersection_ratio": 0.02142857142857143
+        },
+        "IMG20260101084031_1024x768_frameId_1869.npy": {
+          "intersection_count": 0,
+          "patch_count": 140,
+          "intersection_ratio": 0.0
+        },
+        "IMG20260101083843_1024x768_frameId_2358.npy": {
+          "intersection_count": 1,
+          "patch_count": 140,
+          "intersection_ratio": 0.007142857142857143
+        },
+        "IMG20260101102505_1024x768_frameId_5223.npy": {
+          "intersection_count": 0,
+          "patch_count": 140,
+          "intersection_ratio": 0.0
+        },
+        "IMG20260101213426_1024x768_frameId_1782.npy": {
+          "intersection_count": 4,
+          "patch_count": 140,
+          "intersection_ratio": 0.02857142857142857
+        },
+        "IMG20260101213439_1024x768_frameId_2166.npy": {
+          "intersection_count": 17,
+          "patch_count": 140,
+          "intersection_ratio": 0.12142857142857143
+        },
+        "IMG20260101213801_1024x768_frameId_7932.npy": {
+          "intersection_count": 6,
+          "patch_count": 140,
+          "intersection_ratio": 0.04285714285714286
+        },
+        "IMG20260101213643_1024x768_frameId_5889.npy": {
+          "intersection_count": 16,
+          "patch_count": 140,
+          "intersection_ratio": 0.11428571428571428
+        },
+        "IMG20260101230644_1024x768_frameId_3069.npy": {
+          "intersection_count": 18,
+          "patch_count": 140,
+          "intersection_ratio": 0.12857142857142856
+        },
+        "IMG20260101225926_1024x768_frameId_382.npy": {
+          "intersection_count": 13,
+          "patch_count": 140,
+          "intersection_ratio": 0.09285714285714286
+        },
+        "IMG20260101225619_1024x768_frameId_400.npy": {
+          "intersection_count": 78,
+          "patch_count": 140,
+          "intersection_ratio": 0.5571428571428572
+        },
+        "IMG20260101230735_1024x768_frameId_4597.npy": {
+          "intersection_count": 5,
+          "patch_count": 140,
+          "intersection_ratio": 0.03571428571428571
+        },
+        "IMG20260101231339_1024x768_frameId_15536.npy": {
+          "intersection_count": 33,
+          "patch_count": 140,
+          "intersection_ratio": 0.2357142857142857
+        },
+        "IMG20260101231700_1024x768_frameId_21561.npy": {
+          "intersection_count": 8,
+          "patch_count": 140,
+          "intersection_ratio": 0.05714285714285714
+        },
+        "IMG20260101231848_1024x768_frameId_24796.npy": {
+          "intersection_count": 17,
+          "patch_count": 140,
+          "intersection_ratio": 0.12142857142857143
+        },
+        "IMG20260101231906_1024x768_frameId_25327.npy": {
+          "intersection_count": 53,
+          "patch_count": 140,
+          "intersection_ratio": 0.37857142857142856
+        },
+        "IMG20260101233149_1024x768_frameId_314.npy": {
+          "intersection_count": 36,
+          "patch_count": 140,
+          "intersection_ratio": 0.2571428571428571
+        },
+        "IMG20260101233227_1024x768_frameId_1459.npy": {
+          "intersection_count": 8,
+          "patch_count": 140,
+          "intersection_ratio": 0.05714285714285714
+        },
+        "IMG20260101232520_1024x768_frameId_6365.npy": {
+          "intersection_count": 23,
+          "patch_count": 140,
+          "intersection_ratio": 0.16428571428571428
+        },
+        "IMG20260101233720_1024x768_frameId_445.npy": {
+          "intersection_count": 30,
+          "patch_count": 140,
+          "intersection_ratio": 0.21428571428571427
+        },
+        "IMG20260101233742_1024x768_frameId_1106.npy": {
+          "intersection_count": 22,
+          "patch_count": 140,
+          "intersection_ratio": 0.15714285714285714
+        },
+        "IMG20260102012544_1024x768_frameId_245.npy": {
+          "intersection_count": 39,
+          "patch_count": 140,
+          "intersection_ratio": 0.2785714285714286
+        },
+        "IMG20260102012058_1024x768_frameId_1031.npy": {
+          "intersection_count": 50,
+          "patch_count": 140,
+          "intersection_ratio": 0.35714285714285715
+        },
+        "IMG20260102012559_1024x768_frameId_680.npy": {
+          "intersection_count": 54,
+          "patch_count": 140,
+          "intersection_ratio": 0.38571428571428573
+        },
+        "IMG20260102012613_1024x768_frameId_1099.npy": {
+          "intersection_count": 41,
+          "patch_count": 140,
+          "intersection_ratio": 0.29285714285714287
+        },
+        "IMG20260102012808_1024x768_frameId_4496.npy": {
+          "intersection_count": 23,
+          "patch_count": 140,
+          "intersection_ratio": 0.16428571428571428
+        },
+        "IMG20260102012648_1024x768_frameId_2147.npy": {
+          "intersection_count": 95,
+          "patch_count": 140,
+          "intersection_ratio": 0.6785714285714286
+        },
+        "IMG20260102012903_1024x768_frameId_583.npy": {
+          "intersection_count": 51,
+          "patch_count": 140,
+          "intersection_ratio": 0.36428571428571427
+        },
+        "IMG20260102012940_1024x768_frameId_1675.npy": {
+          "intersection_count": 6,
+          "patch_count": 140,
+          "intersection_ratio": 0.04285714285714286
+        },
+        "IMG20260102013416_1024x768_frameId_278.npy": {
+          "intersection_count": 11,
+          "patch_count": 140,
+          "intersection_ratio": 0.07857142857142857
+        },
+        "IMG20260102013326_1024x768_frameId_827.npy": {
+          "intersection_count": 51,
+          "patch_count": 140,
+          "intersection_ratio": 0.36428571428571427
+        },
+        "IMG20260102013606_1024x768_frameId_665.npy": {
+          "intersection_count": 108,
+          "patch_count": 140,
+          "intersection_ratio": 0.7714285714285715
+        },
+        "IMG20260102024923_1024x768_frameId_445.npy": {
+          "intersection_count": 22,
+          "patch_count": 140,
+          "intersection_ratio": 0.15714285714285714
+        },
+        "IMG20260102030506_1024x768_frameId_535.npy": {
+          "intersection_count": 140,
+          "patch_count": 140,
+          "intersection_ratio": 1.0
+        },
+        "IMG20260102025225_1024x768_frameId_394.npy": {
+          "intersection_count": 97,
+          "patch_count": 140,
+          "intersection_ratio": 0.6928571428571428
+        },
+        "IMG20260102030605_1024x768_frameId_2314.npy": {
+          "intersection_count": 15,
+          "patch_count": 140,
+          "intersection_ratio": 0.10714285714285714
+        },
+        "IMG20260102033345_1024x768_frameId_3936.npy": {
+          "intersection_count": 3,
+          "patch_count": 140,
+          "intersection_ratio": 0.02142857142857143
+        },
+        "IMG20260102033429_1024x768_frameId_331.npy": {
+          "intersection_count": 39,
+          "patch_count": 140,
+          "intersection_ratio": 0.2785714285714286
+        },
+        "IMG20260102050018_1024x768_frameId_2228.npy": {
+          "intersection_count": 29,
+          "patch_count": 140,
+          "intersection_ratio": 0.20714285714285716
+        },
+        "IMG20260102034457_1024x768_frameId_4346.npy": {
+          "intersection_count": 50,
+          "patch_count": 140,
+          "intersection_ratio": 0.35714285714285715
+        },
+        "IMG20260102050029_1024x768_frameId_2556.npy": {
+          "intersection_count": 39,
+          "patch_count": 140,
+          "intersection_ratio": 0.2785714285714286
+        },
+        "IMG20260102050842_1024x768_frameId_304.npy": {
+          "intersection_count": 37,
+          "patch_count": 140,
+          "intersection_ratio": 0.2642857142857143
+        },
+        "IMG20260102074608_1024x768_frameId_7463.npy": {
+          "intersection_count": 59,
+          "patch_count": 140,
+          "intersection_ratio": 0.42142857142857143
+        },
+        "IMG20260102051059_1024x768_frameId_331.npy": {
+          "intersection_count": 93,
+          "patch_count": 140,
+          "intersection_ratio": 0.6642857142857143
+        }
+      },
+      "summary": {
+        "count": 60,
+        "mean": 0.2255952380952381,
+        "median": 0.15714285714285714,
+        "std": 0.21293339824031318,
+        "min": 0.0,
+        "max": 1.0
+      }
+    }
+  }
+}

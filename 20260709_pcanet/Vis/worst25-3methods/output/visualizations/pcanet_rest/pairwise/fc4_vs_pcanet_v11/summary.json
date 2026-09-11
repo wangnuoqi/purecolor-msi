@@ -1,0 +1,24 @@
+{
+  "model_a": "fc4",
+  "model_b": "pcanet_v11",
+  "subsets": {
+    "a_only_best": [
+      "IMG20260116054624_1024x768_frameId_638"
+    ],
+    "a_only_worst": [
+      "IMG20260101060034_1024x768_frameId_16550"
+    ],
+    "b_only_best": [
+      "IMG20260103095737_1024x768_frameId_294"
+    ],
+    "b_only_worst": [
+      "IMG20260116054624_1024x768_frameId_638"
+    ],
+    "best_overlap": [
+      "IMG20260101055756_1024x768_frameId_12075"
+    ],
+    "worst_overlap": [
+      "IMG20260106074537_1024x768_frameId_4771"
+    ]
+  }
+}

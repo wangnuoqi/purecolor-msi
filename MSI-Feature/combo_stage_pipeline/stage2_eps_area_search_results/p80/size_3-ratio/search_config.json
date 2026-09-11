@@ -1,0 +1,16 @@
+{
+  "percentile": 80.0,
+  "group_size": 3,
+  "eps_start": 0.001,
+  "eps_stop": 0.02,
+  "eps_step": 0.001,
+  "min_samples_start": 2,
+  "min_samples_stop": 6,
+  "win_h": 48,
+  "win_w": 48,
+  "stride_h": 24,
+  "stride_w": 24,
+  "coord_mode": "sum_ratio",
+  "image_pure_area_threshold": 0.6,
+  "score_metric": "pure_acc_plus_mix_acc"
+}

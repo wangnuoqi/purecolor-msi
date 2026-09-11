@@ -1,0 +1,36 @@
+{
+  "combo_tokens": [
+    "123",
+    "456",
+    "789",
+    "147",
+    "258",
+    "369"
+  ],
+  "majority_rule": "at_least_3_same_combo_predictions",
+  "summary": {
+    "total_images": 120,
+    "accuracy_all": 0.7916666666666666,
+    "accuracy_pure": 0.9333333333333333,
+    "accuracy_mix": 0.65,
+    "mix_precision": 0.9069767441860465,
+    "mix_recall": 0.65,
+    "mix_f1": 0.7572815533980582,
+    "confusion_matrix": {
+      "labels": [
+        "pure",
+        "mix"
+      ],
+      "rows_gt_cols_pred": [
+        [
+          56,
+          4
+        ],
+        [
+          21,
+          39
+        ]
+      ]
+    }
+  }
+}

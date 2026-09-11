@@ -1,0 +1,29 @@
+[
+  {
+    "image_name": "pure_0250.png",
+    "image_path": "/tmp/rg_coord_qnorm_single_0250/pure_0250.png",
+    "gt_label": "pure",
+    "metric_threshold": 1.004,
+    "image_pure_area_threshold": 0.6,
+    "dbscan_eps": 0.007,
+    "dbscan_min_samples": 2,
+    "win_h": 8,
+    "win_w": 8,
+    "stride_h": 4,
+    "stride_w": 4,
+    "total_patch_count": 165,
+    "q_ratio_mean": 1.0048858741499453,
+    "q_ratio_median": 1.0032504328607486,
+    "q_ratio_min": 1.000066468422508,
+    "q_ratio_max": 1.0353784156476395,
+    "pred_label": "mix",
+    "pure_area_ratio": 0.23958333333333334,
+    "pure_patch_ratio": 0.5393939393939394,
+    "clustered_patch_ratio": 0.15151515151515152,
+    "is_correct": 0,
+    "images_dir": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/purecolor-vis/mean-median-vis/testinput-blf-q-proj-sw/qnorm-rgraw-single-0250-th1004/eps-0.007/images",
+    "metadata_dir": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/purecolor-vis/mean-median-vis/testinput-blf-q-proj-sw/qnorm-rgraw-single-0250-th1004/eps-0.007/metadata",
+    "case_png": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/purecolor-vis/mean-median-vis/testinput-blf-q-proj-sw/qnorm-rgraw-single-0250-th1004/eps-0.007/images/pure_0250.png",
+    "info_html": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/purecolor-vis/mean-median-vis/testinput-blf-q-proj-sw/qnorm-rgraw-single-0250-th1004/eps-0.007/metadata/pure_0250.html"
+  }
+]

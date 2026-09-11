@@ -1,0 +1,17 @@
+{
+  "metrics_path": "/mnt/d/nuoqi/Pure-Color/RGB-RGB-pipeline/step1 result l2norm/per_image_patch_metrics.json",
+  "num_pure_patches": 8250,
+  "num_mix_patches": 8250,
+  "decision_rule": "predict pure patch when q_ratio <= threshold",
+  "search_rule": "maximize pure_keep_rate - mix_keep_rate over all training patches",
+  "min_pure_keep_rate": 0.6,
+  "threshold_min": 1.0,
+  "threshold_max": 1.0055,
+  "threshold_step": 0.0001,
+  "best_threshold": {
+    "threshold": 1.005,
+    "pure_keep_rate": 0.8906666666666667,
+    "mix_keep_rate": 0.6419393939393939,
+    "score": 0.2487272727272728
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "checkpoint_path": "models/pcanet_v25_ablation_msi_uniform_safe3_binary/pcanet_v25_ablation_msi_uniform_safe3_binary_best.pth",
+  "official_epcc_checkpoint": "/mnt/d/nuoqi/Pure-Color/20260709_methods/epcc-master/epcc-master/checkpoints/epcc#renorm#rgb_input_resize16&training#val/best.ckpt",
+  "task_name": "pcanet_v25_ablation_msi_uniform_safe3_binary",
+  "split_txt": "/mnt/d/nuoqi/Pure-Color/20260709_pcanet/Dataset/testv2.txt",
+  "num_samples": 76,
+  "device": "cuda:0",
+  "angular_stats_deg": {
+    "epcc_base": {
+      "mean": 3.1804889073889506,
+      "median": 1.767459511756897,
+      "trimean": 2.0896862000226974,
+      "best25": 0.6428095643457613,
+      "worst25": 8.061551294828716
+    },
+    "branch": {
+      "mean": 10.581765337994224,
+      "median": 6.332431316375732,
+      "trimean": 7.144257619976997,
+      "best25": 1.9858615523890446,
+      "worst25": 26.29660782061125
+    },
+    "v25_final": {
+      "mean": 2.8812538477543153,
+      "median": 2.0705978870391846,
+      "trimean": 2.183194525539875,
+      "best25": 0.5528289009081689,
+      "worst25": 6.791892089341816
+    }
+  },
+  "safety_metrics": {
+    "final_better_than_base": 38,
+    "final_equal_to_base": 5,
+    "final_worse_than_base": 33,
+    "mean_final_minus_base_deg": -0.299235058066092,
+    "max_final_minus_base_deg": 3.3142964839935303,
+    "base_under_3deg_count": 53,
+    "base_under_3deg_final_worse": 27,
+    "base_under_3deg_final_mean_deg": 1.6449456167108607
+  },
+  "cross_worst25": {
+    "epcc_worst25_count": 19,
+    "epcc_worst25_epcc_mean_deg": 8.061551294828716,
+    "epcc_worst25_v25_mean_deg": 6.189381047299034,
+    "epcc_worst25_v25_better": 15,
+    "epcc_worst25_v25_worse": 4,
+    "v25_worst25_count": 19,
+    "v25_worst25_epcc_mean_deg": 7.060451789906151,
+    "v25_worst25_v25_mean_deg": 6.791892089341816,
+    "v25_worst25_epcc_better": 10,
+    "v25_worst25_v25_better": 9,
+    "base_worst25_and_v25_worst25_overlap": 13,
+    "v25_worst25_epcc_under_3deg": 4
+  },
+  "confidence_stats": {
+    "mean": 0.8151556279675658,
+    "min": 7.750398367534217e-07,
+    "max": 0.999902606010437
+  }
+}

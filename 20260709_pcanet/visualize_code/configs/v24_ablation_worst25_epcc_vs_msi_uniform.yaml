@@ -1,0 +1,21 @@
+# V24 ablation: compare official EPCC with the MSI-covariance uniform model.
+# The sample lists contain the three worst-25 subsets used in the analysis.
+gt_dir: '/mnt/d/nuoqi/Pure-Color/20260624_msiawb/rgb_wp'
+png_dir: '/mnt/d/nuoqi/Pure-Color/20260624_msiawb/rgb_input_resize16'
+# The renderer accepts PNG files for jpg_dir as well. Using resize16 here keeps
+# both the frameId samples and the newer bare-ID samples resolvable.
+jpg_dir: '/mnt/d/nuoqi/Pure-Color/20260624_msiawb/rgb_input_resize16'
+output_root: '/mnt/d/nuoqi/Pure-Color/20260709_pcanet/Vis/worst25-epccvsv24-v2/rendered'
+
+sample_txts:
+  - '/mnt/d/nuoqi/Pure-Color/20260709_pcanet/Vis/worst25-epccvsv24-v2/common_worst25.txt'
+  - '/mnt/d/nuoqi/Pure-Color/20260709_pcanet/Vis/worst25-epccvsv24-v2/epcc_only_worst25.txt'
+  - '/mnt/d/nuoqi/Pure-Color/20260709_pcanet/Vis/worst25-epccvsv24-v2/v24_only_worst25.txt'
+
+models:
+  - name: EPCC
+    type: epcc_result_json
+    path: '/mnt/d/nuoqi/Pure-Color/20260709_methods/epcc-master/epcc-master/awb_output/rgb_input_resize16&testv2/epcc#renorm#rgb_input_resize16&training#val/result.json'
+  - name: V24-MSI-uniform
+    type: pcanet_sample_predictions
+    path: '/mnt/d/nuoqi/Pure-Color/20260709_pcanet/awb-output/v24-ablation/pcanet_v24_ablation_msi_uniform/testv2/pcanet_v24_ablation_msi_uniform_best/sample_predictions.json'

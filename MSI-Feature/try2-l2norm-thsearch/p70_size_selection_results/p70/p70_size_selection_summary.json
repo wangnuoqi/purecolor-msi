@@ -1,0 +1,416 @@
+{
+  "percentile": 70.0,
+  "win_h": 48,
+  "win_w": 48,
+  "stride_h": 24,
+  "stride_w": 24,
+  "size_configs": [
+    {
+      "group_size": 3,
+      "combo_tokens": [
+        "278",
+        "267",
+        "236"
+      ],
+      "combo_channels": [
+        [
+          2,
+          7,
+          8
+        ],
+        [
+          2,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "threshold_values": [
+        1.3126112783892006,
+        1.3140725729493594,
+        1.3167224497985481
+      ],
+      "mean_threshold": 1.3144687670457027,
+      "min_combo_fraction": 0.6666666666666666
+    },
+    {
+      "group_size": 4,
+      "combo_tokens": [
+        "158",
+        "156",
+        "467",
+        "457"
+      ],
+      "combo_channels": [
+        [
+          1,
+          5,
+          8
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          4,
+          6,
+          7
+        ],
+        [
+          4,
+          5,
+          7
+        ]
+      ],
+      "threshold_values": [
+        0.6334393463378366,
+        0.6341218423524946,
+        0.6381805981092857,
+        0.6383837533947667
+      ],
+      "mean_threshold": 0.6360313850485959,
+      "min_combo_fraction": 0.75
+    }
+  ],
+  "pure": [
+    {
+      "image_name": "IMG20260202181654_1024x768_frameId_1980.npy",
+      "dataset": "pure",
+      "combo_count": 3,
+      "intersection_patch_count": 105,
+      "patch_count": 140,
+      "consistency_ratio": 0.75,
+      "combo_tokens": [
+        "278",
+        "267",
+        "236"
+      ],
+      "group_size": 3,
+      "combo_channels": [
+        [
+          2,
+          7,
+          8
+        ],
+        [
+          2,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "threshold_values": [
+        1.3126112783892006,
+        1.3140725729493594,
+        1.3167224497985481
+      ],
+      "mean_threshold": 1.3144687670457027,
+      "min_combo_fraction": 0.6666666666666666
+    },
+    {
+      "image_name": "IMG20260202181654_1024x768_frameId_1980.npy",
+      "dataset": "pure",
+      "combo_count": 4,
+      "intersection_patch_count": 53,
+      "patch_count": 140,
+      "consistency_ratio": 0.37857142857142856,
+      "combo_tokens": [
+        "158",
+        "156",
+        "467",
+        "457"
+      ],
+      "group_size": 4,
+      "combo_channels": [
+        [
+          1,
+          5,
+          8
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          4,
+          6,
+          7
+        ],
+        [
+          4,
+          5,
+          7
+        ]
+      ],
+      "threshold_values": [
+        0.6334393463378366,
+        0.6341218423524946,
+        0.6381805981092857,
+        0.6383837533947667
+      ],
+      "mean_threshold": 0.6360313850485959,
+      "min_combo_fraction": 0.75
+    },
+    {
+      "image_name": "IMG20260125064240_1024x768_frameId_388.npy",
+      "dataset": "pure",
+      "combo_count": 3,
+      "intersection_patch_count": 55,
+      "patch_count": 140,
+      "consistency_ratio": 0.39285714285714285,
+      "combo_tokens": [
+        "278",
+        "267",
+        "236"
+      ],
+      "group_size": 3,
+      "combo_channels": [
+        [
+          2,
+          7,
+          8
+        ],
+        [
+          2,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "threshold_values": [
+        1.3126112783892006,
+        1.3140725729493594,
+        1.3167224497985481
+      ],
+      "mean_threshold": 1.3144687670457027,
+      "min_combo_fraction": 0.6666666666666666
+    },
+    {
+      "image_name": "IMG20260125064240_1024x768_frameId_388.npy",
+      "dataset": "pure",
+      "combo_count": 4,
+      "intersection_patch_count": 25,
+      "patch_count": 140,
+      "consistency_ratio": 0.17857142857142858,
+      "combo_tokens": [
+        "158",
+        "156",
+        "467",
+        "457"
+      ],
+      "group_size": 4,
+      "combo_channels": [
+        [
+          1,
+          5,
+          8
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          4,
+          6,
+          7
+        ],
+        [
+          4,
+          5,
+          7
+        ]
+      ],
+      "threshold_values": [
+        0.6334393463378366,
+        0.6341218423524946,
+        0.6381805981092857,
+        0.6383837533947667
+      ],
+      "mean_threshold": 0.6360313850485959,
+      "min_combo_fraction": 0.75
+    },
+    {
+      "image_name": "IMG20260114231907_1024x768_frameId_18880.npy",
+      "dataset": "pure",
+      "combo_count": 3,
+      "intersection_patch_count": 57,
+      "patch_count": 140,
+      "consistency_ratio": 0.40714285714285714,
+      "combo_tokens": [
+        "278",
+        "267",
+        "236"
+      ],
+      "group_size": 3,
+      "combo_channels": [
+        [
+          2,
+          7,
+          8
+        ],
+        [
+          2,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "threshold_values": [
+        1.3126112783892006,
+        1.3140725729493594,
+        1.3167224497985481
+      ],
+      "mean_threshold": 1.3144687670457027,
+      "min_combo_fraction": 0.6666666666666666
+    },
+    {
+      "image_name": "IMG20260114231907_1024x768_frameId_18880.npy",
+      "dataset": "pure",
+      "combo_count": 4,
+      "intersection_patch_count": 83,
+      "patch_count": 140,
+      "consistency_ratio": 0.5928571428571429,
+      "combo_tokens": [
+        "158",
+        "156",
+        "467",
+        "457"
+      ],
+      "group_size": 4,
+      "combo_channels": [
+        [
+          1,
+          5,
+          8
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          4,
+          6,
+          7
+        ],
+        [
+          4,
+          5,
+          7
+        ]
+      ],
+      "threshold_values": [
+        0.6334393463378366,
+        0.6341218423524946,
+        0.6381805981092857,
+        0.6383837533947667
+      ],
+      "mean_threshold": 0.6360313850485959,
+      "min_combo_fraction": 0.75
+    }
+  ],
+  "mix": [
+    {
+      "image_name": "IMG20260101054907_1024x768_frameId_1575.npy",
+      "dataset": "mix",
+      "combo_count": 3,
+      "intersection_patch_count": 44,
+      "patch_count": 140,
+      "consistency_ratio": 0.3142857142857143,
+      "combo_tokens": [
+        "278",
+        "267",
+        "236"
+      ],
+      "group_size": 3,
+      "combo_channels": [
+        [
+          2,
+          7,
+          8
+        ],
+        [
+          2,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "threshold_values": [
+        1.3126112783892006,
+        1.3140725729493594,
+        1.3167224497985481
+      ],
+      "mean_threshold": 1.3144687670457027,
+      "min_combo_fraction": 0.6666666666666666
+    },
+    {
+      "image_name": "IMG20260101054907_1024x768_frameId_1575.npy",
+      "dataset": "mix",
+      "combo_count": 4,
+      "intersection_patch_count": 42,
+      "patch_count": 140,
+      "consistency_ratio": 0.3,
+      "combo_tokens": [
+        "158",
+        "156",
+        "467",
+        "457"
+      ],
+      "group_size": 4,
+      "combo_channels": [
+        [
+          1,
+          5,
+          8
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          4,
+          6,
+          7
+        ],
+        [
+          4,
+          5,
+          7
+        ]
+      ],
+      "threshold_values": [
+        0.6334393463378366,
+        0.6341218423524946,
+        0.6381805981092857,
+        0.6383837533947667
+      ],
+      "mean_threshold": 0.6360313850485959,
+      "min_combo_fraction": 0.75
+    }
+  ]
+}

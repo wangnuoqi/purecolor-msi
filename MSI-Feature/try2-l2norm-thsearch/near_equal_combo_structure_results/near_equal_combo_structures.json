@@ -1,0 +1,6561 @@
+{
+  "description": "Enumerated near-equal combo structures whose pure-data percentile thresholds lie within tolerance. Each combo keeps its own threshold and reports where that threshold falls in mix.",
+  "num_pure_images": 60,
+  "num_mix_images": 60,
+  "tolerance": 0.005,
+  "min_group_size": 2,
+  "max_group_size": 6,
+  "percentile_rows": [
+    {
+      "percentile": 60.0,
+      "structure_count": 51,
+      "size_counts": {
+        "5": 1,
+        "4": 4,
+        "3": 12,
+        "2": 34
+      },
+      "structures": [
+        {
+          "group_size": 5,
+          "combo_tokens": [
+            "248",
+            "246",
+            "236",
+            "267",
+            "278"
+          ],
+          "combo_channels": [
+            [
+              2,
+              4,
+              8
+            ],
+            [
+              2,
+              4,
+              6
+            ],
+            [
+              2,
+              3,
+              6
+            ],
+            [
+              2,
+              6,
+              7
+            ],
+            [
+              2,
+              7,
+              8
+            ]
+          ],
+          "threshold_values": [
+            1.1027185243354376,
+            1.10277808721882,
+            1.103568354063923,
+            1.1039221967002315,
+            1.1047989371247449
+          ],
+          "threshold_min": 1.1027185243354376,
+          "threshold_max": 1.1047989371247449,
+          "threshold_span": 0.002080412789307262,
+          "per_combo": [
+            {
+              "combo_token": "248",
+              "combo_channels": [
+                2,
+                4,
+                8
+              ],
+              "threshold": 1.1027185243354376,
+              "mix_percentile_of_threshold": 39.14285714285714
+            },
+            {
+              "combo_token": "246",
+              "combo_channels": [
+                2,
+                4,
+                6
+              ],
+              "threshold": 1.10277808721882,
+              "mix_percentile_of_threshold": 38.904761904761905
+            },
+            {
+              "combo_token": "236",
+              "combo_channels": [
+                2,
+                3,
+                6
+              ],
+              "threshold": 1.103568354063923,
+              "mix_percentile_of_threshold": 35.464285714285715
+            },
+            {
+              "combo_token": "267",
+              "combo_channels": [
+                2,
+                6,
+                7
+              ],
+              "threshold": 1.1039221967002315,
+              "mix_percentile_of_threshold": 37.25
+            },
+            {
+              "combo_token": "278",
+              "combo_channels": [
+                2,
+                7,
+                8
+              ],
+              "threshold": 1.1047989371247449,
+              "mix_percentile_of_threshold": 37.36904761904762
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 5,
+            "mean": 37.62619047619047,
+            "median": 37.36904761904762,
+            "min": 35.464285714285715,
+            "max": 39.14285714285714
+          }
+        },
+        {
+          "group_size": 4,
+          "combo_tokens": [
+            "248",
+            "246",
+            "236",
+            "267"
+          ],
+          "combo_channels": [
+            [
+              2,
+              4,
+              8
+            ],
+            [
+              2,
+              4,
+              6
+            ],
+            [
+              2,
+              3,
+              6
+            ],
+            [
+              2,
+              6,
+              7
+            ]
+          ],
+          "threshold_values": [
+            1.1027185243354376,
+            1.10277808721882,
+            1.103568354063923,
+            1.1039221967002315
+          ],
+          "threshold_min": 1.1027185243354376,
+          "threshold_max": 1.1039221967002315,
+          "threshold_span": 0.0012036723647939063,
+          "per_combo": [
+            {
+              "combo_token": "248",
+              "combo_channels": [
+                2,
+                4,
+                8
+              ],
+              "threshold": 1.1027185243354376,
+              "mix_percentile_of_threshold": 39.14285714285714
+            },
+            {
+              "combo_token": "246",
+              "combo_channels": [
+                2,
+                4,
+                6
+              ],
+              "threshold": 1.10277808721882,
+              "mix_percentile_of_threshold": 38.904761904761905
+            },
+            {
+              "combo_token": "236",
+              "combo_channels": [
+                2,
+                3,
+                6
+              ],
+              "threshold": 1.103568354063923,
+              "mix_percentile_of_threshold": 35.464285714285715
+            },
+            {
+              "combo_token": "267",
+              "combo_channels": [
+                2,
+                6,
+                7
+              ],
+              "threshold": 1.1039221967002315,
+              "mix_percentile_of_threshold": 37.25
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 4,
+            "mean": 37.69047619047619,
+            "median": 38.07738095238095,
+            "min": 35.464285714285715,
+            "max": 39.14285714285714
+          }
+        },
+        {
+          "group_size": 4,
+          "combo_tokens": [
+            "246",
+            "236",
+            "267",
+            "278"
+          ],
+          "combo_channels": [
+            [
+              2,
+              4,
+              6
+            ],
+            [
+              2,
+              3,
+              6
+            ],
+            [
+              2,
+              6,
+              7
+            ],
+            [
+              2,
+              7,
+              8
+            ]
+          ],
+          "threshold_values": [
+            1.10277808721882,
+            1.103568354063923,
+            1.1039221967002315,
+            1.1047989371247449
+          ],
+          "threshold_min": 1.10277808721882,
+          "threshold_max": 1.1047989371247449,
+          "threshold_span": 0.002020849905924882,
+          "per_combo": [
+            {
+              "combo_token": "246",
+              "combo_channels": [
+                2,
+                4,
+                6
+              ],
+              "threshold": 1.10277808721882,
+              "mix_percentile_of_threshold": 38.904761904761905
+            },
+            {
+              "combo_token": "236",
+              "combo_channels": [
+                2,
+                3,
+                6
+              ],
+              "threshold": 1.103568354063923,
+              "mix_percentile_of_threshold": 35.464285714285715
+            },
+            {
+              "combo_token": "267",
+              "combo_channels": [
+                2,
+                6,
+                7
+              ],
+              "threshold": 1.1039221967002315,
+              "mix_percentile_of_threshold": 37.25
+            },
+            {
+              "combo_token": "278",
+              "combo_channels": [
+                2,
+                7,
+                8
+              ],
+              "threshold": 1.1047989371247449,
+              "mix_percentile_of_threshold": 37.36904761904762
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 4,
+            "mean": 37.24702380952381,
+            "median": 37.30952380952381,
+            "min": 35.464285714285715,
+            "max": 38.904761904761905
+          }
+        },
+        {
+          "group_size": 4,
+          "combo_tokens": [
+            "478",
+            "457",
+            "378",
+            "368"
+          ],
+          "combo_channels": [
+            [
+              4,
+              7,
+              8
+            ],
+            [
+              4,
+              5,
+              7
+            ],
+            [
+              3,
+              7,
+              8
+            ],
+            [
+              3,
+              6,
+              8
+            ]
+          ],
+          "threshold_values": [
+            0.5137383539873132,
+            0.5138034083712043,
+            0.5156274061633476,
+            0.5159956072636334
+          ],
+          "threshold_min": 0.5137383539873132,
+          "threshold_max": 0.5159956072636334,
+          "threshold_span": 0.0022572532763202036,
+          "per_combo": [
+            {
+              "combo_token": "478",
+              "combo_channels": [
+                4,
+                7,
+                8
+              ],
+              "threshold": 0.5137383539873132,
+              "mix_percentile_of_threshold": 45.44047619047619
+            },
+            {
+              "combo_token": "457",
+              "combo_channels": [
+                4,
+                5,
+                7
+              ],
+              "threshold": 0.5138034083712043,
+              "mix_percentile_of_threshold": 36.797619047619044
+            },
+            {
+              "combo_token": "378",
+              "combo_channels": [
+                3,
+                7,
+                8
+              ],
+              "threshold": 0.5156274061633476,
+              "mix_percentile_of_threshold": 34.464285714285715
+            },
+            {
+              "combo_token": "368",
+              "combo_channels": [
+                3,
+                6,
+                8
+              ],
+              "threshold": 0.5159956072636334,
+              "mix_percentile_of_threshold": 40.023809523809526
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 4,
+            "mean": 39.18154761904762,
+            "median": 38.410714285714285,
+            "min": 34.464285714285715,
+            "max": 45.44047619047619
+          }
+        },
+        {
+          "group_size": 4,
+          "combo_tokens": [
+            "139",
+            "349",
+            "124",
+            "268"
+          ],
+          "combo_channels": [
+            [
+              1,
+              3,
+              9
+            ],
+            [
+              3,
+              4,
+              9
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              2,
+              6,
+              8
+            ]
+          ],
+          "threshold_values": [
+            1.0276169708491831,
+            1.0294067766167456,
+            1.032145052832597,
+            1.0323386030290607
+          ],
+          "threshold_min": 1.0276169708491831,
+          "threshold_max": 1.0323386030290607,
+          "threshold_span": 0.004721632179877533,
+          "per_combo": [
+            {
+              "combo_token": "139",
+              "combo_channels": [
+                1,
+                3,
+                9
+              ],
+              "threshold": 1.0276169708491831,
+              "mix_percentile_of_threshold": 42.26190476190476
+            },
+            {
+              "combo_token": "349",
+              "combo_channels": [
+                3,
+                4,
+                9
+              ],
+              "threshold": 1.0294067766167456,
+              "mix_percentile_of_threshold": 43.88095238095238
+            },
+            {
+              "combo_token": "124",
+              "combo_channels": [
+                1,
+                2,
+                4
+              ],
+              "threshold": 1.032145052832597,
+              "mix_percentile_of_threshold": 37.92857142857143
+            },
+            {
+              "combo_token": "268",
+              "combo_channels": [
+                2,
+                6,
+                8
+              ],
+              "threshold": 1.0323386030290607,
+              "mix_percentile_of_threshold": 38.57142857142858
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 4,
+            "mean": 40.660714285714285,
+            "median": 40.41666666666667,
+            "min": 37.92857142857143,
+            "max": 43.88095238095238
+          }
+        },
+        {
+          "group_size": 3,
+          "combo_tokens": [
+            "248",
+            "246",
+            "236"
+          ],
+          "combo_channels": [
+            [
+              2,
+              4,
+              8
+            ],
+            [
+              2,
+              4,
+              6
+            ],
+            [
+              2,
+              3,
+              6
+            ]
+          ],
+          "threshold_values": [
+            1.1027185243354376,
+            1.10277808721882,
+            1.103568354063923
+          ],
+          "threshold_min": 1.1027185243354376,
+          "threshold_max": 1.103568354063923,
+          "threshold_span": 0.0008498297284853518,
+          "per_combo": [
+            {
+              "combo_token": "248",
+              "combo_channels": [
+                2,
+                4,
+                8
+              ],
+              "threshold": 1.1027185243354376,
+              "mix_percentile_of_threshold": 39.14285714285714
+            },
+            {
+              "combo_token": "246",
+              "combo_channels": [
+                2,
+                4,
+                6
+              ],
+              "threshold": 1.10277808721882,
+              "mix_percentile_of_threshold": 38.904761904761905
+            },
+            {
+              "combo_token": "236",
+              "combo_channels": [
+                2,
+                3,
+                6
+              ],
+              "threshold": 1.103568354063923,
+              "mix_percentile_of_threshold": 35.464285714285715
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 3,
+            "mean": 37.83730158730159,
+            "median": 38.904761904761905,
+            "min": 35.464285714285715,
+            "max": 39.14285714285714
+          }
+        },
+        {
+          "group_size": 3,
+          "combo_tokens": [
+            "246",
+            "236",
+            "267"
+          ],
+          "combo_channels": [
+            [
+              2,
+              4,
+              6
+            ],
+            [
+              2,
+              3,
+              6
+            ],
+            [
+              2,
+              6,
+              7
+            ]
+          ],
+          "threshold_values": [
+            1.10277808721882,
+            1.103568354063923,
+            1.1039221967002315
+          ],
+          "threshold_min": 1.10277808721882,
+          "threshold_max": 1.1039221967002315,
+          "threshold_span": 0.001144109481411526,
+          "per_combo": [
+            {
+              "combo_token": "246",
+              "combo_channels": [
+                2,
+                4,
+                6
+              ],
+              "threshold": 1.10277808721882,
+              "mix_percentile_of_threshold": 38.904761904761905
+            },
+            {
+              "combo_token": "236",
+              "combo_channels": [
+                2,
+                3,
+                6
+              ],
+              "threshold": 1.103568354063923,
+              "mix_percentile_of_threshold": 35.464285714285715
+            },
+            {
+              "combo_token": "267",
+              "combo_channels": [
+                2,
+                6,
+                7
+              ],
+              "threshold": 1.1039221967002315,
+              "mix_percentile_of_threshold": 37.25
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 3,
+            "mean": 37.20634920634921,
+            "median": 37.25,
+            "min": 35.464285714285715,
+            "max": 38.904761904761905
+          }
+        },
+        {
+          "group_size": 3,
+          "combo_tokens": [
+            "236",
+            "267",
+            "278"
+          ],
+          "combo_channels": [
+            [
+              2,
+              3,
+              6
+            ],
+            [
+              2,
+              6,
+              7
+            ],
+            [
+              2,
+              7,
+              8
+            ]
+          ],
+          "threshold_values": [
+            1.103568354063923,
+            1.1039221967002315,
+            1.1047989371247449
+          ],
+          "threshold_min": 1.103568354063923,
+          "threshold_max": 1.1047989371247449,
+          "threshold_span": 0.0012305830608219104,
+          "per_combo": [
+            {
+              "combo_token": "236",
+              "combo_channels": [
+                2,
+                3,
+                6
+              ],
+              "threshold": 1.103568354063923,
+              "mix_percentile_of_threshold": 35.464285714285715
+            },
+            {
+              "combo_token": "267",
+              "combo_channels": [
+                2,
+                6,
+                7
+              ],
+              "threshold": 1.1039221967002315,
+              "mix_percentile_of_threshold": 37.25
+            },
+            {
+              "combo_token": "278",
+              "combo_channels": [
+                2,
+                7,
+                8
+              ],
+              "threshold": 1.1047989371247449,
+              "mix_percentile_of_threshold": 37.36904761904762
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 3,
+            "mean": 36.69444444444445,
+            "median": 37.25,
+            "min": 35.464285714285715,
+            "max": 37.36904761904762
+          }
+        },
+        {
+          "group_size": 3,
+          "combo_tokens": [
+            "569",
+            "589",
+            "179"
+          ],
+          "combo_channels": [
+            [
+              5,
+              6,
+              9
+            ],
+            [
+              5,
+              8,
+              9
+            ],
+            [
+              1,
+              7,
+              9
+            ]
+          ],
+          "threshold_values": [
+            0.8685353575896837,
+            0.8685436525891256,
+            0.8698808404771926
+          ],
+          "threshold_min": 0.8685353575896837,
+          "threshold_max": 0.8698808404771926,
+          "threshold_span": 0.0013454828875089087,
+          "per_combo": [
+            {
+              "combo_token": "569",
+              "combo_channels": [
+                5,
+                6,
+                9
+              ],
+              "threshold": 0.8685353575896837,
+              "mix_percentile_of_threshold": 40.833333333333336
+            },
+            {
+              "combo_token": "589",
+              "combo_channels": [
+                5,
+                8,
+                9
+              ],
+              "threshold": 0.8685436525891256,
+              "mix_percentile_of_threshold": 41.095238095238095
+            },
+            {
+              "combo_token": "179",
+              "combo_channels": [
+                1,
+                7,
+                9
+              ],
+              "threshold": 0.8698808404771926,
+              "mix_percentile_of_threshold": 47.16666666666667
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 3,
+            "mean": 43.03174603174603,
+            "median": 41.095238095238095,
+            "min": 40.833333333333336,
+            "max": 47.16666666666667
+          }
+        },
+        {
+          "group_size": 3,
+          "combo_tokens": [
+            "478",
+            "457",
+            "378"
+          ],
+          "combo_channels": [
+            [
+              4,
+              7,
+              8
+            ],
+            [
+              4,
+              5,
+              7
+            ],
+            [
+              3,
+              7,
+              8
+            ]
+          ],
+          "threshold_values": [
+            0.5137383539873132,
+            0.5138034083712043,
+            0.5156274061633476
+          ],
+          "threshold_min": 0.5137383539873132,
+          "threshold_max": 0.5156274061633476,
+          "threshold_span": 0.0018890521760344114,
+          "per_combo": [
+            {
+              "combo_token": "478",
+              "combo_channels": [
+                4,
+                7,
+                8
+              ],
+              "threshold": 0.5137383539873132,
+              "mix_percentile_of_threshold": 45.44047619047619
+            },
+            {
+              "combo_token": "457",
+              "combo_channels": [
+                4,
+                5,
+                7
+              ],
+              "threshold": 0.5138034083712043,
+              "mix_percentile_of_threshold": 36.797619047619044
+            },
+            {
+              "combo_token": "378",
+              "combo_channels": [
+                3,
+                7,
+                8
+              ],
+              "threshold": 0.5156274061633476,
+              "mix_percentile_of_threshold": 34.464285714285715
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 3,
+            "mean": 38.90079365079365,
+            "median": 36.797619047619044,
+            "min": 34.464285714285715,
+            "max": 45.44047619047619
+          }
+        },
+        {
+          "group_size": 3,
+          "combo_tokens": [
+            "457",
+            "378",
+            "368"
+          ],
+          "combo_channels": [
+            [
+              4,
+              5,
+              7
+            ],
+            [
+              3,
+              7,
+              8
+            ],
+            [
+              3,
+              6,
+              8
+            ]
+          ],
+          "threshold_values": [
+            0.5138034083712043,
+            0.5156274061633476,
+            0.5159956072636334
+          ],
+          "threshold_min": 0.5138034083712043,
+          "threshold_max": 0.5159956072636334,
+          "threshold_span": 0.0021921988924290536,
+          "per_combo": [
+            {
+              "combo_token": "457",
+              "combo_channels": [
+                4,
+                5,
+                7
+              ],
+              "threshold": 0.5138034083712043,
+              "mix_percentile_of_threshold": 36.797619047619044
+            },
+            {
+              "combo_token": "378",
+              "combo_channels": [
+                3,
+                7,
+                8
+              ],
+              "threshold": 0.5156274061633476,
+              "mix_percentile_of_threshold": 34.464285714285715
+            },
+            {
+              "combo_token": "368",
+              "combo_channels": [
+                3,
+                6,
+                8
+              ],
+              "threshold": 0.5159956072636334,
+              "mix_percentile_of_threshold": 40.023809523809526
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 3,
+            "mean": 37.095238095238095,
+            "median": 36.797619047619044,
+            "min": 34.464285714285715,
+            "max": 40.023809523809526
+          }
+        },
+        {
+          "group_size": 3,
+          "combo_tokens": [
+            "349",
+            "124",
+            "268"
+          ],
+          "combo_channels": [
+            [
+              3,
+              4,
+              9
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              2,
+              6,
+              8
+            ]
+          ],
+          "threshold_values": [
+            1.0294067766167456,
+            1.032145052832597,
+            1.0323386030290607
+          ],
+          "threshold_min": 1.0294067766167456,
+          "threshold_max": 1.0323386030290607,
+          "threshold_span": 0.0029318264123150417,
+          "per_combo": [
+            {
+              "combo_token": "349",
+              "combo_channels": [
+                3,
+                4,
+                9
+              ],
+              "threshold": 1.0294067766167456,
+              "mix_percentile_of_threshold": 43.88095238095238
+            },
+            {
+              "combo_token": "124",
+              "combo_channels": [
+                1,
+                2,
+                4
+              ],
+              "threshold": 1.032145052832597,
+              "mix_percentile_of_threshold": 37.92857142857143
+            },
+            {
+              "combo_token": "268",
+              "combo_channels": [
+                2,
+                6,
+                8
+              ],
+              "threshold": 1.0323386030290607,
+              "mix_percentile_of_threshold": 38.57142857142858
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 3,
+            "mean": 40.12698412698413,
+            "median": 38.57142857142858,
+            "min": 37.92857142857143,
+            "max": 43.88095238095238
+          }
+        },
+        {
+          "group_size": 3,
+          "combo_tokens": [
+            "149",
+            "347",
+            "137"
+          ],
+          "combo_channels": [
+            [
+              1,
+              4,
+              9
+            ],
+            [
+              3,
+              4,
+              7
+            ],
+            [
+              1,
+              3,
+              7
+            ]
+          ],
+          "threshold_values": [
+            0.6539132055190774,
+            0.6556229795672375,
+            0.6572926936478832
+          ],
+          "threshold_min": 0.6539132055190774,
+          "threshold_max": 0.6572926936478832,
+          "threshold_span": 0.003379488128805841,
+          "per_combo": [
+            {
+              "combo_token": "149",
+              "combo_channels": [
+                1,
+                4,
+                9
+              ],
+              "threshold": 0.6539132055190774,
+              "mix_percentile_of_threshold": 42.76190476190476
+            },
+            {
+              "combo_token": "347",
+              "combo_channels": [
+                3,
+                4,
+                7
+              ],
+              "threshold": 0.6556229795672375,
+              "mix_percentile_of_threshold": 38.654761904761905
+            },
+            {
+              "combo_token": "137",
+              "combo_channels": [
+                1,
+                3,
+                7
+              ],
+              "threshold": 0.6572926936478832,
+              "mix_percentile_of_threshold": 35.214285714285715
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 3,
+            "mean": 38.87698412698413,
+            "median": 38.654761904761905,
+            "min": 35.214285714285715,
+            "max": 42.76190476190476
+          }
+        },
+        {
+          "group_size": 3,
+          "combo_tokens": [
+            "347",
+            "137",
+            "346"
+          ],
+          "combo_channels": [
+            [
+              3,
+              4,
+              7
+            ],
+            [
+              1,
+              3,
+              7
+            ],
+            [
+              3,
+              4,
+              6
+            ]
+          ],
+          "threshold_values": [
+            0.6556229795672375,
+            0.6572926936478832,
+            0.6592237961637786
+          ],
+          "threshold_min": 0.6556229795672375,
+          "threshold_max": 0.6592237961637786,
+          "threshold_span": 0.003600816596541101,
+          "per_combo": [
+            {
+              "combo_token": "347",
+              "combo_channels": [
+                3,
+                4,
+                7
+              ],
+              "threshold": 0.6556229795672375,
+              "mix_percentile_of_threshold": 38.654761904761905
+            },
+            {
+              "combo_token": "137",
+              "combo_channels": [
+                1,
+                3,
+                7
+              ],
+              "threshold": 0.6572926936478832,
+              "mix_percentile_of_threshold": 35.214285714285715
+            },
+            {
+              "combo_token": "346",
+              "combo_channels": [
+                3,
+                4,
+                6
+              ],
+              "threshold": 0.6592237961637786,
+              "mix_percentile_of_threshold": 42.607142857142854
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 3,
+            "mean": 38.82539682539683,
+            "median": 38.654761904761905,
+            "min": 35.214285714285715,
+            "max": 42.607142857142854
+          }
+        },
+        {
+          "group_size": 3,
+          "combo_tokens": [
+            "456",
+            "458",
+            "147"
+          ],
+          "combo_channels": [
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              4,
+              5,
+              8
+            ],
+            [
+              1,
+              4,
+              7
+            ]
+          ],
+          "threshold_values": [
+            0.5597917105933563,
+            0.560259881818118,
+            0.5637988991914434
+          ],
+          "threshold_min": 0.5597917105933563,
+          "threshold_max": 0.5637988991914434,
+          "threshold_span": 0.00400718859808713,
+          "per_combo": [
+            {
+              "combo_token": "456",
+              "combo_channels": [
+                4,
+                5,
+                6
+              ],
+              "threshold": 0.5597917105933563,
+              "mix_percentile_of_threshold": 38.726190476190474
+            },
+            {
+              "combo_token": "458",
+              "combo_channels": [
+                4,
+                5,
+                8
+              ],
+              "threshold": 0.560259881818118,
+              "mix_percentile_of_threshold": 38.44047619047619
+            },
+            {
+              "combo_token": "147",
+              "combo_channels": [
+                1,
+                4,
+                7
+              ],
+              "threshold": 0.5637988991914434,
+              "mix_percentile_of_threshold": 40.39285714285714
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 3,
+            "mean": 39.18650793650793,
+            "median": 38.726190476190474,
+            "min": 38.44047619047619,
+            "max": 40.39285714285714
+          }
+        },
+        {
+          "group_size": 3,
+          "combo_tokens": [
+            "367",
+            "478",
+            "457"
+          ],
+          "combo_channels": [
+            [
+              3,
+              6,
+              7
+            ],
+            [
+              4,
+              7,
+              8
+            ],
+            [
+              4,
+              5,
+              7
+            ]
+          ],
+          "threshold_values": [
+            0.5097895359460842,
+            0.5137383539873132,
+            0.5138034083712043
+          ],
+          "threshold_min": 0.5097895359460842,
+          "threshold_max": 0.5138034083712043,
+          "threshold_span": 0.00401387242512008,
+          "per_combo": [
+            {
+              "combo_token": "367",
+              "combo_channels": [
+                3,
+                6,
+                7
+              ],
+              "threshold": 0.5097895359460842,
+              "mix_percentile_of_threshold": 34.86904761904762
+            },
+            {
+              "combo_token": "478",
+              "combo_channels": [
+                4,
+                7,
+                8
+              ],
+              "threshold": 0.5137383539873132,
+              "mix_percentile_of_threshold": 45.44047619047619
+            },
+            {
+              "combo_token": "457",
+              "combo_channels": [
+                4,
+                5,
+                7
+              ],
+              "threshold": 0.5138034083712043,
+              "mix_percentile_of_threshold": 36.797619047619044
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 3,
+            "mean": 39.035714285714285,
+            "median": 36.797619047619044,
+            "min": 34.86904761904762,
+            "max": 45.44047619047619
+          }
+        },
+        {
+          "group_size": 3,
+          "combo_tokens": [
+            "139",
+            "349",
+            "124"
+          ],
+          "combo_channels": [
+            [
+              1,
+              3,
+              9
+            ],
+            [
+              3,
+              4,
+              9
+            ],
+            [
+              1,
+              2,
+              4
+            ]
+          ],
+          "threshold_values": [
+            1.0276169708491831,
+            1.0294067766167456,
+            1.032145052832597
+          ],
+          "threshold_min": 1.0276169708491831,
+          "threshold_max": 1.032145052832597,
+          "threshold_span": 0.004528081983413923,
+          "per_combo": [
+            {
+              "combo_token": "139",
+              "combo_channels": [
+                1,
+                3,
+                9
+              ],
+              "threshold": 1.0276169708491831,
+              "mix_percentile_of_threshold": 42.26190476190476
+            },
+            {
+              "combo_token": "349",
+              "combo_channels": [
+                3,
+                4,
+                9
+              ],
+              "threshold": 1.0294067766167456,
+              "mix_percentile_of_threshold": 43.88095238095238
+            },
+            {
+              "combo_token": "124",
+              "combo_channels": [
+                1,
+                2,
+                4
+              ],
+              "threshold": 1.032145052832597,
+              "mix_percentile_of_threshold": 37.92857142857143
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 3,
+            "mean": 41.357142857142854,
+            "median": 42.26190476190476,
+            "min": 37.92857142857143,
+            "max": 43.88095238095238
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "569",
+            "589"
+          ],
+          "combo_channels": [
+            [
+              5,
+              6,
+              9
+            ],
+            [
+              5,
+              8,
+              9
+            ]
+          ],
+          "threshold_values": [
+            0.8685353575896837,
+            0.8685436525891256
+          ],
+          "threshold_min": 0.8685353575896837,
+          "threshold_max": 0.8685436525891256,
+          "threshold_span": 8.294999441882389e-06,
+          "per_combo": [
+            {
+              "combo_token": "569",
+              "combo_channels": [
+                5,
+                6,
+                9
+              ],
+              "threshold": 0.8685353575896837,
+              "mix_percentile_of_threshold": 40.833333333333336
+            },
+            {
+              "combo_token": "589",
+              "combo_channels": [
+                5,
+                8,
+                9
+              ],
+              "threshold": 0.8685436525891256,
+              "mix_percentile_of_threshold": 41.095238095238095
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 40.964285714285715,
+            "median": 40.964285714285715,
+            "min": 40.833333333333336,
+            "max": 41.095238095238095
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "578",
+            "567"
+          ],
+          "combo_channels": [
+            [
+              5,
+              7,
+              8
+            ],
+            [
+              5,
+              6,
+              7
+            ]
+          ],
+          "threshold_values": [
+            0.3836999786547245,
+            0.38374329338899743
+          ],
+          "threshold_min": 0.3836999786547245,
+          "threshold_max": 0.38374329338899743,
+          "threshold_span": 4.331473427293675e-05,
+          "per_combo": [
+            {
+              "combo_token": "578",
+              "combo_channels": [
+                5,
+                7,
+                8
+              ],
+              "threshold": 0.3836999786547245,
+              "mix_percentile_of_threshold": 31.761904761904763
+            },
+            {
+              "combo_token": "567",
+              "combo_channels": [
+                5,
+                6,
+                7
+              ],
+              "threshold": 0.38374329338899743,
+              "mix_percentile_of_threshold": 31.797619047619047
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 31.779761904761905,
+            "median": 31.779761904761905,
+            "min": 31.761904761904763,
+            "max": 31.797619047619047
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "248",
+            "246"
+          ],
+          "combo_channels": [
+            [
+              2,
+              4,
+              8
+            ],
+            [
+              2,
+              4,
+              6
+            ]
+          ],
+          "threshold_values": [
+            1.1027185243354376,
+            1.10277808721882
+          ],
+          "threshold_min": 1.1027185243354376,
+          "threshold_max": 1.10277808721882,
+          "threshold_span": 5.956288338238025e-05,
+          "per_combo": [
+            {
+              "combo_token": "248",
+              "combo_channels": [
+                2,
+                4,
+                8
+              ],
+              "threshold": 1.1027185243354376,
+              "mix_percentile_of_threshold": 39.14285714285714
+            },
+            {
+              "combo_token": "246",
+              "combo_channels": [
+                2,
+                4,
+                6
+              ],
+              "threshold": 1.10277808721882,
+              "mix_percentile_of_threshold": 38.904761904761905
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 39.02380952380952,
+            "median": 39.02380952380952,
+            "min": 38.904761904761905,
+            "max": 39.14285714285714
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "478",
+            "457"
+          ],
+          "combo_channels": [
+            [
+              4,
+              7,
+              8
+            ],
+            [
+              4,
+              5,
+              7
+            ]
+          ],
+          "threshold_values": [
+            0.5137383539873132,
+            0.5138034083712043
+          ],
+          "threshold_min": 0.5137383539873132,
+          "threshold_max": 0.5138034083712043,
+          "threshold_span": 6.505438389114993e-05,
+          "per_combo": [
+            {
+              "combo_token": "478",
+              "combo_channels": [
+                4,
+                7,
+                8
+              ],
+              "threshold": 0.5137383539873132,
+              "mix_percentile_of_threshold": 45.44047619047619
+            },
+            {
+              "combo_token": "457",
+              "combo_channels": [
+                4,
+                5,
+                7
+              ],
+              "threshold": 0.5138034083712043,
+              "mix_percentile_of_threshold": 36.797619047619044
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 41.11904761904762,
+            "median": 41.11904761904762,
+            "min": 36.797619047619044,
+            "max": 45.44047619047619
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "124",
+            "268"
+          ],
+          "combo_channels": [
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              2,
+              6,
+              8
+            ]
+          ],
+          "threshold_values": [
+            1.032145052832597,
+            1.0323386030290607
+          ],
+          "threshold_min": 1.032145052832597,
+          "threshold_max": 1.0323386030290607,
+          "threshold_span": 0.00019355019646360994,
+          "per_combo": [
+            {
+              "combo_token": "124",
+              "combo_channels": [
+                1,
+                2,
+                4
+              ],
+              "threshold": 1.032145052832597,
+              "mix_percentile_of_threshold": 37.92857142857143
+            },
+            {
+              "combo_token": "268",
+              "combo_channels": [
+                2,
+                6,
+                8
+              ],
+              "threshold": 1.0323386030290607,
+              "mix_percentile_of_threshold": 38.57142857142858
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 38.25,
+            "median": 38.25,
+            "min": 37.92857142857143,
+            "max": 38.57142857142858
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "157",
+            "178"
+          ],
+          "combo_channels": [
+            [
+              1,
+              5,
+              7
+            ],
+            [
+              1,
+              7,
+              8
+            ]
+          ],
+          "threshold_values": [
+            0.48370911455459403,
+            0.48391939910124054
+          ],
+          "threshold_min": 0.48370911455459403,
+          "threshold_max": 0.48391939910124054,
+          "threshold_span": 0.00021028454664651086,
+          "per_combo": [
+            {
+              "combo_token": "157",
+              "combo_channels": [
+                1,
+                5,
+                7
+              ],
+              "threshold": 0.48370911455459403,
+              "mix_percentile_of_threshold": 34.36904761904762
+            },
+            {
+              "combo_token": "178",
+              "combo_channels": [
+                1,
+                7,
+                8
+              ],
+              "threshold": 0.48391939910124054,
+              "mix_percentile_of_threshold": 38.17857142857143
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 36.273809523809526,
+            "median": 36.273809523809526,
+            "min": 34.36904761904762,
+            "max": 38.17857142857143
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "158",
+            "156"
+          ],
+          "combo_channels": [
+            [
+              1,
+              5,
+              8
+            ],
+            [
+              1,
+              5,
+              6
+            ]
+          ],
+          "threshold_values": [
+            0.5269926376051707,
+            0.5272524574205326
+          ],
+          "threshold_min": 0.5269926376051707,
+          "threshold_max": 0.5272524574205326,
+          "threshold_span": 0.0002598198153619391,
+          "per_combo": [
+            {
+              "combo_token": "158",
+              "combo_channels": [
+                1,
+                5,
+                8
+              ],
+              "threshold": 0.5269926376051707,
+              "mix_percentile_of_threshold": 35.023809523809526
+            },
+            {
+              "combo_token": "156",
+              "combo_channels": [
+                1,
+                5,
+                6
+              ],
+              "threshold": 0.5272524574205326,
+              "mix_percentile_of_threshold": 34.60714285714286
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 34.81547619047619,
+            "median": 34.81547619047619,
+            "min": 34.60714285714286,
+            "max": 35.023809523809526
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "236",
+            "267"
+          ],
+          "combo_channels": [
+            [
+              2,
+              3,
+              6
+            ],
+            [
+              2,
+              6,
+              7
+            ]
+          ],
+          "threshold_values": [
+            1.103568354063923,
+            1.1039221967002315
+          ],
+          "threshold_min": 1.103568354063923,
+          "threshold_max": 1.1039221967002315,
+          "threshold_span": 0.0003538426363085545,
+          "per_combo": [
+            {
+              "combo_token": "236",
+              "combo_channels": [
+                2,
+                3,
+                6
+              ],
+              "threshold": 1.103568354063923,
+              "mix_percentile_of_threshold": 35.464285714285715
+            },
+            {
+              "combo_token": "267",
+              "combo_channels": [
+                2,
+                6,
+                7
+              ],
+              "threshold": 1.1039221967002315,
+              "mix_percentile_of_threshold": 37.25
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 36.35714285714286,
+            "median": 36.35714285714286,
+            "min": 35.464285714285715,
+            "max": 37.25
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "378",
+            "368"
+          ],
+          "combo_channels": [
+            [
+              3,
+              7,
+              8
+            ],
+            [
+              3,
+              6,
+              8
+            ]
+          ],
+          "threshold_values": [
+            0.5156274061633476,
+            0.5159956072636334
+          ],
+          "threshold_min": 0.5156274061633476,
+          "threshold_max": 0.5159956072636334,
+          "threshold_span": 0.0003682011002857921,
+          "per_combo": [
+            {
+              "combo_token": "378",
+              "combo_channels": [
+                3,
+                7,
+                8
+              ],
+              "threshold": 0.5156274061633476,
+              "mix_percentile_of_threshold": 34.464285714285715
+            },
+            {
+              "combo_token": "368",
+              "combo_channels": [
+                3,
+                6,
+                8
+              ],
+              "threshold": 0.5159956072636334,
+              "mix_percentile_of_threshold": 40.023809523809526
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 37.24404761904762,
+            "median": 37.24404761904762,
+            "min": 34.464285714285715,
+            "max": 40.023809523809526
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "456",
+            "458"
+          ],
+          "combo_channels": [
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              4,
+              5,
+              8
+            ]
+          ],
+          "threshold_values": [
+            0.5597917105933563,
+            0.560259881818118
+          ],
+          "threshold_min": 0.5597917105933563,
+          "threshold_max": 0.560259881818118,
+          "threshold_span": 0.00046817122476172646,
+          "per_combo": [
+            {
+              "combo_token": "456",
+              "combo_channels": [
+                4,
+                5,
+                6
+              ],
+              "threshold": 0.5597917105933563,
+              "mix_percentile_of_threshold": 38.726190476190474
+            },
+            {
+              "combo_token": "458",
+              "combo_channels": [
+                4,
+                5,
+                8
+              ],
+              "threshold": 0.560259881818118,
+              "mix_percentile_of_threshold": 38.44047619047619
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 38.58333333333333,
+            "median": 38.58333333333333,
+            "min": 38.44047619047619,
+            "max": 38.726190476190474
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "249",
+            "258"
+          ],
+          "combo_channels": [
+            [
+              2,
+              4,
+              9
+            ],
+            [
+              2,
+              5,
+              8
+            ]
+          ],
+          "threshold_values": [
+            1.1389169378438306,
+            1.1393985145001837
+          ],
+          "threshold_min": 1.1389169378438306,
+          "threshold_max": 1.1393985145001837,
+          "threshold_span": 0.00048157665635306657,
+          "per_combo": [
+            {
+              "combo_token": "249",
+              "combo_channels": [
+                2,
+                4,
+                9
+              ],
+              "threshold": 1.1389169378438306,
+              "mix_percentile_of_threshold": 39.357142857142854
+            },
+            {
+              "combo_token": "258",
+              "combo_channels": [
+                2,
+                5,
+                8
+              ],
+              "threshold": 1.1393985145001837,
+              "mix_percentile_of_threshold": 36.773809523809526
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 38.06547619047619,
+            "median": 38.06547619047619,
+            "min": 36.773809523809526,
+            "max": 39.357142857142854
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "379",
+            "369"
+          ],
+          "combo_channels": [
+            [
+              3,
+              7,
+              9
+            ],
+            [
+              3,
+              6,
+              9
+            ]
+          ],
+          "threshold_values": [
+            0.902977186930696,
+            0.9037641651716992
+          ],
+          "threshold_min": 0.902977186930696,
+          "threshold_max": 0.9037641651716992,
+          "threshold_span": 0.0007869782410032666,
+          "per_combo": [
+            {
+              "combo_token": "379",
+              "combo_channels": [
+                3,
+                7,
+                9
+              ],
+              "threshold": 0.902977186930696,
+              "mix_percentile_of_threshold": 40.05952380952381
+            },
+            {
+              "combo_token": "369",
+              "combo_channels": [
+                3,
+                6,
+                9
+              ],
+              "threshold": 0.9037641651716992,
+              "mix_percentile_of_threshold": 42.285714285714285
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 41.17261904761905,
+            "median": 41.17261904761905,
+            "min": 40.05952380952381,
+            "max": 42.285714285714285
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "246",
+            "236"
+          ],
+          "combo_channels": [
+            [
+              2,
+              4,
+              6
+            ],
+            [
+              2,
+              3,
+              6
+            ]
+          ],
+          "threshold_values": [
+            1.10277808721882,
+            1.103568354063923
+          ],
+          "threshold_min": 1.10277808721882,
+          "threshold_max": 1.103568354063923,
+          "threshold_span": 0.0007902668451029715,
+          "per_combo": [
+            {
+              "combo_token": "246",
+              "combo_channels": [
+                2,
+                4,
+                6
+              ],
+              "threshold": 1.10277808721882,
+              "mix_percentile_of_threshold": 38.904761904761905
+            },
+            {
+              "combo_token": "236",
+              "combo_channels": [
+                2,
+                3,
+                6
+              ],
+              "threshold": 1.103568354063923,
+              "mix_percentile_of_threshold": 35.464285714285715
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 37.18452380952381,
+            "median": 37.18452380952381,
+            "min": 35.464285714285715,
+            "max": 38.904761904761905
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "134",
+            "579"
+          ],
+          "combo_channels": [
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              5,
+              7,
+              9
+            ]
+          ],
+          "threshold_values": [
+            0.7966125185800718,
+            0.7974627639474648
+          ],
+          "threshold_min": 0.7966125185800718,
+          "threshold_max": 0.7974627639474648,
+          "threshold_span": 0.0008502453673930876,
+          "per_combo": [
+            {
+              "combo_token": "134",
+              "combo_channels": [
+                1,
+                3,
+                4
+              ],
+              "threshold": 0.7966125185800718,
+              "mix_percentile_of_threshold": 39.45238095238095
+            },
+            {
+              "combo_token": "579",
+              "combo_channels": [
+                5,
+                7,
+                9
+              ],
+              "threshold": 0.7974627639474648,
+              "mix_percentile_of_threshold": 40.55952380952381
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 40.00595238095238,
+            "median": 40.00595238095238,
+            "min": 39.45238095238095,
+            "max": 40.55952380952381
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "267",
+            "278"
+          ],
+          "combo_channels": [
+            [
+              2,
+              6,
+              7
+            ],
+            [
+              2,
+              7,
+              8
+            ]
+          ],
+          "threshold_values": [
+            1.1039221967002315,
+            1.1047989371247449
+          ],
+          "threshold_min": 1.1039221967002315,
+          "threshold_max": 1.1047989371247449,
+          "threshold_span": 0.0008767404245133559,
+          "per_combo": [
+            {
+              "combo_token": "267",
+              "combo_channels": [
+                2,
+                6,
+                7
+              ],
+              "threshold": 1.1039221967002315,
+              "mix_percentile_of_threshold": 37.25
+            },
+            {
+              "combo_token": "278",
+              "combo_channels": [
+                2,
+                7,
+                8
+              ],
+              "threshold": 1.1047989371247449,
+              "mix_percentile_of_threshold": 37.36904761904762
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 37.30952380952381,
+            "median": 37.30952380952381,
+            "min": 37.25,
+            "max": 37.36904761904762
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "589",
+            "179"
+          ],
+          "combo_channels": [
+            [
+              5,
+              8,
+              9
+            ],
+            [
+              1,
+              7,
+              9
+            ]
+          ],
+          "threshold_values": [
+            0.8685436525891256,
+            0.8698808404771926
+          ],
+          "threshold_min": 0.8685436525891256,
+          "threshold_max": 0.8698808404771926,
+          "threshold_span": 0.0013371878880670263,
+          "per_combo": [
+            {
+              "combo_token": "589",
+              "combo_channels": [
+                5,
+                8,
+                9
+              ],
+              "threshold": 0.8685436525891256,
+              "mix_percentile_of_threshold": 41.095238095238095
+            },
+            {
+              "combo_token": "179",
+              "combo_channels": [
+                1,
+                7,
+                9
+              ],
+              "threshold": 0.8698808404771926,
+              "mix_percentile_of_threshold": 47.16666666666667
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 44.13095238095238,
+            "median": 44.13095238095238,
+            "min": 41.095238095238095,
+            "max": 47.16666666666667
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "128",
+            "126"
+          ],
+          "combo_channels": [
+            [
+              1,
+              2,
+              8
+            ],
+            [
+              1,
+              2,
+              6
+            ]
+          ],
+          "threshold_values": [
+            1.0756773673677673,
+            1.0772832512032355
+          ],
+          "threshold_min": 1.0756773673677673,
+          "threshold_max": 1.0772832512032355,
+          "threshold_span": 0.0016058838354682248,
+          "per_combo": [
+            {
+              "combo_token": "128",
+              "combo_channels": [
+                1,
+                2,
+                8
+              ],
+              "threshold": 1.0756773673677673,
+              "mix_percentile_of_threshold": 40.04761904761905
+            },
+            {
+              "combo_token": "126",
+              "combo_channels": [
+                1,
+                2,
+                6
+              ],
+              "threshold": 1.0772832512032355,
+              "mix_percentile_of_threshold": 39.76190476190476
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 39.904761904761905,
+            "median": 39.904761904761905,
+            "min": 39.76190476190476,
+            "max": 40.04761904761905
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "347",
+            "137"
+          ],
+          "combo_channels": [
+            [
+              3,
+              4,
+              7
+            ],
+            [
+              1,
+              3,
+              7
+            ]
+          ],
+          "threshold_values": [
+            0.6556229795672375,
+            0.6572926936478832
+          ],
+          "threshold_min": 0.6556229795672375,
+          "threshold_max": 0.6572926936478832,
+          "threshold_span": 0.0016697140806457567,
+          "per_combo": [
+            {
+              "combo_token": "347",
+              "combo_channels": [
+                3,
+                4,
+                7
+              ],
+              "threshold": 0.6556229795672375,
+              "mix_percentile_of_threshold": 38.654761904761905
+            },
+            {
+              "combo_token": "137",
+              "combo_channels": [
+                1,
+                3,
+                7
+              ],
+              "threshold": 0.6572926936478832,
+              "mix_percentile_of_threshold": 35.214285714285715
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 36.93452380952381,
+            "median": 36.93452380952381,
+            "min": 35.214285714285715,
+            "max": 38.654761904761905
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "136",
+            "348"
+          ],
+          "combo_channels": [
+            [
+              1,
+              3,
+              6
+            ],
+            [
+              3,
+              4,
+              8
+            ]
+          ],
+          "threshold_values": [
+            0.6644270234424093,
+            0.6661234382568804
+          ],
+          "threshold_min": 0.6644270234424093,
+          "threshold_max": 0.6661234382568804,
+          "threshold_span": 0.0016964148144710256,
+          "per_combo": [
+            {
+              "combo_token": "136",
+              "combo_channels": [
+                1,
+                3,
+                6
+              ],
+              "threshold": 0.6644270234424093,
+              "mix_percentile_of_threshold": 38.714285714285715
+            },
+            {
+              "combo_token": "348",
+              "combo_channels": [
+                3,
+                4,
+                8
+              ],
+              "threshold": 0.6661234382568804,
+              "mix_percentile_of_threshold": 41.80952380952381
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 40.26190476190476,
+            "median": 40.26190476190476,
+            "min": 38.714285714285715,
+            "max": 41.80952380952381
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "149",
+            "347"
+          ],
+          "combo_channels": [
+            [
+              1,
+              4,
+              9
+            ],
+            [
+              3,
+              4,
+              7
+            ]
+          ],
+          "threshold_values": [
+            0.6539132055190774,
+            0.6556229795672375
+          ],
+          "threshold_min": 0.6539132055190774,
+          "threshold_max": 0.6556229795672375,
+          "threshold_span": 0.0017097740481600843,
+          "per_combo": [
+            {
+              "combo_token": "149",
+              "combo_channels": [
+                1,
+                4,
+                9
+              ],
+              "threshold": 0.6539132055190774,
+              "mix_percentile_of_threshold": 42.76190476190476
+            },
+            {
+              "combo_token": "347",
+              "combo_channels": [
+                3,
+                4,
+                7
+              ],
+              "threshold": 0.6556229795672375,
+              "mix_percentile_of_threshold": 38.654761904761905
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 40.70833333333333,
+            "median": 40.70833333333333,
+            "min": 38.654761904761905,
+            "max": 42.76190476190476
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "139",
+            "349"
+          ],
+          "combo_channels": [
+            [
+              1,
+              3,
+              9
+            ],
+            [
+              3,
+              4,
+              9
+            ]
+          ],
+          "threshold_values": [
+            1.0276169708491831,
+            1.0294067766167456
+          ],
+          "threshold_min": 1.0276169708491831,
+          "threshold_max": 1.0294067766167456,
+          "threshold_span": 0.0017898057675624912,
+          "per_combo": [
+            {
+              "combo_token": "139",
+              "combo_channels": [
+                1,
+                3,
+                9
+              ],
+              "threshold": 1.0276169708491831,
+              "mix_percentile_of_threshold": 42.26190476190476
+            },
+            {
+              "combo_token": "349",
+              "combo_channels": [
+                3,
+                4,
+                9
+              ],
+              "threshold": 1.0294067766167456,
+              "mix_percentile_of_threshold": 43.88095238095238
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 43.07142857142857,
+            "median": 43.07142857142857,
+            "min": 42.26190476190476,
+            "max": 43.88095238095238
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "457",
+            "378"
+          ],
+          "combo_channels": [
+            [
+              4,
+              5,
+              7
+            ],
+            [
+              3,
+              7,
+              8
+            ]
+          ],
+          "threshold_values": [
+            0.5138034083712043,
+            0.5156274061633476
+          ],
+          "threshold_min": 0.5138034083712043,
+          "threshold_max": 0.5156274061633476,
+          "threshold_span": 0.0018239977921432615,
+          "per_combo": [
+            {
+              "combo_token": "457",
+              "combo_channels": [
+                4,
+                5,
+                7
+              ],
+              "threshold": 0.5138034083712043,
+              "mix_percentile_of_threshold": 36.797619047619044
+            },
+            {
+              "combo_token": "378",
+              "combo_channels": [
+                3,
+                7,
+                8
+              ],
+              "threshold": 0.5156274061633476,
+              "mix_percentile_of_threshold": 34.464285714285715
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 35.63095238095238,
+            "median": 35.63095238095238,
+            "min": 34.464285714285715,
+            "max": 36.797619047619044
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "137",
+            "346"
+          ],
+          "combo_channels": [
+            [
+              1,
+              3,
+              7
+            ],
+            [
+              3,
+              4,
+              6
+            ]
+          ],
+          "threshold_values": [
+            0.6572926936478832,
+            0.6592237961637786
+          ],
+          "threshold_min": 0.6572926936478832,
+          "threshold_max": 0.6592237961637786,
+          "threshold_span": 0.0019311025158953443,
+          "per_combo": [
+            {
+              "combo_token": "137",
+              "combo_channels": [
+                1,
+                3,
+                7
+              ],
+              "threshold": 0.6572926936478832,
+              "mix_percentile_of_threshold": 35.214285714285715
+            },
+            {
+              "combo_token": "346",
+              "combo_channels": [
+                3,
+                4,
+                6
+              ],
+              "threshold": 0.6592237961637786,
+              "mix_percentile_of_threshold": 42.607142857142854
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 38.910714285714285,
+            "median": 38.910714285714285,
+            "min": 35.214285714285715,
+            "max": 42.607142857142854
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "289",
+            "269"
+          ],
+          "combo_channels": [
+            [
+              2,
+              8,
+              9
+            ],
+            [
+              2,
+              6,
+              9
+            ]
+          ],
+          "threshold_values": [
+            1.33624478136788,
+            1.338514176259014
+          ],
+          "threshold_min": 1.33624478136788,
+          "threshold_max": 1.338514176259014,
+          "threshold_span": 0.002269394891134091,
+          "per_combo": [
+            {
+              "combo_token": "289",
+              "combo_channels": [
+                2,
+                8,
+                9
+              ],
+              "threshold": 1.33624478136788,
+              "mix_percentile_of_threshold": 43.82142857142857
+            },
+            {
+              "combo_token": "269",
+              "combo_channels": [
+                2,
+                6,
+                9
+              ],
+              "threshold": 1.338514176259014,
+              "mix_percentile_of_threshold": 43.416666666666664
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 43.61904761904762,
+            "median": 43.61904761904762,
+            "min": 43.416666666666664,
+            "max": 43.82142857142857
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "125",
+            "129"
+          ],
+          "combo_channels": [
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              1,
+              2,
+              9
+            ]
+          ],
+          "threshold_values": [
+            1.1792285447622333,
+            1.1815227162372606
+          ],
+          "threshold_min": 1.1792285447622333,
+          "threshold_max": 1.1815227162372606,
+          "threshold_span": 0.002294171475027307,
+          "per_combo": [
+            {
+              "combo_token": "125",
+              "combo_channels": [
+                1,
+                2,
+                5
+              ],
+              "threshold": 1.1792285447622333,
+              "mix_percentile_of_threshold": 40.04761904761905
+            },
+            {
+              "combo_token": "129",
+              "combo_channels": [
+                1,
+                2,
+                9
+              ],
+              "threshold": 1.1815227162372606,
+              "mix_percentile_of_threshold": 44.976190476190474
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 42.51190476190476,
+            "median": 42.51190476190476,
+            "min": 40.04761904761905,
+            "max": 44.976190476190474
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "159",
+            "479"
+          ],
+          "combo_channels": [
+            [
+              1,
+              5,
+              9
+            ],
+            [
+              4,
+              7,
+              9
+            ]
+          ],
+          "threshold_values": [
+            0.8800055442677808,
+            0.8825063636854483
+          ],
+          "threshold_min": 0.8800055442677808,
+          "threshold_max": 0.8825063636854483,
+          "threshold_span": 0.0025008194176675547,
+          "per_combo": [
+            {
+              "combo_token": "159",
+              "combo_channels": [
+                1,
+                5,
+                9
+              ],
+              "threshold": 0.8800055442677808,
+              "mix_percentile_of_threshold": 47.44047619047619
+            },
+            {
+              "combo_token": "479",
+              "combo_channels": [
+                4,
+                7,
+                9
+              ],
+              "threshold": 0.8825063636854483,
+              "mix_percentile_of_threshold": 45.357142857142854
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 46.39880952380952,
+            "median": 46.39880952380952,
+            "min": 45.357142857142854,
+            "max": 47.44047619047619
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "349",
+            "124"
+          ],
+          "combo_channels": [
+            [
+              3,
+              4,
+              9
+            ],
+            [
+              1,
+              2,
+              4
+            ]
+          ],
+          "threshold_values": [
+            1.0294067766167456,
+            1.032145052832597
+          ],
+          "threshold_min": 1.0294067766167456,
+          "threshold_max": 1.032145052832597,
+          "threshold_span": 0.0027382762158514318,
+          "per_combo": [
+            {
+              "combo_token": "349",
+              "combo_channels": [
+                3,
+                4,
+                9
+              ],
+              "threshold": 1.0294067766167456,
+              "mix_percentile_of_threshold": 43.88095238095238
+            },
+            {
+              "combo_token": "124",
+              "combo_channels": [
+                1,
+                2,
+                4
+              ],
+              "threshold": 1.032145052832597,
+              "mix_percentile_of_threshold": 37.92857142857143
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 40.904761904761905,
+            "median": 40.904761904761905,
+            "min": 37.92857142857143,
+            "max": 43.88095238095238
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "789",
+            "679"
+          ],
+          "combo_channels": [
+            [
+              7,
+              8,
+              9
+            ],
+            [
+              6,
+              7,
+              9
+            ]
+          ],
+          "threshold_values": [
+            0.8404638139517439,
+            0.8433553454135283
+          ],
+          "threshold_min": 0.8404638139517439,
+          "threshold_max": 0.8433553454135283,
+          "threshold_span": 0.0028915314617844468,
+          "per_combo": [
+            {
+              "combo_token": "789",
+              "combo_channels": [
+                7,
+                8,
+                9
+              ],
+              "threshold": 0.8404638139517439,
+              "mix_percentile_of_threshold": 45.48809523809524
+            },
+            {
+              "combo_token": "679",
+              "combo_channels": [
+                6,
+                7,
+                9
+              ],
+              "threshold": 0.8433553454135283,
+              "mix_percentile_of_threshold": 44.904761904761905
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 45.19642857142857,
+            "median": 45.19642857142857,
+            "min": 44.904761904761905,
+            "max": 45.48809523809524
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "238",
+            "235"
+          ],
+          "combo_channels": [
+            [
+              2,
+              3,
+              8
+            ],
+            [
+              2,
+              3,
+              5
+            ]
+          ],
+          "threshold_values": [
+            1.1128769559169978,
+            1.1161289693100496
+          ],
+          "threshold_min": 1.1128769559169978,
+          "threshold_max": 1.1161289693100496,
+          "threshold_span": 0.0032520133930518114,
+          "per_combo": [
+            {
+              "combo_token": "238",
+              "combo_channels": [
+                2,
+                3,
+                8
+              ],
+              "threshold": 1.1128769559169978,
+              "mix_percentile_of_threshold": 35.26190476190476
+            },
+            {
+              "combo_token": "235",
+              "combo_channels": [
+                2,
+                3,
+                5
+              ],
+              "threshold": 1.1161289693100496,
+              "mix_percentile_of_threshold": 33.035714285714285
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 34.14880952380952,
+            "median": 34.14880952380952,
+            "min": 33.035714285714285,
+            "max": 35.26190476190476
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "167",
+            "357"
+          ],
+          "combo_channels": [
+            [
+              1,
+              6,
+              7
+            ],
+            [
+              3,
+              5,
+              7
+            ]
+          ],
+          "threshold_values": [
+            0.4916490967647544,
+            0.494961055400478
+          ],
+          "threshold_min": 0.4916490967647544,
+          "threshold_max": 0.494961055400478,
+          "threshold_span": 0.003311958635723644,
+          "per_combo": [
+            {
+              "combo_token": "167",
+              "combo_channels": [
+                1,
+                6,
+                7
+              ],
+              "threshold": 0.4916490967647544,
+              "mix_percentile_of_threshold": 37.94047619047619
+            },
+            {
+              "combo_token": "357",
+              "combo_channels": [
+                3,
+                5,
+                7
+              ],
+              "threshold": 0.494961055400478,
+              "mix_percentile_of_threshold": 30.357142857142854
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 34.14880952380952,
+            "median": 34.14880952380952,
+            "min": 30.357142857142854,
+            "max": 37.94047619047619
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "458",
+            "147"
+          ],
+          "combo_channels": [
+            [
+              4,
+              5,
+              8
+            ],
+            [
+              1,
+              4,
+              7
+            ]
+          ],
+          "threshold_values": [
+            0.560259881818118,
+            0.5637988991914434
+          ],
+          "threshold_min": 0.560259881818118,
+          "threshold_max": 0.5637988991914434,
+          "threshold_span": 0.0035390173733254038,
+          "per_combo": [
+            {
+              "combo_token": "458",
+              "combo_channels": [
+                4,
+                5,
+                8
+              ],
+              "threshold": 0.560259881818118,
+              "mix_percentile_of_threshold": 38.44047619047619
+            },
+            {
+              "combo_token": "147",
+              "combo_channels": [
+                1,
+                4,
+                7
+              ],
+              "threshold": 0.5637988991914434,
+              "mix_percentile_of_threshold": 40.39285714285714
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 39.416666666666664,
+            "median": 39.416666666666664,
+            "min": 38.44047619047619,
+            "max": 40.39285714285714
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "367",
+            "478"
+          ],
+          "combo_channels": [
+            [
+              3,
+              6,
+              7
+            ],
+            [
+              4,
+              7,
+              8
+            ]
+          ],
+          "threshold_values": [
+            0.5097895359460842,
+            0.5137383539873132
+          ],
+          "threshold_min": 0.5097895359460842,
+          "threshold_max": 0.5137383539873132,
+          "threshold_span": 0.00394881804122893,
+          "per_combo": [
+            {
+              "combo_token": "367",
+              "combo_channels": [
+                3,
+                6,
+                7
+              ],
+              "threshold": 0.5097895359460842,
+              "mix_percentile_of_threshold": 34.86904761904762
+            },
+            {
+              "combo_token": "478",
+              "combo_channels": [
+                4,
+                7,
+                8
+              ],
+              "threshold": 0.5137383539873132,
+              "mix_percentile_of_threshold": 45.44047619047619
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 40.154761904761905,
+            "median": 40.154761904761905,
+            "min": 34.86904761904762,
+            "max": 45.44047619047619
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "257",
+            "128"
+          ],
+          "combo_channels": [
+            [
+              2,
+              5,
+              7
+            ],
+            [
+              1,
+              2,
+              8
+            ]
+          ],
+          "threshold_values": [
+            1.0711306094922408,
+            1.0756773673677673
+          ],
+          "threshold_min": 1.0711306094922408,
+          "threshold_max": 1.0756773673677673,
+          "threshold_span": 0.004546757875526497,
+          "per_combo": [
+            {
+              "combo_token": "257",
+              "combo_channels": [
+                2,
+                5,
+                7
+              ],
+              "threshold": 1.0711306094922408,
+              "mix_percentile_of_threshold": 37.904761904761905
+            },
+            {
+              "combo_token": "128",
+              "combo_channels": [
+                1,
+                2,
+                8
+              ],
+              "threshold": 1.0756773673677673,
+              "mix_percentile_of_threshold": 40.04761904761905
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 38.97619047619048,
+            "median": 38.97619047619048,
+            "min": 37.904761904761905,
+            "max": 40.04761904761905
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "368",
+            "467"
+          ],
+          "combo_channels": [
+            [
+              3,
+              6,
+              8
+            ],
+            [
+              4,
+              6,
+              7
+            ]
+          ],
+          "threshold_values": [
+            0.5159956072636334,
+            0.5207120134364382
+          ],
+          "threshold_min": 0.5159956072636334,
+          "threshold_max": 0.5207120134364382,
+          "threshold_span": 0.004716406172804888,
+          "per_combo": [
+            {
+              "combo_token": "368",
+              "combo_channels": [
+                3,
+                6,
+                8
+              ],
+              "threshold": 0.5159956072636334,
+              "mix_percentile_of_threshold": 40.023809523809526
+            },
+            {
+              "combo_token": "467",
+              "combo_channels": [
+                4,
+                6,
+                7
+              ],
+              "threshold": 0.5207120134364382,
+              "mix_percentile_of_threshold": 45.357142857142854
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 42.69047619047619,
+            "median": 42.69047619047619,
+            "min": 40.023809523809526,
+            "max": 45.357142857142854
+          }
+        }
+      ]
+    },
+    {
+      "percentile": 70.0,
+      "structure_count": 29,
+      "size_counts": {
+        "4": 1,
+        "3": 4,
+        "2": 24
+      },
+      "structures": [
+        {
+          "group_size": 4,
+          "combo_tokens": [
+            "158",
+            "156",
+            "467",
+            "457"
+          ],
+          "combo_channels": [
+            [
+              1,
+              5,
+              8
+            ],
+            [
+              1,
+              5,
+              6
+            ],
+            [
+              4,
+              6,
+              7
+            ],
+            [
+              4,
+              5,
+              7
+            ]
+          ],
+          "threshold_values": [
+            0.6334393463378366,
+            0.6341218423524946,
+            0.6381805981092857,
+            0.6383837533947667
+          ],
+          "threshold_min": 0.6334393463378366,
+          "threshold_max": 0.6383837533947667,
+          "threshold_span": 0.004944407056930111,
+          "per_combo": [
+            {
+              "combo_token": "158",
+              "combo_channels": [
+                1,
+                5,
+                8
+              ],
+              "threshold": 0.6334393463378366,
+              "mix_percentile_of_threshold": 43.0
+            },
+            {
+              "combo_token": "156",
+              "combo_channels": [
+                1,
+                5,
+                6
+              ],
+              "threshold": 0.6341218423524946,
+              "mix_percentile_of_threshold": 42.857142857142854
+            },
+            {
+              "combo_token": "467",
+              "combo_channels": [
+                4,
+                6,
+                7
+              ],
+              "threshold": 0.6381805981092857,
+              "mix_percentile_of_threshold": 54.285714285714285
+            },
+            {
+              "combo_token": "457",
+              "combo_channels": [
+                4,
+                5,
+                7
+              ],
+              "threshold": 0.6383837533947667,
+              "mix_percentile_of_threshold": 45.654761904761905
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 4,
+            "mean": 46.44940476190476,
+            "median": 44.32738095238095,
+            "min": 42.857142857142854,
+            "max": 54.285714285714285
+          }
+        },
+        {
+          "group_size": 3,
+          "combo_tokens": [
+            "278",
+            "267",
+            "236"
+          ],
+          "combo_channels": [
+            [
+              2,
+              7,
+              8
+            ],
+            [
+              2,
+              6,
+              7
+            ],
+            [
+              2,
+              3,
+              6
+            ]
+          ],
+          "threshold_values": [
+            1.3126112783892006,
+            1.3140725729493594,
+            1.3167224497985481
+          ],
+          "threshold_min": 1.3126112783892006,
+          "threshold_max": 1.3167224497985481,
+          "threshold_span": 0.00411117140934758,
+          "per_combo": [
+            {
+              "combo_token": "278",
+              "combo_channels": [
+                2,
+                7,
+                8
+              ],
+              "threshold": 1.3126112783892006,
+              "mix_percentile_of_threshold": 45.202380952380956
+            },
+            {
+              "combo_token": "267",
+              "combo_channels": [
+                2,
+                6,
+                7
+              ],
+              "threshold": 1.3140725729493594,
+              "mix_percentile_of_threshold": 44.904761904761905
+            },
+            {
+              "combo_token": "236",
+              "combo_channels": [
+                2,
+                3,
+                6
+              ],
+              "threshold": 1.3167224497985481,
+              "mix_percentile_of_threshold": 43.01190476190476
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 3,
+            "mean": 44.37301587301587,
+            "median": 44.904761904761905,
+            "min": 43.01190476190476,
+            "max": 45.202380952380956
+          }
+        },
+        {
+          "group_size": 3,
+          "combo_tokens": [
+            "156",
+            "467",
+            "457"
+          ],
+          "combo_channels": [
+            [
+              1,
+              5,
+              6
+            ],
+            [
+              4,
+              6,
+              7
+            ],
+            [
+              4,
+              5,
+              7
+            ]
+          ],
+          "threshold_values": [
+            0.6341218423524946,
+            0.6381805981092857,
+            0.6383837533947667
+          ],
+          "threshold_min": 0.6341218423524946,
+          "threshold_max": 0.6383837533947667,
+          "threshold_span": 0.004261911042272137,
+          "per_combo": [
+            {
+              "combo_token": "156",
+              "combo_channels": [
+                1,
+                5,
+                6
+              ],
+              "threshold": 0.6341218423524946,
+              "mix_percentile_of_threshold": 42.857142857142854
+            },
+            {
+              "combo_token": "467",
+              "combo_channels": [
+                4,
+                6,
+                7
+              ],
+              "threshold": 0.6381805981092857,
+              "mix_percentile_of_threshold": 54.285714285714285
+            },
+            {
+              "combo_token": "457",
+              "combo_channels": [
+                4,
+                5,
+                7
+              ],
+              "threshold": 0.6383837533947667,
+              "mix_percentile_of_threshold": 45.654761904761905
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 3,
+            "mean": 47.59920634920635,
+            "median": 45.654761904761905,
+            "min": 42.857142857142854,
+            "max": 54.285714285714285
+          }
+        },
+        {
+          "group_size": 3,
+          "combo_tokens": [
+            "158",
+            "156",
+            "467"
+          ],
+          "combo_channels": [
+            [
+              1,
+              5,
+              8
+            ],
+            [
+              1,
+              5,
+              6
+            ],
+            [
+              4,
+              6,
+              7
+            ]
+          ],
+          "threshold_values": [
+            0.6334393463378366,
+            0.6341218423524946,
+            0.6381805981092857
+          ],
+          "threshold_min": 0.6334393463378366,
+          "threshold_max": 0.6381805981092857,
+          "threshold_span": 0.004741251771449129,
+          "per_combo": [
+            {
+              "combo_token": "158",
+              "combo_channels": [
+                1,
+                5,
+                8
+              ],
+              "threshold": 0.6334393463378366,
+              "mix_percentile_of_threshold": 43.0
+            },
+            {
+              "combo_token": "156",
+              "combo_channels": [
+                1,
+                5,
+                6
+              ],
+              "threshold": 0.6341218423524946,
+              "mix_percentile_of_threshold": 42.857142857142854
+            },
+            {
+              "combo_token": "467",
+              "combo_channels": [
+                4,
+                6,
+                7
+              ],
+              "threshold": 0.6381805981092857,
+              "mix_percentile_of_threshold": 54.285714285714285
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 3,
+            "mean": 46.714285714285715,
+            "median": 43.0,
+            "min": 42.857142857142854,
+            "max": 54.285714285714285
+          }
+        },
+        {
+          "group_size": 3,
+          "combo_tokens": [
+            "478",
+            "158",
+            "156"
+          ],
+          "combo_channels": [
+            [
+              4,
+              7,
+              8
+            ],
+            [
+              1,
+              5,
+              8
+            ],
+            [
+              1,
+              5,
+              6
+            ]
+          ],
+          "threshold_values": [
+            0.6291516559692371,
+            0.6334393463378366,
+            0.6341218423524946
+          ],
+          "threshold_min": 0.6291516559692371,
+          "threshold_max": 0.6341218423524946,
+          "threshold_span": 0.004970186383257524,
+          "per_combo": [
+            {
+              "combo_token": "478",
+              "combo_channels": [
+                4,
+                7,
+                8
+              ],
+              "threshold": 0.6291516559692371,
+              "mix_percentile_of_threshold": 54.42857142857142
+            },
+            {
+              "combo_token": "158",
+              "combo_channels": [
+                1,
+                5,
+                8
+              ],
+              "threshold": 0.6334393463378366,
+              "mix_percentile_of_threshold": 43.0
+            },
+            {
+              "combo_token": "156",
+              "combo_channels": [
+                1,
+                5,
+                6
+              ],
+              "threshold": 0.6341218423524946,
+              "mix_percentile_of_threshold": 42.857142857142854
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 3,
+            "mean": 46.76190476190476,
+            "median": 43.0,
+            "min": 42.857142857142854,
+            "max": 54.42857142857142
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "467",
+            "457"
+          ],
+          "combo_channels": [
+            [
+              4,
+              6,
+              7
+            ],
+            [
+              4,
+              5,
+              7
+            ]
+          ],
+          "threshold_values": [
+            0.6381805981092857,
+            0.6383837533947667
+          ],
+          "threshold_min": 0.6381805981092857,
+          "threshold_max": 0.6383837533947667,
+          "threshold_span": 0.0002031552854809826,
+          "per_combo": [
+            {
+              "combo_token": "467",
+              "combo_channels": [
+                4,
+                6,
+                7
+              ],
+              "threshold": 0.6381805981092857,
+              "mix_percentile_of_threshold": 54.285714285714285
+            },
+            {
+              "combo_token": "457",
+              "combo_channels": [
+                4,
+                5,
+                7
+              ],
+              "threshold": 0.6383837533947667,
+              "mix_percentile_of_threshold": 45.654761904761905
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 49.970238095238095,
+            "median": 49.970238095238095,
+            "min": 45.654761904761905,
+            "max": 54.285714285714285
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "268",
+            "139"
+          ],
+          "combo_channels": [
+            [
+              2,
+              6,
+              8
+            ],
+            [
+              1,
+              3,
+              9
+            ]
+          ],
+          "threshold_values": [
+            1.2298399694597517,
+            1.230062857607387
+          ],
+          "threshold_min": 1.2298399694597517,
+          "threshold_max": 1.230062857607387,
+          "threshold_span": 0.00022288814763538056,
+          "per_combo": [
+            {
+              "combo_token": "268",
+              "combo_channels": [
+                2,
+                6,
+                8
+              ],
+              "threshold": 1.2298399694597517,
+              "mix_percentile_of_threshold": 45.964285714285715
+            },
+            {
+              "combo_token": "139",
+              "combo_channels": [
+                1,
+                3,
+                9
+              ],
+              "threshold": 1.230062857607387,
+              "mix_percentile_of_threshold": 50.13095238095238
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 48.04761904761905,
+            "median": 48.04761904761905,
+            "min": 45.964285714285715,
+            "max": 50.13095238095238
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "347",
+            "136"
+          ],
+          "combo_channels": [
+            [
+              3,
+              4,
+              7
+            ],
+            [
+              1,
+              3,
+              6
+            ]
+          ],
+          "threshold_values": [
+            0.7980553004998661,
+            0.7987144444241762
+          ],
+          "threshold_min": 0.7980553004998661,
+          "threshold_max": 0.7987144444241762,
+          "threshold_span": 0.0006591439243101016,
+          "per_combo": [
+            {
+              "combo_token": "347",
+              "combo_channels": [
+                3,
+                4,
+                7
+              ],
+              "threshold": 0.7980553004998661,
+              "mix_percentile_of_threshold": 47.273809523809526
+            },
+            {
+              "combo_token": "136",
+              "combo_channels": [
+                1,
+                3,
+                6
+              ],
+              "threshold": 0.7987144444241762,
+              "mix_percentile_of_threshold": 46.80952380952381
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 47.04166666666667,
+            "median": 47.04166666666667,
+            "min": 46.80952380952381,
+            "max": 47.273809523809526
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "479",
+            "159"
+          ],
+          "combo_channels": [
+            [
+              4,
+              7,
+              9
+            ],
+            [
+              1,
+              5,
+              9
+            ]
+          ],
+          "threshold_values": [
+            1.0570572632975337,
+            1.0577230463770848
+          ],
+          "threshold_min": 1.0570572632975337,
+          "threshold_max": 1.0577230463770848,
+          "threshold_span": 0.0006657830795511188,
+          "per_combo": [
+            {
+              "combo_token": "479",
+              "combo_channels": [
+                4,
+                7,
+                9
+              ],
+              "threshold": 1.0570572632975337,
+              "mix_percentile_of_threshold": 53.714285714285715
+            },
+            {
+              "combo_token": "159",
+              "combo_channels": [
+                1,
+                5,
+                9
+              ],
+              "threshold": 1.0577230463770848,
+              "mix_percentile_of_threshold": 55.714285714285715
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 54.714285714285715,
+            "median": 54.714285714285715,
+            "min": 53.714285714285715,
+            "max": 55.714285714285715
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "158",
+            "156"
+          ],
+          "combo_channels": [
+            [
+              1,
+              5,
+              8
+            ],
+            [
+              1,
+              5,
+              6
+            ]
+          ],
+          "threshold_values": [
+            0.6334393463378366,
+            0.6341218423524946
+          ],
+          "threshold_min": 0.6334393463378366,
+          "threshold_max": 0.6341218423524946,
+          "threshold_span": 0.0006824960146579739,
+          "per_combo": [
+            {
+              "combo_token": "158",
+              "combo_channels": [
+                1,
+                5,
+                8
+              ],
+              "threshold": 0.6334393463378366,
+              "mix_percentile_of_threshold": 43.0
+            },
+            {
+              "combo_token": "156",
+              "combo_channels": [
+                1,
+                5,
+                6
+              ],
+              "threshold": 0.6341218423524946,
+              "mix_percentile_of_threshold": 42.857142857142854
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 42.92857142857143,
+            "median": 42.92857142857143,
+            "min": 42.857142857142854,
+            "max": 43.0
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "456",
+            "458"
+          ],
+          "combo_channels": [
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              4,
+              5,
+              8
+            ]
+          ],
+          "threshold_values": [
+            0.6871843481518568,
+            0.6878723572279983
+          ],
+          "threshold_min": 0.6871843481518568,
+          "threshold_max": 0.6878723572279983,
+          "threshold_span": 0.000688009076141527,
+          "per_combo": [
+            {
+              "combo_token": "456",
+              "combo_channels": [
+                4,
+                5,
+                6
+              ],
+              "threshold": 0.6871843481518568,
+              "mix_percentile_of_threshold": 47.035714285714285
+            },
+            {
+              "combo_token": "458",
+              "combo_channels": [
+                4,
+                5,
+                8
+              ],
+              "threshold": 0.6878723572279983,
+              "mix_percentile_of_threshold": 46.36904761904762
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 46.70238095238095,
+            "median": 46.70238095238095,
+            "min": 46.36904761904762,
+            "max": 47.035714285714285
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "368",
+            "478"
+          ],
+          "combo_channels": [
+            [
+              3,
+              6,
+              8
+            ],
+            [
+              4,
+              7,
+              8
+            ]
+          ],
+          "threshold_values": [
+            0.6281453628352176,
+            0.6291516559692371
+          ],
+          "threshold_min": 0.6281453628352176,
+          "threshold_max": 0.6291516559692371,
+          "threshold_span": 0.0010062931340194536,
+          "per_combo": [
+            {
+              "combo_token": "368",
+              "combo_channels": [
+                3,
+                6,
+                8
+              ],
+              "threshold": 0.6281453628352176,
+              "mix_percentile_of_threshold": 49.01190476190476
+            },
+            {
+              "combo_token": "478",
+              "combo_channels": [
+                4,
+                7,
+                8
+              ],
+              "threshold": 0.6291516559692371,
+              "mix_percentile_of_threshold": 54.42857142857142
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 51.72023809523809,
+            "median": 51.72023809523809,
+            "min": 49.01190476190476,
+            "max": 54.42857142857142
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "278",
+            "267"
+          ],
+          "combo_channels": [
+            [
+              2,
+              7,
+              8
+            ],
+            [
+              2,
+              6,
+              7
+            ]
+          ],
+          "threshold_values": [
+            1.3126112783892006,
+            1.3140725729493594
+          ],
+          "threshold_min": 1.3126112783892006,
+          "threshold_max": 1.3140725729493594,
+          "threshold_span": 0.0014612945601588656,
+          "per_combo": [
+            {
+              "combo_token": "278",
+              "combo_channels": [
+                2,
+                7,
+                8
+              ],
+              "threshold": 1.3126112783892006,
+              "mix_percentile_of_threshold": 45.202380952380956
+            },
+            {
+              "combo_token": "267",
+              "combo_channels": [
+                2,
+                6,
+                7
+              ],
+              "threshold": 1.3140725729493594,
+              "mix_percentile_of_threshold": 44.904761904761905
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 45.05357142857143,
+            "median": 45.05357142857143,
+            "min": 44.904761904761905,
+            "max": 45.202380952380956
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "248",
+            "246"
+          ],
+          "combo_channels": [
+            [
+              2,
+              4,
+              8
+            ],
+            [
+              2,
+              4,
+              6
+            ]
+          ],
+          "threshold_values": [
+            1.324474841333507,
+            1.3261507313158714
+          ],
+          "threshold_min": 1.324474841333507,
+          "threshold_max": 1.3261507313158714,
+          "threshold_span": 0.0016758899823643425,
+          "per_combo": [
+            {
+              "combo_token": "248",
+              "combo_channels": [
+                2,
+                4,
+                8
+              ],
+              "threshold": 1.324474841333507,
+              "mix_percentile_of_threshold": 46.523809523809526
+            },
+            {
+              "combo_token": "246",
+              "combo_channels": [
+                2,
+                4,
+                6
+              ],
+              "threshold": 1.3261507313158714,
+              "mix_percentile_of_threshold": 46.58333333333333
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 46.55357142857143,
+            "median": 46.55357142857143,
+            "min": 46.523809523809526,
+            "max": 46.58333333333333
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "569",
+            "589"
+          ],
+          "combo_channels": [
+            [
+              5,
+              6,
+              9
+            ],
+            [
+              5,
+              8,
+              9
+            ]
+          ],
+          "threshold_values": [
+            1.0394987639270512,
+            1.0420660730984215
+          ],
+          "threshold_min": 1.0394987639270512,
+          "threshold_max": 1.0420660730984215,
+          "threshold_span": 0.002567309171370269,
+          "per_combo": [
+            {
+              "combo_token": "569",
+              "combo_channels": [
+                5,
+                6,
+                9
+              ],
+              "threshold": 1.0394987639270512,
+              "mix_percentile_of_threshold": 49.11904761904762
+            },
+            {
+              "combo_token": "589",
+              "combo_channels": [
+                5,
+                8,
+                9
+              ],
+              "threshold": 1.0420660730984215,
+              "mix_percentile_of_threshold": 49.392857142857146
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 49.25595238095238,
+            "median": 49.25595238095238,
+            "min": 49.11904761904762,
+            "max": 49.392857142857146
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "267",
+            "236"
+          ],
+          "combo_channels": [
+            [
+              2,
+              6,
+              7
+            ],
+            [
+              2,
+              3,
+              6
+            ]
+          ],
+          "threshold_values": [
+            1.3140725729493594,
+            1.3167224497985481
+          ],
+          "threshold_min": 1.3140725729493594,
+          "threshold_max": 1.3167224497985481,
+          "threshold_span": 0.002649876849188715,
+          "per_combo": [
+            {
+              "combo_token": "267",
+              "combo_channels": [
+                2,
+                6,
+                7
+              ],
+              "threshold": 1.3140725729493594,
+              "mix_percentile_of_threshold": 44.904761904761905
+            },
+            {
+              "combo_token": "236",
+              "combo_channels": [
+                2,
+                3,
+                6
+              ],
+              "threshold": 1.3167224497985481,
+              "mix_percentile_of_threshold": 43.01190476190476
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 43.95833333333333,
+            "median": 43.95833333333333,
+            "min": 43.01190476190476,
+            "max": 44.904761904761905
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "258",
+            "249"
+          ],
+          "combo_channels": [
+            [
+              2,
+              5,
+              8
+            ],
+            [
+              2,
+              4,
+              9
+            ]
+          ],
+          "threshold_values": [
+            1.3514318711244566,
+            1.3547601697530944
+          ],
+          "threshold_min": 1.3514318711244566,
+          "threshold_max": 1.3547601697530944,
+          "threshold_span": 0.0033282986286378158,
+          "per_combo": [
+            {
+              "combo_token": "258",
+              "combo_channels": [
+                2,
+                5,
+                8
+              ],
+              "threshold": 1.3514318711244566,
+              "mix_percentile_of_threshold": 44.511904761904766
+            },
+            {
+              "combo_token": "249",
+              "combo_channels": [
+                2,
+                4,
+                9
+              ],
+              "threshold": 1.3547601697530944,
+              "mix_percentile_of_threshold": 46.67857142857143
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 45.5952380952381,
+            "median": 45.5952380952381,
+            "min": 44.511904761904766,
+            "max": 46.67857142857143
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "246",
+            "238"
+          ],
+          "combo_channels": [
+            [
+              2,
+              4,
+              6
+            ],
+            [
+              2,
+              3,
+              8
+            ]
+          ],
+          "threshold_values": [
+            1.3261507313158714,
+            1.3296408673818891
+          ],
+          "threshold_min": 1.3261507313158714,
+          "threshold_max": 1.3296408673818891,
+          "threshold_span": 0.0034901360660177794,
+          "per_combo": [
+            {
+              "combo_token": "246",
+              "combo_channels": [
+                2,
+                4,
+                6
+              ],
+              "threshold": 1.3261507313158714,
+              "mix_percentile_of_threshold": 46.58333333333333
+            },
+            {
+              "combo_token": "238",
+              "combo_channels": [
+                2,
+                3,
+                8
+              ],
+              "threshold": 1.3296408673818891,
+              "mix_percentile_of_threshold": 42.773809523809526
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 44.67857142857143,
+            "median": 44.67857142857143,
+            "min": 42.773809523809526,
+            "max": 46.58333333333333
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "167",
+            "157"
+          ],
+          "combo_channels": [
+            [
+              1,
+              6,
+              7
+            ],
+            [
+              1,
+              5,
+              7
+            ]
+          ],
+          "threshold_values": [
+            0.591876163255079,
+            0.5954005344693171
+          ],
+          "threshold_min": 0.591876163255079,
+          "threshold_max": 0.5954005344693171,
+          "threshold_span": 0.003524371214238098,
+          "per_combo": [
+            {
+              "combo_token": "167",
+              "combo_channels": [
+                1,
+                6,
+                7
+              ],
+              "threshold": 0.591876163255079,
+              "mix_percentile_of_threshold": 45.73809523809524
+            },
+            {
+              "combo_token": "157",
+              "combo_channels": [
+                1,
+                5,
+                7
+              ],
+              "threshold": 0.5954005344693171,
+              "mix_percentile_of_threshold": 43.583333333333336
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 44.66071428571429,
+            "median": 44.66071428571429,
+            "min": 43.583333333333336,
+            "max": 45.73809523809524
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "124",
+            "349"
+          ],
+          "combo_channels": [
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              3,
+              4,
+              9
+            ]
+          ],
+          "threshold_values": [
+            1.2431365945041486,
+            1.24680097881015
+          ],
+          "threshold_min": 1.2431365945041486,
+          "threshold_max": 1.24680097881015,
+          "threshold_span": 0.003664384306001356,
+          "per_combo": [
+            {
+              "combo_token": "124",
+              "combo_channels": [
+                1,
+                2,
+                4
+              ],
+              "threshold": 1.2431365945041486,
+              "mix_percentile_of_threshold": 45.54761904761905
+            },
+            {
+              "combo_token": "349",
+              "combo_channels": [
+                3,
+                4,
+                9
+              ],
+              "threshold": 1.24680097881015,
+              "mix_percentile_of_threshold": 52.773809523809526
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 49.16071428571429,
+            "median": 49.16071428571429,
+            "min": 45.54761904761905,
+            "max": 52.773809523809526
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "156",
+            "467"
+          ],
+          "combo_channels": [
+            [
+              1,
+              5,
+              6
+            ],
+            [
+              4,
+              6,
+              7
+            ]
+          ],
+          "threshold_values": [
+            0.6341218423524946,
+            0.6381805981092857
+          ],
+          "threshold_min": 0.6341218423524946,
+          "threshold_max": 0.6381805981092857,
+          "threshold_span": 0.004058755756791155,
+          "per_combo": [
+            {
+              "combo_token": "156",
+              "combo_channels": [
+                1,
+                5,
+                6
+              ],
+              "threshold": 0.6341218423524946,
+              "mix_percentile_of_threshold": 42.857142857142854
+            },
+            {
+              "combo_token": "467",
+              "combo_channels": [
+                4,
+                6,
+                7
+              ],
+              "threshold": 0.6381805981092857,
+              "mix_percentile_of_threshold": 54.285714285714285
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 48.57142857142857,
+            "median": 48.57142857142857,
+            "min": 42.857142857142854,
+            "max": 54.285714285714285
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "478",
+            "158"
+          ],
+          "combo_channels": [
+            [
+              4,
+              7,
+              8
+            ],
+            [
+              1,
+              5,
+              8
+            ]
+          ],
+          "threshold_values": [
+            0.6291516559692371,
+            0.6334393463378366
+          ],
+          "threshold_min": 0.6291516559692371,
+          "threshold_max": 0.6334393463378366,
+          "threshold_span": 0.0042876903685995504,
+          "per_combo": [
+            {
+              "combo_token": "478",
+              "combo_channels": [
+                4,
+                7,
+                8
+              ],
+              "threshold": 0.6291516559692371,
+              "mix_percentile_of_threshold": 54.42857142857142
+            },
+            {
+              "combo_token": "158",
+              "combo_channels": [
+                1,
+                5,
+                8
+              ],
+              "threshold": 0.6334393463378366,
+              "mix_percentile_of_threshold": 43.0
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 48.71428571428571,
+            "median": 48.71428571428571,
+            "min": 43.0,
+            "max": 54.42857142857142
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "578",
+            "567"
+          ],
+          "combo_channels": [
+            [
+              5,
+              7,
+              8
+            ],
+            [
+              5,
+              6,
+              7
+            ]
+          ],
+          "threshold_values": [
+            0.46965031104569505,
+            0.4741553569907617
+          ],
+          "threshold_min": 0.46965031104569505,
+          "threshold_max": 0.4741553569907617,
+          "threshold_span": 0.004505045945066677,
+          "per_combo": [
+            {
+              "combo_token": "578",
+              "combo_channels": [
+                5,
+                7,
+                8
+              ],
+              "threshold": 0.46965031104569505,
+              "mix_percentile_of_threshold": 40.273809523809526
+            },
+            {
+              "combo_token": "567",
+              "combo_channels": [
+                5,
+                6,
+                7
+              ],
+              "threshold": 0.4741553569907617,
+              "mix_percentile_of_threshold": 40.19047619047619
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 40.23214285714286,
+            "median": 40.23214285714286,
+            "min": 40.19047619047619,
+            "max": 40.273809523809526
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "179",
+            "569"
+          ],
+          "combo_channels": [
+            [
+              1,
+              7,
+              9
+            ],
+            [
+              5,
+              6,
+              9
+            ]
+          ],
+          "threshold_values": [
+            1.0349861600070795,
+            1.0394987639270512
+          ],
+          "threshold_min": 1.0349861600070795,
+          "threshold_max": 1.0394987639270512,
+          "threshold_span": 0.004512603919971658,
+          "per_combo": [
+            {
+              "combo_token": "179",
+              "combo_channels": [
+                1,
+                7,
+                9
+              ],
+              "threshold": 1.0349861600070795,
+              "mix_percentile_of_threshold": 56.01190476190476
+            },
+            {
+              "combo_token": "569",
+              "combo_channels": [
+                5,
+                6,
+                9
+              ],
+              "threshold": 1.0394987639270512,
+              "mix_percentile_of_threshold": 49.11904761904762
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 52.56547619047619,
+            "median": 52.56547619047619,
+            "min": 49.11904761904762,
+            "max": 56.01190476190476
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "138",
+            "346"
+          ],
+          "combo_channels": [
+            [
+              1,
+              3,
+              8
+            ],
+            [
+              3,
+              4,
+              6
+            ]
+          ],
+          "threshold_values": [
+            0.8104639266330275,
+            0.815015299574721
+          ],
+          "threshold_min": 0.8104639266330275,
+          "threshold_max": 0.815015299574721,
+          "threshold_span": 0.004551372941693499,
+          "per_combo": [
+            {
+              "combo_token": "138",
+              "combo_channels": [
+                1,
+                3,
+                8
+              ],
+              "threshold": 0.8104639266330275,
+              "mix_percentile_of_threshold": 46.26190476190476
+            },
+            {
+              "combo_token": "346",
+              "combo_channels": [
+                3,
+                4,
+                6
+              ],
+              "threshold": 0.815015299574721,
+              "mix_percentile_of_threshold": 52.83333333333333
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 49.547619047619044,
+            "median": 49.547619047619044,
+            "min": 46.26190476190476,
+            "max": 52.83333333333333
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "789",
+            "679"
+          ],
+          "combo_channels": [
+            [
+              7,
+              8,
+              9
+            ],
+            [
+              6,
+              7,
+              9
+            ]
+          ],
+          "threshold_values": [
+            0.9966891642145116,
+            1.0013316088642428
+          ],
+          "threshold_min": 0.9966891642145116,
+          "threshold_max": 1.0013316088642428,
+          "threshold_span": 0.004642444649731181,
+          "per_combo": [
+            {
+              "combo_token": "789",
+              "combo_channels": [
+                7,
+                8,
+                9
+              ],
+              "threshold": 0.9966891642145116,
+              "mix_percentile_of_threshold": 54.166666666666664
+            },
+            {
+              "combo_token": "679",
+              "combo_channels": [
+                6,
+                7,
+                9
+              ],
+              "threshold": 1.0013316088642428,
+              "mix_percentile_of_threshold": 53.761904761904766
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 53.964285714285715,
+            "median": 53.964285714285715,
+            "min": 53.761904761904766,
+            "max": 54.166666666666664
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "357",
+            "378"
+          ],
+          "combo_channels": [
+            [
+              3,
+              5,
+              7
+            ],
+            [
+              3,
+              7,
+              8
+            ]
+          ],
+          "threshold_values": [
+            0.6101632341407237,
+            0.6149280963702907
+          ],
+          "threshold_min": 0.6101632341407237,
+          "threshold_max": 0.6149280963702907,
+          "threshold_span": 0.004764862229566957,
+          "per_combo": [
+            {
+              "combo_token": "357",
+              "combo_channels": [
+                3,
+                5,
+                7
+              ],
+              "threshold": 0.6101632341407237,
+              "mix_percentile_of_threshold": 39.14285714285714
+            },
+            {
+              "combo_token": "378",
+              "combo_channels": [
+                3,
+                7,
+                8
+              ],
+              "threshold": 0.6149280963702907,
+              "mix_percentile_of_threshold": 42.57142857142857
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 40.857142857142854,
+            "median": 40.857142857142854,
+            "min": 39.14285714285714,
+            "max": 42.57142857142857
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "245",
+            "123"
+          ],
+          "combo_channels": [
+            [
+              2,
+              4,
+              5
+            ],
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "threshold_values": [
+            1.4574136939753273,
+            1.4623938207882328
+          ],
+          "threshold_min": 1.4574136939753273,
+          "threshold_max": 1.4623938207882328,
+          "threshold_span": 0.004980126812905494,
+          "per_combo": [
+            {
+              "combo_token": "245",
+              "combo_channels": [
+                2,
+                4,
+                5
+              ],
+              "threshold": 1.4574136939753273,
+              "mix_percentile_of_threshold": 45.19047619047619
+            },
+            {
+              "combo_token": "123",
+              "combo_channels": [
+                1,
+                2,
+                3
+              ],
+              "threshold": 1.4623938207882328,
+              "mix_percentile_of_threshold": 43.92857142857143
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 44.55952380952381,
+            "median": 44.55952380952381,
+            "min": 43.92857142857143,
+            "max": 45.19047619047619
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "289",
+            "269"
+          ],
+          "combo_channels": [
+            [
+              2,
+              8,
+              9
+            ],
+            [
+              2,
+              6,
+              9
+            ]
+          ],
+          "threshold_values": [
+            1.5816975810818283,
+            1.5866856383187504
+          ],
+          "threshold_min": 1.5816975810818283,
+          "threshold_max": 1.5866856383187504,
+          "threshold_span": 0.004988057236922083,
+          "per_combo": [
+            {
+              "combo_token": "289",
+              "combo_channels": [
+                2,
+                8,
+                9
+              ],
+              "threshold": 1.5816975810818283,
+              "mix_percentile_of_threshold": 50.51190476190476
+            },
+            {
+              "combo_token": "269",
+              "combo_channels": [
+                2,
+                6,
+                9
+              ],
+              "threshold": 1.5866856383187504,
+              "mix_percentile_of_threshold": 50.38095238095238
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 50.44642857142857,
+            "median": 50.44642857142857,
+            "min": 50.38095238095238,
+            "max": 50.51190476190476
+          }
+        }
+      ]
+    },
+    {
+      "percentile": 80.0,
+      "structure_count": 28,
+      "size_counts": {
+        "3": 5,
+        "2": 23
+      },
+      "structures": [
+        {
+          "group_size": 3,
+          "combo_tokens": [
+            "356",
+            "457",
+            "467"
+          ],
+          "combo_channels": [
+            [
+              3,
+              5,
+              6
+            ],
+            [
+              4,
+              5,
+              7
+            ],
+            [
+              4,
+              6,
+              7
+            ]
+          ],
+          "threshold_values": [
+            0.8484481110533396,
+            0.8494667315735335,
+            0.8508164816411073
+          ],
+          "threshold_min": 0.8484481110533396,
+          "threshold_max": 0.8508164816411073,
+          "threshold_span": 0.002368370587767732,
+          "per_combo": [
+            {
+              "combo_token": "356",
+              "combo_channels": [
+                3,
+                5,
+                6
+              ],
+              "threshold": 0.8484481110533396,
+              "mix_percentile_of_threshold": 48.45238095238095
+            },
+            {
+              "combo_token": "457",
+              "combo_channels": [
+                4,
+                5,
+                7
+              ],
+              "threshold": 0.8494667315735335,
+              "mix_percentile_of_threshold": 57.714285714285715
+            },
+            {
+              "combo_token": "467",
+              "combo_channels": [
+                4,
+                6,
+                7
+              ],
+              "threshold": 0.8508164816411073,
+              "mix_percentile_of_threshold": 65.86904761904762
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 3,
+            "mean": 57.345238095238095,
+            "median": 57.714285714285715,
+            "min": 48.45238095238095,
+            "max": 65.86904761904762
+          }
+        },
+        {
+          "group_size": 3,
+          "combo_tokens": [
+            "235",
+            "256",
+            "248"
+          ],
+          "combo_channels": [
+            [
+              2,
+              3,
+              5
+            ],
+            [
+              2,
+              5,
+              6
+            ],
+            [
+              2,
+              4,
+              8
+            ]
+          ],
+          "threshold_values": [
+            1.7061000798857342,
+            1.7073742464355444,
+            1.7097504608252594
+          ],
+          "threshold_min": 1.7061000798857342,
+          "threshold_max": 1.7097504608252594,
+          "threshold_span": 0.0036503809395251885,
+          "per_combo": [
+            {
+              "combo_token": "235",
+              "combo_channels": [
+                2,
+                3,
+                5
+              ],
+              "threshold": 1.7061000798857342,
+              "mix_percentile_of_threshold": 51.61904761904762
+            },
+            {
+              "combo_token": "256",
+              "combo_channels": [
+                2,
+                5,
+                6
+              ],
+              "threshold": 1.7073742464355444,
+              "mix_percentile_of_threshold": 54.892857142857146
+            },
+            {
+              "combo_token": "248",
+              "combo_channels": [
+                2,
+                4,
+                8
+              ],
+              "threshold": 1.7097504608252594,
+              "mix_percentile_of_threshold": 57.03571428571429
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 3,
+            "mean": 54.51587301587301,
+            "median": 54.892857142857146,
+            "min": 51.61904761904762,
+            "max": 57.03571428571429
+          }
+        },
+        {
+          "group_size": 3,
+          "combo_tokens": [
+            "124",
+            "139",
+            "268"
+          ],
+          "combo_channels": [
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              3,
+              9
+            ],
+            [
+              2,
+              6,
+              8
+            ]
+          ],
+          "threshold_values": [
+            1.5896023389938152,
+            1.5918715161440244,
+            1.5935496020734008
+          ],
+          "threshold_min": 1.5896023389938152,
+          "threshold_max": 1.5935496020734008,
+          "threshold_span": 0.0039472630795855945,
+          "per_combo": [
+            {
+              "combo_token": "124",
+              "combo_channels": [
+                1,
+                2,
+                4
+              ],
+              "threshold": 1.5896023389938152,
+              "mix_percentile_of_threshold": 55.58333333333333
+            },
+            {
+              "combo_token": "139",
+              "combo_channels": [
+                1,
+                3,
+                9
+              ],
+              "threshold": 1.5918715161440244,
+              "mix_percentile_of_threshold": 61.035714285714285
+            },
+            {
+              "combo_token": "268",
+              "combo_channels": [
+                2,
+                6,
+                8
+              ],
+              "threshold": 1.5935496020734008,
+              "mix_percentile_of_threshold": 56.17857142857143
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 3,
+            "mean": 57.59920634920635,
+            "median": 56.17857142857143,
+            "min": 55.58333333333333,
+            "max": 61.035714285714285
+          }
+        },
+        {
+          "group_size": 3,
+          "combo_tokens": [
+            "256",
+            "248",
+            "238"
+          ],
+          "combo_channels": [
+            [
+              2,
+              5,
+              6
+            ],
+            [
+              2,
+              4,
+              8
+            ],
+            [
+              2,
+              3,
+              8
+            ]
+          ],
+          "threshold_values": [
+            1.7073742464355444,
+            1.7097504608252594,
+            1.711805951912442
+          ],
+          "threshold_min": 1.7073742464355444,
+          "threshold_max": 1.711805951912442,
+          "threshold_span": 0.0044317054768976405,
+          "per_combo": [
+            {
+              "combo_token": "256",
+              "combo_channels": [
+                2,
+                5,
+                6
+              ],
+              "threshold": 1.7073742464355444,
+              "mix_percentile_of_threshold": 54.892857142857146
+            },
+            {
+              "combo_token": "248",
+              "combo_channels": [
+                2,
+                4,
+                8
+              ],
+              "threshold": 1.7097504608252594,
+              "mix_percentile_of_threshold": 57.03571428571429
+            },
+            {
+              "combo_token": "238",
+              "combo_channels": [
+                2,
+                3,
+                8
+              ],
+              "threshold": 1.711805951912442,
+              "mix_percentile_of_threshold": 53.976190476190474
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 3,
+            "mean": 55.30158730158731,
+            "median": 54.892857142857146,
+            "min": 53.976190476190474,
+            "max": 57.03571428571429
+          }
+        },
+        {
+          "group_size": 3,
+          "combo_tokens": [
+            "278",
+            "267",
+            "249"
+          ],
+          "combo_channels": [
+            [
+              2,
+              7,
+              8
+            ],
+            [
+              2,
+              6,
+              7
+            ],
+            [
+              2,
+              4,
+              9
+            ]
+          ],
+          "threshold_values": [
+            1.6821645537686452,
+            1.6858873667760477,
+            1.6868669146244009
+          ],
+          "threshold_min": 1.6821645537686452,
+          "threshold_max": 1.6868669146244009,
+          "threshold_span": 0.004702360855755705,
+          "per_combo": [
+            {
+              "combo_token": "278",
+              "combo_channels": [
+                2,
+                7,
+                8
+              ],
+              "threshold": 1.6821645537686452,
+              "mix_percentile_of_threshold": 56.05952380952382
+            },
+            {
+              "combo_token": "267",
+              "combo_channels": [
+                2,
+                6,
+                7
+              ],
+              "threshold": 1.6858873667760477,
+              "mix_percentile_of_threshold": 55.92857142857143
+            },
+            {
+              "combo_token": "249",
+              "combo_channels": [
+                2,
+                4,
+                9
+              ],
+              "threshold": 1.6868669146244009,
+              "mix_percentile_of_threshold": 55.36904761904762
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 3,
+            "mean": 55.785714285714285,
+            "median": 55.92857142857143,
+            "min": 55.36904761904762,
+            "max": 56.05952380952382
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "368",
+            "367"
+          ],
+          "combo_channels": [
+            [
+              3,
+              6,
+              8
+            ],
+            [
+              3,
+              6,
+              7
+            ]
+          ],
+          "threshold_values": [
+            0.7951231384986777,
+            0.7953646982835512
+          ],
+          "threshold_min": 0.7951231384986777,
+          "threshold_max": 0.7953646982835512,
+          "threshold_span": 0.00024155978487350183,
+          "per_combo": [
+            {
+              "combo_token": "368",
+              "combo_channels": [
+                3,
+                6,
+                8
+              ],
+              "threshold": 0.7951231384986777,
+              "mix_percentile_of_threshold": 59.6904761904762
+            },
+            {
+              "combo_token": "367",
+              "combo_channels": [
+                3,
+                6,
+                7
+              ],
+              "threshold": 0.7953646982835512,
+              "mix_percentile_of_threshold": 56.36904761904762
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 58.02976190476191,
+            "median": 58.02976190476191,
+            "min": 56.36904761904762,
+            "max": 59.6904761904762
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "569",
+            "589"
+          ],
+          "combo_channels": [
+            [
+              5,
+              6,
+              9
+            ],
+            [
+              5,
+              8,
+              9
+            ]
+          ],
+          "threshold_values": [
+            1.3214964444021038,
+            1.3221533316370921
+          ],
+          "threshold_min": 1.3214964444021038,
+          "threshold_max": 1.3221533316370921,
+          "threshold_span": 0.000656887234988357,
+          "per_combo": [
+            {
+              "combo_token": "569",
+              "combo_channels": [
+                5,
+                6,
+                9
+              ],
+              "threshold": 1.3214964444021038,
+              "mix_percentile_of_threshold": 59.94047619047619
+            },
+            {
+              "combo_token": "589",
+              "combo_channels": [
+                5,
+                8,
+                9
+              ],
+              "threshold": 1.3221533316370921,
+              "mix_percentile_of_threshold": 60.238095238095234
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 60.08928571428571,
+            "median": 60.08928571428571,
+            "min": 59.94047619047619,
+            "max": 60.238095238095234
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "137",
+            "136"
+          ],
+          "combo_channels": [
+            [
+              1,
+              3,
+              7
+            ],
+            [
+              1,
+              3,
+              6
+            ]
+          ],
+          "threshold_values": [
+            1.0236252684534461,
+            1.0243366455119172
+          ],
+          "threshold_min": 1.0236252684534461,
+          "threshold_max": 1.0243366455119172,
+          "threshold_span": 0.0007113770584710188,
+          "per_combo": [
+            {
+              "combo_token": "137",
+              "combo_channels": [
+                1,
+                3,
+                7
+              ],
+              "threshold": 1.0236252684534461,
+              "mix_percentile_of_threshold": 55.73809523809524
+            },
+            {
+              "combo_token": "136",
+              "combo_channels": [
+                1,
+                3,
+                6
+              ],
+              "threshold": 1.0243366455119172,
+              "mix_percentile_of_threshold": 58.26190476190476
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 57.0,
+            "median": 57.0,
+            "min": 55.73809523809524,
+            "max": 58.26190476190476
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "267",
+            "249"
+          ],
+          "combo_channels": [
+            [
+              2,
+              6,
+              7
+            ],
+            [
+              2,
+              4,
+              9
+            ]
+          ],
+          "threshold_values": [
+            1.6858873667760477,
+            1.6868669146244009
+          ],
+          "threshold_min": 1.6858873667760477,
+          "threshold_max": 1.6868669146244009,
+          "threshold_span": 0.0009795478483531905,
+          "per_combo": [
+            {
+              "combo_token": "267",
+              "combo_channels": [
+                2,
+                6,
+                7
+              ],
+              "threshold": 1.6858873667760477,
+              "mix_percentile_of_threshold": 55.92857142857143
+            },
+            {
+              "combo_token": "249",
+              "combo_channels": [
+                2,
+                4,
+                9
+              ],
+              "threshold": 1.6868669146244009,
+              "mix_percentile_of_threshold": 55.36904761904762
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 55.648809523809526,
+            "median": 55.648809523809526,
+            "min": 55.36904761904762,
+            "max": 55.92857142857143
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "356",
+            "457"
+          ],
+          "combo_channels": [
+            [
+              3,
+              5,
+              6
+            ],
+            [
+              4,
+              5,
+              7
+            ]
+          ],
+          "threshold_values": [
+            0.8484481110533396,
+            0.8494667315735335
+          ],
+          "threshold_min": 0.8484481110533396,
+          "threshold_max": 0.8494667315735335,
+          "threshold_span": 0.001018620520193858,
+          "per_combo": [
+            {
+              "combo_token": "356",
+              "combo_channels": [
+                3,
+                5,
+                6
+              ],
+              "threshold": 0.8484481110533396,
+              "mix_percentile_of_threshold": 48.45238095238095
+            },
+            {
+              "combo_token": "457",
+              "combo_channels": [
+                4,
+                5,
+                7
+              ],
+              "threshold": 0.8494667315735335,
+              "mix_percentile_of_threshold": 57.714285714285715
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 53.08333333333333,
+            "median": 53.08333333333333,
+            "min": 48.45238095238095,
+            "max": 57.714285714285715
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "235",
+            "256"
+          ],
+          "combo_channels": [
+            [
+              2,
+              3,
+              5
+            ],
+            [
+              2,
+              5,
+              6
+            ]
+          ],
+          "threshold_values": [
+            1.7061000798857342,
+            1.7073742464355444
+          ],
+          "threshold_min": 1.7061000798857342,
+          "threshold_max": 1.7073742464355444,
+          "threshold_span": 0.0012741665498101629,
+          "per_combo": [
+            {
+              "combo_token": "235",
+              "combo_channels": [
+                2,
+                3,
+                5
+              ],
+              "threshold": 1.7061000798857342,
+              "mix_percentile_of_threshold": 51.61904761904762
+            },
+            {
+              "combo_token": "256",
+              "combo_channels": [
+                2,
+                5,
+                6
+              ],
+              "threshold": 1.7073742464355444,
+              "mix_percentile_of_threshold": 54.892857142857146
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 53.25595238095238,
+            "median": 53.25595238095238,
+            "min": 51.61904761904762,
+            "max": 54.892857142857146
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "457",
+            "467"
+          ],
+          "combo_channels": [
+            [
+              4,
+              5,
+              7
+            ],
+            [
+              4,
+              6,
+              7
+            ]
+          ],
+          "threshold_values": [
+            0.8494667315735335,
+            0.8508164816411073
+          ],
+          "threshold_min": 0.8494667315735335,
+          "threshold_max": 0.8508164816411073,
+          "threshold_span": 0.0013497500675738738,
+          "per_combo": [
+            {
+              "combo_token": "457",
+              "combo_channels": [
+                4,
+                5,
+                7
+              ],
+              "threshold": 0.8494667315735335,
+              "mix_percentile_of_threshold": 57.714285714285715
+            },
+            {
+              "combo_token": "467",
+              "combo_channels": [
+                4,
+                6,
+                7
+              ],
+              "threshold": 0.8508164816411073,
+              "mix_percentile_of_threshold": 65.86904761904762
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 61.79166666666667,
+            "median": 61.79166666666667,
+            "min": 57.714285714285715,
+            "max": 65.86904761904762
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "148",
+            "568"
+          ],
+          "combo_channels": [
+            [
+              1,
+              4,
+              8
+            ],
+            [
+              5,
+              6,
+              8
+            ]
+          ],
+          "threshold_values": [
+            0.663094079346392,
+            0.6644520880212343
+          ],
+          "threshold_min": 0.663094079346392,
+          "threshold_max": 0.6644520880212343,
+          "threshold_span": 0.0013580086748423703,
+          "per_combo": [
+            {
+              "combo_token": "148",
+              "combo_channels": [
+                1,
+                4,
+                8
+              ],
+              "threshold": 0.663094079346392,
+              "mix_percentile_of_threshold": 60.1547619047619
+            },
+            {
+              "combo_token": "568",
+              "combo_channels": [
+                5,
+                6,
+                8
+              ],
+              "threshold": 0.6644520880212343,
+              "mix_percentile_of_threshold": 55.67857142857143
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 57.916666666666664,
+            "median": 57.916666666666664,
+            "min": 55.67857142857143,
+            "max": 60.1547619047619
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "139",
+            "268"
+          ],
+          "combo_channels": [
+            [
+              1,
+              3,
+              9
+            ],
+            [
+              2,
+              6,
+              8
+            ]
+          ],
+          "threshold_values": [
+            1.5918715161440244,
+            1.5935496020734008
+          ],
+          "threshold_min": 1.5918715161440244,
+          "threshold_max": 1.5935496020734008,
+          "threshold_span": 0.0016780859293763495,
+          "per_combo": [
+            {
+              "combo_token": "139",
+              "combo_channels": [
+                1,
+                3,
+                9
+              ],
+              "threshold": 1.5918715161440244,
+              "mix_percentile_of_threshold": 61.035714285714285
+            },
+            {
+              "combo_token": "268",
+              "combo_channels": [
+                2,
+                6,
+                8
+              ],
+              "threshold": 1.5935496020734008,
+              "mix_percentile_of_threshold": 56.17857142857143
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 58.60714285714286,
+            "median": 58.60714285714286,
+            "min": 56.17857142857143,
+            "max": 61.035714285714285
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "237",
+            "128"
+          ],
+          "combo_channels": [
+            [
+              2,
+              3,
+              7
+            ],
+            [
+              1,
+              2,
+              8
+            ]
+          ],
+          "threshold_values": [
+            1.651318646301228,
+            1.6530685354585062
+          ],
+          "threshold_min": 1.651318646301228,
+          "threshold_max": 1.6530685354585062,
+          "threshold_span": 0.0017498891572782505,
+          "per_combo": [
+            {
+              "combo_token": "237",
+              "combo_channels": [
+                2,
+                3,
+                7
+              ],
+              "threshold": 1.651318646301228,
+              "mix_percentile_of_threshold": 52.92857142857142
+            },
+            {
+              "combo_token": "128",
+              "combo_channels": [
+                1,
+                2,
+                8
+              ],
+              "threshold": 1.6530685354585062,
+              "mix_percentile_of_threshold": 56.97619047619048
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 54.95238095238095,
+            "median": 54.95238095238095,
+            "min": 52.92857142857142,
+            "max": 56.97619047619048
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "135",
+            "346"
+          ],
+          "combo_channels": [
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              3,
+              4,
+              6
+            ]
+          ],
+          "threshold_values": [
+            1.0756538564292761,
+            1.0774235941061725
+          ],
+          "threshold_min": 1.0756538564292761,
+          "threshold_max": 1.0774235941061725,
+          "threshold_span": 0.0017697376768963657,
+          "per_combo": [
+            {
+              "combo_token": "135",
+              "combo_channels": [
+                1,
+                3,
+                5
+              ],
+              "threshold": 1.0756538564292761,
+              "mix_percentile_of_threshold": 50.77380952380952
+            },
+            {
+              "combo_token": "346",
+              "combo_channels": [
+                3,
+                4,
+                6
+              ],
+              "threshold": 1.0774235941061725,
+              "mix_percentile_of_threshold": 64.88095238095238
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 57.82738095238095,
+            "median": 57.82738095238095,
+            "min": 50.77380952380952,
+            "max": 64.88095238095238
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "248",
+            "238"
+          ],
+          "combo_channels": [
+            [
+              2,
+              4,
+              8
+            ],
+            [
+              2,
+              3,
+              8
+            ]
+          ],
+          "threshold_values": [
+            1.7097504608252594,
+            1.711805951912442
+          ],
+          "threshold_min": 1.7097504608252594,
+          "threshold_max": 1.711805951912442,
+          "threshold_span": 0.002055491087182615,
+          "per_combo": [
+            {
+              "combo_token": "248",
+              "combo_channels": [
+                2,
+                4,
+                8
+              ],
+              "threshold": 1.7097504608252594,
+              "mix_percentile_of_threshold": 57.03571428571429
+            },
+            {
+              "combo_token": "238",
+              "combo_channels": [
+                2,
+                3,
+                8
+              ],
+              "threshold": 1.711805951912442,
+              "mix_percentile_of_threshold": 53.976190476190474
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 55.50595238095238,
+            "median": 55.50595238095238,
+            "min": 53.976190476190474,
+            "max": 57.03571428571429
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "124",
+            "139"
+          ],
+          "combo_channels": [
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              3,
+              9
+            ]
+          ],
+          "threshold_values": [
+            1.5896023389938152,
+            1.5918715161440244
+          ],
+          "threshold_min": 1.5896023389938152,
+          "threshold_max": 1.5918715161440244,
+          "threshold_span": 0.002269177150209245,
+          "per_combo": [
+            {
+              "combo_token": "124",
+              "combo_channels": [
+                1,
+                2,
+                4
+              ],
+              "threshold": 1.5896023389938152,
+              "mix_percentile_of_threshold": 55.58333333333333
+            },
+            {
+              "combo_token": "139",
+              "combo_channels": [
+                1,
+                3,
+                9
+              ],
+              "threshold": 1.5918715161440244,
+              "mix_percentile_of_threshold": 61.035714285714285
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 58.30952380952381,
+            "median": 58.30952380952381,
+            "min": 55.58333333333333,
+            "max": 61.035714285714285
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "256",
+            "248"
+          ],
+          "combo_channels": [
+            [
+              2,
+              5,
+              6
+            ],
+            [
+              2,
+              4,
+              8
+            ]
+          ],
+          "threshold_values": [
+            1.7073742464355444,
+            1.7097504608252594
+          ],
+          "threshold_min": 1.7073742464355444,
+          "threshold_max": 1.7097504608252594,
+          "threshold_span": 0.0023762143897150256,
+          "per_combo": [
+            {
+              "combo_token": "256",
+              "combo_channels": [
+                2,
+                5,
+                6
+              ],
+              "threshold": 1.7073742464355444,
+              "mix_percentile_of_threshold": 54.892857142857146
+            },
+            {
+              "combo_token": "248",
+              "combo_channels": [
+                2,
+                4,
+                8
+              ],
+              "threshold": 1.7097504608252594,
+              "mix_percentile_of_threshold": 57.03571428571429
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 55.96428571428572,
+            "median": 55.96428571428572,
+            "min": 54.892857142857146,
+            "max": 57.03571428571429
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "567",
+            "578"
+          ],
+          "combo_channels": [
+            [
+              5,
+              6,
+              7
+            ],
+            [
+              5,
+              7,
+              8
+            ]
+          ],
+          "threshold_values": [
+            0.6756759938652759,
+            0.6780660746003614
+          ],
+          "threshold_min": 0.6756759938652759,
+          "threshold_max": 0.6780660746003614,
+          "threshold_span": 0.002390080735085509,
+          "per_combo": [
+            {
+              "combo_token": "567",
+              "combo_channels": [
+                5,
+                6,
+                7
+              ],
+              "threshold": 0.6756759938652759,
+              "mix_percentile_of_threshold": 56.14285714285714
+            },
+            {
+              "combo_token": "578",
+              "combo_channels": [
+                5,
+                7,
+                8
+              ],
+              "threshold": 0.6780660746003614,
+              "mix_percentile_of_threshold": 56.86904761904762
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 56.50595238095238,
+            "median": 56.50595238095238,
+            "min": 56.14285714285714,
+            "max": 56.86904761904762
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "458",
+            "456"
+          ],
+          "combo_channels": [
+            [
+              4,
+              5,
+              8
+            ],
+            [
+              4,
+              5,
+              6
+            ]
+          ],
+          "threshold_values": [
+            0.9132118296464925,
+            0.9156993319929466
+          ],
+          "threshold_min": 0.9132118296464925,
+          "threshold_max": 0.9156993319929466,
+          "threshold_span": 0.002487502346454118,
+          "per_combo": [
+            {
+              "combo_token": "458",
+              "combo_channels": [
+                4,
+                5,
+                8
+              ],
+              "threshold": 0.9132118296464925,
+              "mix_percentile_of_threshold": 58.80952380952381
+            },
+            {
+              "combo_token": "456",
+              "combo_channels": [
+                4,
+                5,
+                6
+              ],
+              "threshold": 0.9156993319929466,
+              "mix_percentile_of_threshold": 58.92857142857143
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 58.86904761904762,
+            "median": 58.86904761904762,
+            "min": 58.80952380952381,
+            "max": 58.92857142857143
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "389",
+            "459"
+          ],
+          "combo_channels": [
+            [
+              3,
+              8,
+              9
+            ],
+            [
+              4,
+              5,
+              9
+            ]
+          ],
+          "threshold_values": [
+            1.4218175081247033,
+            1.4244940006037852
+          ],
+          "threshold_min": 1.4218175081247033,
+          "threshold_max": 1.4244940006037852,
+          "threshold_span": 0.00267649247908186,
+          "per_combo": [
+            {
+              "combo_token": "389",
+              "combo_channels": [
+                3,
+                8,
+                9
+              ],
+              "threshold": 1.4218175081247033,
+              "mix_percentile_of_threshold": 61.44047619047619
+            },
+            {
+              "combo_token": "459",
+              "combo_channels": [
+                4,
+                5,
+                9
+              ],
+              "threshold": 1.4244940006037852,
+              "mix_percentile_of_threshold": 61.80952380952382
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 61.625,
+            "median": 61.625,
+            "min": 61.44047619047619,
+            "max": 61.80952380952382
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "178",
+            "167"
+          ],
+          "combo_channels": [
+            [
+              1,
+              7,
+              8
+            ],
+            [
+              1,
+              6,
+              7
+            ]
+          ],
+          "threshold_values": [
+            0.7650838855220744,
+            0.7684263198451409
+          ],
+          "threshold_min": 0.7650838855220744,
+          "threshold_max": 0.7684263198451409,
+          "threshold_span": 0.0033424343230664677,
+          "per_combo": [
+            {
+              "combo_token": "178",
+              "combo_channels": [
+                1,
+                7,
+                8
+              ],
+              "threshold": 0.7650838855220744,
+              "mix_percentile_of_threshold": 60.13095238095239
+            },
+            {
+              "combo_token": "167",
+              "combo_channels": [
+                1,
+                6,
+                7
+              ],
+              "threshold": 0.7684263198451409,
+              "mix_percentile_of_threshold": 58.892857142857146
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 59.511904761904766,
+            "median": 59.511904761904766,
+            "min": 58.892857142857146,
+            "max": 60.13095238095239
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "469",
+            "579"
+          ],
+          "combo_channels": [
+            [
+              4,
+              6,
+              9
+            ],
+            [
+              5,
+              7,
+              9
+            ]
+          ],
+          "threshold_values": [
+            1.2120795348732087,
+            1.215428982265331
+          ],
+          "threshold_min": 1.2120795348732087,
+          "threshold_max": 1.215428982265331,
+          "threshold_span": 0.0033494473921222845,
+          "per_combo": [
+            {
+              "combo_token": "469",
+              "combo_channels": [
+                4,
+                6,
+                9
+              ],
+              "threshold": 1.2120795348732087,
+              "mix_percentile_of_threshold": 67.63095238095238
+            },
+            {
+              "combo_token": "579",
+              "combo_channels": [
+                5,
+                7,
+                9
+              ],
+              "threshold": 1.215428982265331,
+              "mix_percentile_of_threshold": 61.1904761904762
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 64.41071428571429,
+            "median": 64.41071428571429,
+            "min": 61.1904761904762,
+            "max": 67.63095238095238
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "357",
+            "157"
+          ],
+          "combo_channels": [
+            [
+              3,
+              5,
+              7
+            ],
+            [
+              1,
+              5,
+              7
+            ]
+          ],
+          "threshold_values": [
+            0.7834109490894434,
+            0.7870534019754829
+          ],
+          "threshold_min": 0.7834109490894434,
+          "threshold_max": 0.7870534019754829,
+          "threshold_span": 0.0036424528860394823,
+          "per_combo": [
+            {
+              "combo_token": "357",
+              "combo_channels": [
+                3,
+                5,
+                7
+              ],
+              "threshold": 0.7834109490894434,
+              "mix_percentile_of_threshold": 49.333333333333336
+            },
+            {
+              "combo_token": "157",
+              "combo_channels": [
+                1,
+                5,
+                7
+              ],
+              "threshold": 0.7870534019754829,
+              "mix_percentile_of_threshold": 57.464285714285715
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 53.398809523809526,
+            "median": 53.398809523809526,
+            "min": 49.333333333333336,
+            "max": 57.464285714285715
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "278",
+            "267"
+          ],
+          "combo_channels": [
+            [
+              2,
+              7,
+              8
+            ],
+            [
+              2,
+              6,
+              7
+            ]
+          ],
+          "threshold_values": [
+            1.6821645537686452,
+            1.6858873667760477
+          ],
+          "threshold_min": 1.6821645537686452,
+          "threshold_max": 1.6858873667760477,
+          "threshold_span": 0.0037228130074025145,
+          "per_combo": [
+            {
+              "combo_token": "278",
+              "combo_channels": [
+                2,
+                7,
+                8
+              ],
+              "threshold": 1.6821645537686452,
+              "mix_percentile_of_threshold": 56.05952380952382
+            },
+            {
+              "combo_token": "267",
+              "combo_channels": [
+                2,
+                6,
+                7
+              ],
+              "threshold": 1.6858873667760477,
+              "mix_percentile_of_threshold": 55.92857142857143
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 55.99404761904762,
+            "median": 55.99404761904762,
+            "min": 55.92857142857143,
+            "max": 56.05952380952382
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "125",
+            "129"
+          ],
+          "combo_channels": [
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              1,
+              2,
+              9
+            ]
+          ],
+          "threshold_values": [
+            1.7582304951440682,
+            1.7623265984342171
+          ],
+          "threshold_min": 1.7582304951440682,
+          "threshold_max": 1.7623265984342171,
+          "threshold_span": 0.004096103290148978,
+          "per_combo": [
+            {
+              "combo_token": "125",
+              "combo_channels": [
+                1,
+                2,
+                5
+              ],
+              "threshold": 1.7582304951440682,
+              "mix_percentile_of_threshold": 58.53571428571429
+            },
+            {
+              "combo_token": "129",
+              "combo_channels": [
+                1,
+                2,
+                9
+              ],
+              "threshold": 1.7623265984342171,
+              "mix_percentile_of_threshold": 61.51190476190476
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 60.023809523809526,
+            "median": 60.023809523809526,
+            "min": 58.53571428571429,
+            "max": 61.51190476190476
+          }
+        },
+        {
+          "group_size": 2,
+          "combo_tokens": [
+            "158",
+            "156"
+          ],
+          "combo_channels": [
+            [
+              1,
+              5,
+              8
+            ],
+            [
+              1,
+              5,
+              6
+            ]
+          ],
+          "threshold_values": [
+            0.8233832667135502,
+            0.8278734762383685
+          ],
+          "threshold_min": 0.8233832667135502,
+          "threshold_max": 0.8278734762383685,
+          "threshold_span": 0.004490209524818267,
+          "per_combo": [
+            {
+              "combo_token": "158",
+              "combo_channels": [
+                1,
+                5,
+                8
+              ],
+              "threshold": 0.8233832667135502,
+              "mix_percentile_of_threshold": 55.714285714285715
+            },
+            {
+              "combo_token": "156",
+              "combo_channels": [
+                1,
+                5,
+                6
+              ],
+              "threshold": 0.8278734762383685,
+              "mix_percentile_of_threshold": 55.654761904761905
+            }
+          ],
+          "mix_percentile_summary": {
+            "count": 2,
+            "mean": 55.68452380952381,
+            "median": 55.68452380952381,
+            "min": 55.654761904761905,
+            "max": 55.714285714285715
+          }
+        }
+      ]
+    }
+  ]
+}

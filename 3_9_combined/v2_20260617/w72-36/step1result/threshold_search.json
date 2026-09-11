@@ -1,0 +1,46 @@
+{
+  "file_list_csv": "/mnt/d/nuoqi/Pure-Color/visualize_stage2_size3_p1_thresholdsearch_file_list.csv",
+  "npy_dir": "/mnt/d/nuoqi/Pure-Color/RGB-RGB-pipeline/data_nointer",
+  "num_pure_images": 50,
+  "num_mix_images": 50,
+  "num_pure_patches": 7000,
+  "num_mix_patches": 7000,
+  "win_h": 72,
+  "win_w": 72,
+  "stride_h": 36,
+  "stride_w": 36,
+  "metric_name": "patch_q_ratio_raw_rgb_projection",
+  "decision_rule": "predict pure patch when q_ratio <= threshold",
+  "search_rule": "maximize pure_keep_rate - mix_keep_rate over all training patches",
+  "threshold_min": 0.0,
+  "threshold_max": 2.0,
+  "threshold_step": 0.01,
+  "hist_min": 0.0,
+  "hist_max": 15.0,
+  "min_pure_keep_rate": 0.7,
+  "valid_threshold_count": 24,
+  "best_threshold": {
+    "threshold": 1.77,
+    "pure_keep_rate": 0.7008571428571428,
+    "mix_keep_rate": 0.38271428571428573,
+    "score": 0.3181428571428571
+  },
+  "pure_summary": {
+    "count": 7000,
+    "mean": 2.190434691484562,
+    "median": 1.5231209315900704,
+    "min": 1.1217880350600107,
+    "max": 42.86511645016204,
+    "p10": 1.2865838829988505,
+    "p90": 3.437101762631028
+  },
+  "mix_summary": {
+    "count": 7000,
+    "mean": 3.540964846013686,
+    "median": 2.066614286086742,
+    "min": 1.122332007739598,
+    "max": 80.85163657162703,
+    "p10": 1.3353701063211223,
+    "p90": 6.002312917401391
+  }
+}

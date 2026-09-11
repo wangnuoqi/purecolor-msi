@@ -1,0 +1,8 @@
+{
+  "total_images": 100,
+  "accuracy_all": 0.82,
+  "accuracy_pure": 0.84,
+  "accuracy_mix": 0.8,
+  "pure_total": 50,
+  "mix_total": 50
+}

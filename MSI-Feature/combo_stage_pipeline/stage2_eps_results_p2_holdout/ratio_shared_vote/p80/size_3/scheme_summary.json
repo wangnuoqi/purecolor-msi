@@ -1,0 +1,19 @@
+{
+  "scheme_dir": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/combo_stage_pipeline/stage2_eps_results_p2/ratio_shared_vote/p80/size_3",
+  "output_dir": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/combo_stage_pipeline/stage2_eps_results_p2_holdout/ratio_shared_vote/p80/size_3",
+  "percentile": 80.0,
+  "group_size": 3,
+  "coord_mode": "sum_ratio",
+  "image_pure_area_threshold": 0.6,
+  "min_combo_fraction": 0.6666666666666666,
+  "holdout_metrics": {
+    "total_images": 561,
+    "accuracy_all": 0.8342245989304813,
+    "accuracy_pure": 0.8480300187617261,
+    "accuracy_mix": 0.5714285714285714,
+    "pure_total": 533,
+    "mix_total": 28
+  },
+  "holdout_pure_count": 533,
+  "holdout_mix_count": 28
+}

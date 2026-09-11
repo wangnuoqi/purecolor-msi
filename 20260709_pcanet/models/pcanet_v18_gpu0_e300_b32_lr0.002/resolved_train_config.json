@@ -1,0 +1,32 @@
+{
+  "rgb_dir": "/mnt/d/nuoqi/Pure-Color/20260624_msiawb/rgb_input_resize16",
+  "ms_dir": "/mnt/d/nuoqi/Pure-Color/20260624_msiawb/msi_input",
+  "wp_dir": "/mnt/d/nuoqi/Pure-Color/20260624_msiawb/rgb_wp",
+  "train_txt": "/mnt/d/nuoqi/Pure-Color/20260709_pcanet/Dataset/training.txt",
+  "val_txt": "/mnt/d/nuoqi/Pure-Color/20260709_pcanet/Dataset/val.txt",
+  "test_txt": "/mnt/d/nuoqi/Pure-Color/20260709_pcanet/Dataset/testv2.txt",
+  "experiment_root": "/mnt/d/nuoqi/Pure-Color/20260709_pcanet",
+  "task_name": "pcanet_v18_gpu0_e300_b32_lr0.002",
+  "epochs": 300,
+  "batch_size": 32,
+  "val_batch_size": 32,
+  "num_workers": 4,
+  "lr": 0.002,
+  "warmup_epochs": 5,
+  "min_lr_ratio": 0.1,
+  "enable_early_stop": false,
+  "early_stop_window": 15,
+  "early_stop_delta": 0.1,
+  "resume": false,
+  "device": "cuda:0",
+  "gpu_ids": [
+    0
+  ],
+  "seed": 42,
+  "patch_size": 32,
+  "rgb_latent_features": 8,
+  "msi_latent_features": 8,
+  "fusion_hidden_features": 16,
+  "eps": 1e-06,
+  "train_augment": false
+}

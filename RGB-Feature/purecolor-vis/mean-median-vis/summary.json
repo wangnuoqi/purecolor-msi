@@ -1,0 +1,52 @@
+[
+  {
+    "source_name": "testinput-blf",
+    "image_name": "pure_0001.png",
+    "image_path": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/data/split_v1/testinput-blf/pure_0001.png",
+    "label": "pure",
+    "patch_size": 16,
+    "feature_mode": "rg_bg",
+    "brightness_low_percentile": 10.0,
+    "brightness_high_percentile": 95.0,
+    "min_valid_ratio": 0.1,
+    "min_valid_pixels": 0,
+    "total_patch_count": 12,
+    "distance_mean": 0.009780044528858903,
+    "distance_median": 0.009302341698316376,
+    "distance_max": 0.015811430739420734,
+    "chrom_cv_mean": 0.45964940797527043,
+    "chrom_cv_median": 0.4684862785864127,
+    "chrom_cv_max": 0.509834746497994,
+    "cv_threshold": 0.15,
+    "pair_distances": [
+      0.006373433819584423,
+      0.004659815373838861,
+      0.008957288015220013,
+      0.013059203054871934,
+      0.009576534803565531,
+      0.011707265506708177,
+      0.015811430739420734,
+      0.009567807986130036,
+      0.009036875410502717,
+      0.007286127272278684,
+      0.013431960563607353,
+      0.00789279180057837
+    ],
+    "chrom_cvs": [
+      0.4784374065414749,
+      0.44212188713355827,
+      0.509834746497994,
+      0.4585351506313505,
+      0.4964599837922303,
+      0.4925664707459832,
+      0.45553470711529087,
+      0.4563212230996332,
+      0.48441234035679726,
+      0.3507429517836377,
+      0.4029594171531404,
+      0.4878666108521541
+    ],
+    "combo_plot": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/purecolor-vis/mean-median-vis/testinput-blf/pure_0001-blf.png",
+    "interactive_html": "/mnt/d/nuoqi/Pure-Color/RGB-Feature/purecolor-vis/mean-median-vis/testinput-blf/pure_0001-blf.html"
+  }
+]

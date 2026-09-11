@@ -1,0 +1,46 @@
+version: v6
+data:
+  rgb_dir: D:\nuoqi\Pure-Color\20260624_msiawb\rgb_input_resize
+  ms_dir: D:\nuoqi\Pure-Color\20260624_msiawb\msi_input
+  wp_dir: D:\nuoqi\Pure-Color\20260624_msiawb\rgb_wp
+  train_txt: D:\nuoqi\Pure-Color\20260709_pcanet\Dataset\training.txt
+  val_txt: D:\nuoqi\Pure-Color\20260709_pcanet\Dataset\val.txt
+  test_txt: D:\nuoqi\Pure-Color\20260709_pcanet\Dataset\test.txt
+model:
+  patch_size: 32
+  codebook_size: 16
+  basis_rank: 4
+  hidden_channels: 32
+  unet_base_channels: 32
+  commitment_beta: 0.25
+  eps: 1.0e-06
+train:
+  epochs: 300
+  batch_size: 32
+  val_batch_size: 32
+  lr: 0.002
+  warmup_epochs: 5
+  min_lr_ratio: 0.1
+  resume: false
+  train_augment: false
+  enable_early_stop: false
+  early_stop_window: 15
+  early_stop_delta: 0.1
+loss:
+  lambda_ms_recon: 1.0
+  lambda_rgb_recon: 0.2
+  lambda_cross: 0.5
+  lambda_vq: 0.1
+runtime:
+  device: cuda:0
+  gpu_ids:
+  - 0
+  - 1
+  - 2
+  - 3
+  num_workers: 4
+  seed: 42
+output:
+  experiment_root: D:\nuoqi\Pure-Color\20260709_pcanet
+  task_name: pcanet_v6_try1_e300_b32_lr0.002
+  model_dirname: pcanet_v6

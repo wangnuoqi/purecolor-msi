@@ -1,0 +1,29 @@
+[
+  {
+    "combo_token": "278",
+    "combo_channels": [
+      2,
+      7,
+      8
+    ],
+    "stage1_threshold": 1.6821645537686452
+  },
+  {
+    "combo_token": "267",
+    "combo_channels": [
+      2,
+      6,
+      7
+    ],
+    "stage1_threshold": 1.6858873667760477
+  },
+  {
+    "combo_token": "249",
+    "combo_channels": [
+      2,
+      4,
+      9
+    ],
+    "stage1_threshold": 1.6868669146244009
+  }
+]

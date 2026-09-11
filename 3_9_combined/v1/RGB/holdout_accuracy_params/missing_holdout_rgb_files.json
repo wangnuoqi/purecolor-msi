@@ -1,0 +1,56 @@
+[
+  {
+    "join_key": "IMG20260101230704",
+    "gt_label": "pure",
+    "holdout_csv_index": "24",
+    "msi_file_name": "IMG20260101230704_1024x768_frameId_3683.npy",
+    "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101230704_1024x768_frameId_3683.npy",
+    "match_count": 0,
+    "matched_paths": ""
+  },
+  {
+    "join_key": "IMG20260107005835",
+    "gt_label": "pure",
+    "holdout_csv_index": "316",
+    "msi_file_name": "IMG20260107005835_1024x768_frameId_1339.npy",
+    "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260107005835_1024x768_frameId_1339.npy",
+    "match_count": 0,
+    "matched_paths": ""
+  },
+  {
+    "join_key": "IMG20260107233155",
+    "gt_label": "pure",
+    "holdout_csv_index": "323",
+    "msi_file_name": "IMG20260107233155_1024x768_frameId_1087.npy",
+    "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260107233155_1024x768_frameId_1087.npy",
+    "match_count": 0,
+    "matched_paths": ""
+  },
+  {
+    "join_key": "IMG20260111075950",
+    "gt_label": "pure",
+    "holdout_csv_index": "412",
+    "msi_file_name": "IMG20260111075950_1024x768_frameId_1317.npy",
+    "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260111075950_1024x768_frameId_1317.npy",
+    "match_count": 0,
+    "matched_paths": ""
+  },
+  {
+    "join_key": "IMG20260106073522",
+    "gt_label": "mix",
+    "holdout_csv_index": "19",
+    "msi_file_name": "IMG20260106073522_1024x768_frameId_986.npy",
+    "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260106073522_1024x768_frameId_986.npy",
+    "match_count": 0,
+    "matched_paths": ""
+  },
+  {
+    "join_key": "IMG20260114230356",
+    "gt_label": "mix",
+    "holdout_csv_index": "25",
+    "msi_file_name": "IMG20260114230356_1024x768_frameId_463.npy",
+    "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260114230356_1024x768_frameId_463.npy",
+    "match_count": 0,
+    "matched_paths": ""
+  }
+]

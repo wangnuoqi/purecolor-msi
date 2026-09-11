@@ -1,0 +1,16 @@
+{
+  "model_a": "ours-v14",
+  "model_b": "ours-v9",
+  "subsets": {
+    "a_only_best": [],
+    "a_only_worst": [],
+    "b_only_best": [],
+    "b_only_worst": [],
+    "best_overlap": [
+      "IMG20260707165609"
+    ],
+    "worst_overlap": [
+      "IMG20260707165609"
+    ]
+  }
+}

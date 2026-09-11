@@ -1,0 +1,60 @@
+{
+  "checkpoint_path": "models/pcanet_v25_ablation_msi_uniform_safe3_nonlinear/pcanet_v25_ablation_msi_uniform_safe3_nonlinear_best.pth",
+  "official_epcc_checkpoint": "/mnt/d/nuoqi/Pure-Color/20260709_methods/epcc-master/epcc-master/checkpoints/epcc#renorm#rgb_input_resize16&training#val/best.ckpt",
+  "task_name": "pcanet_v25_ablation_msi_uniform_safe3_nonlinear",
+  "split_txt": "/mnt/d/nuoqi/Pure-Color/20260709_pcanet/Dataset/testv2.txt",
+  "num_samples": 76,
+  "device": "cuda:0",
+  "angular_stats_deg": {
+    "epcc_base": {
+      "mean": 3.1804889073889506,
+      "median": 1.767459511756897,
+      "trimean": 2.0896862000226974,
+      "best25": 0.6428095643457613,
+      "worst25": 8.061551294828716
+    },
+    "branch": {
+      "mean": 10.337262915153252,
+      "median": 5.021783113479614,
+      "trimean": 6.816566169261932,
+      "best25": 1.8964895166848834,
+      "worst25": 27.255794374566328
+    },
+    "v25_final": {
+      "mean": 2.8163476731432113,
+      "median": 2.0229262113571167,
+      "trimean": 2.0530679672956467,
+      "best25": 0.5966621903996718,
+      "worst25": 6.490107674347727
+    }
+  },
+  "safety_metrics": {
+    "final_better_than_base": 42,
+    "final_equal_to_base": 2,
+    "final_worse_than_base": 32,
+    "mean_final_minus_base_deg": -0.3641412399317089,
+    "max_final_minus_base_deg": 3.751227617263794,
+    "base_under_3deg_count": 53,
+    "base_under_3deg_final_worse": 29,
+    "base_under_3deg_final_mean_deg": 1.6055056514605037
+  },
+  "cross_worst25": {
+    "epcc_worst25_count": 19,
+    "epcc_worst25_epcc_mean_deg": 8.061551294828716,
+    "epcc_worst25_v25_mean_deg": 6.236941080344351,
+    "epcc_worst25_v25_better": 16,
+    "epcc_worst25_v25_worse": 3,
+    "v25_worst25_count": 19,
+    "v25_worst25_epcc_mean_deg": 7.523725322986904,
+    "v25_worst25_v25_mean_deg": 6.490107674347727,
+    "v25_worst25_epcc_better": 6,
+    "v25_worst25_v25_better": 13,
+    "base_worst25_and_v25_worst25_overlap": 16,
+    "v25_worst25_epcc_under_3deg": 3
+  },
+  "confidence_stats": {
+    "mean": 0.834803037896994,
+    "min": 4.440518023329787e-05,
+    "max": 0.9999874830245972
+  }
+}

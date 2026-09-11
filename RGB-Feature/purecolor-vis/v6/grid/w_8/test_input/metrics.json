@@ -1,0 +1,11 @@
+{
+  "total": 600,
+  "correct": 445,
+  "accuracy": 0.7416666666666667,
+  "confusion_matrix": {
+    "gt_pure_pred_pure": 202,
+    "gt_pure_pred_mix": 98,
+    "gt_mix_pred_pure": 57,
+    "gt_mix_pred_mix": 243
+  }
+}

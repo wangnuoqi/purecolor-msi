@@ -1,0 +1,837 @@
+{
+  "source_csv": "/mnt/d/nuoqi/Pure-Color/visualize_stage2_size3_p1_thresholdsearch_file_list.csv",
+  "label_source": "dataset column in source_csv; RGB directory name is not used as label",
+  "rgb_search_dirs": [
+    "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf",
+    "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf"
+  ],
+  "output_dir": "/mnt/d/nuoqi/Pure-Color/3_9_combined/step1_threshold_search_from_msi_train_csv_win64_stride32",
+  "win_h": 64,
+  "win_w": 64,
+  "stride_h": 32,
+  "stride_w": 32,
+  "num_pure_images": 50,
+  "num_mix_images": 50,
+  "num_pure_patches": 8250,
+  "num_mix_patches": 8250,
+  "pure_summary": {
+    "count": 8250,
+    "mean": 1.5681587040470608,
+    "median": 1.2041668631125426,
+    "min": 1.0,
+    "max": 50.78274439137585,
+    "p10": 1.0,
+    "p90": 2.2394449516818438
+  },
+  "mix_summary": {
+    "count": 8250,
+    "mean": 2.8002246756385247,
+    "median": 1.594427064597288,
+    "min": 0.0,
+    "max": 100.61884846602675,
+    "p10": 1.0637069828355765,
+    "p90": 5.451210358994962
+  },
+  "rows": [
+    {
+      "dataset": "pure",
+      "csv_index": 0,
+      "msi_file_name": "IMG20260101054942_1024x768_frameId_2611.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101054942_1024x768_frameId_2611.npy",
+      "rgb_file_name": "IMG20260101054942.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101054942.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 1,
+      "msi_file_name": "IMG20260101055013_1024x768_frameId_3511.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055013_1024x768_frameId_3511.npy",
+      "rgb_file_name": "IMG20260101055013.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101055013.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 2,
+      "msi_file_name": "IMG20260101055045_1024x768_frameId_4473.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055045_1024x768_frameId_4473.npy",
+      "rgb_file_name": "IMG20260101055045.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101055045.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 3,
+      "msi_file_name": "IMG20260101055123_1024x768_frameId_641.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055123_1024x768_frameId_641.npy",
+      "rgb_file_name": "IMG20260101055123.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101055123.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 4,
+      "msi_file_name": "IMG20260101055209_1024x768_frameId_1996.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055209_1024x768_frameId_1996.npy",
+      "rgb_file_name": "IMG20260101055209.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101055209.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 5,
+      "msi_file_name": "IMG20260101055257_1024x768_frameId_3397.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055257_1024x768_frameId_3397.npy",
+      "rgb_file_name": "IMG20260101055257.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101055257.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 6,
+      "msi_file_name": "IMG20260101055308_1024x768_frameId_3703.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055308_1024x768_frameId_3703.npy",
+      "rgb_file_name": "IMG20260101055308.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101055308.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 7,
+      "msi_file_name": "IMG20260101055320_1024x768_frameId_4071.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055320_1024x768_frameId_4071.npy",
+      "rgb_file_name": "IMG20260101055320.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101055320.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 8,
+      "msi_file_name": "IMG20260101055332_1024x768_frameId_4430.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055332_1024x768_frameId_4430.npy",
+      "rgb_file_name": "IMG20260101055332.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101055332.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 9,
+      "msi_file_name": "IMG20260101055432_1024x768_frameId_6002.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055432_1024x768_frameId_6002.npy",
+      "rgb_file_name": "IMG20260101055432.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101055432.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 10,
+      "msi_file_name": "IMG20260101055442_1024x768_frameId_6286.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055442_1024x768_frameId_6286.npy",
+      "rgb_file_name": "IMG20260101055442.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101055442.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 11,
+      "msi_file_name": "IMG20260101055452_1024x768_frameId_6584.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055452_1024x768_frameId_6584.npy",
+      "rgb_file_name": "IMG20260101055452.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101055452.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 12,
+      "msi_file_name": "IMG20260101055520_1024x768_frameId_7418.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055520_1024x768_frameId_7418.npy",
+      "rgb_file_name": "IMG20260101055520.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101055520.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 13,
+      "msi_file_name": "IMG20260101055532_1024x768_frameId_7787.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055532_1024x768_frameId_7787.npy",
+      "rgb_file_name": "IMG20260101055532.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101055532.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 14,
+      "msi_file_name": "IMG20260101055627_1024x768_frameId_9413.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055627_1024x768_frameId_9413.npy",
+      "rgb_file_name": "IMG20260101055627.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101055627.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 15,
+      "msi_file_name": "IMG20260101055641_1024x768_frameId_9838.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055641_1024x768_frameId_9838.npy",
+      "rgb_file_name": "IMG20260101055641.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101055641.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 16,
+      "msi_file_name": "IMG20260101055733_1024x768_frameId_11388.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055733_1024x768_frameId_11388.npy",
+      "rgb_file_name": "IMG20260101055733.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101055733.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 17,
+      "msi_file_name": "IMG20260101055756_1024x768_frameId_12075.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055756_1024x768_frameId_12075.npy",
+      "rgb_file_name": "IMG20260101055756.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101055756.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 18,
+      "msi_file_name": "IMG20260101055834_1024x768_frameId_13123.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055834_1024x768_frameId_13123.npy",
+      "rgb_file_name": "IMG20260101055834.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101055834.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 19,
+      "msi_file_name": "IMG20260101055851_1024x768_frameId_13516.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055851_1024x768_frameId_13516.npy",
+      "rgb_file_name": "IMG20260101055851.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101055851.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 20,
+      "msi_file_name": "IMG20260101055911_1024x768_frameId_14062.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055911_1024x768_frameId_14062.npy",
+      "rgb_file_name": "IMG20260101055911.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101055911.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 21,
+      "msi_file_name": "IMG20260101055926_1024x768_frameId_14520.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055926_1024x768_frameId_14520.npy",
+      "rgb_file_name": "IMG20260101055926.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101055926.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 22,
+      "msi_file_name": "IMG20260101055937_1024x768_frameId_14849.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055937_1024x768_frameId_14849.npy",
+      "rgb_file_name": "IMG20260101055937.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101055937.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 23,
+      "msi_file_name": "IMG20260101055948_1024x768_frameId_15188.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101055948_1024x768_frameId_15188.npy",
+      "rgb_file_name": "IMG20260101055948.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101055948.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 24,
+      "msi_file_name": "IMG20260101060000_1024x768_frameId_15536.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101060000_1024x768_frameId_15536.npy",
+      "rgb_file_name": "IMG20260101060000.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101060000.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 25,
+      "msi_file_name": "IMG20260101060017_1024x768_frameId_16048.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101060017_1024x768_frameId_16048.npy",
+      "rgb_file_name": "IMG20260101060017.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101060017.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 26,
+      "msi_file_name": "IMG20260101060034_1024x768_frameId_16550.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101060034_1024x768_frameId_16550.npy",
+      "rgb_file_name": "IMG20260101060034.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101060034.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 27,
+      "msi_file_name": "IMG20260101060052_1024x768_frameId_16952.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101060052_1024x768_frameId_16952.npy",
+      "rgb_file_name": "IMG20260101060052.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101060052.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 28,
+      "msi_file_name": "IMG20260101060123_1024x768_frameId_17763.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101060123_1024x768_frameId_17763.npy",
+      "rgb_file_name": "IMG20260101060123.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101060123.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 29,
+      "msi_file_name": "IMG20260101060200_1024x768_frameId_18827.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101060200_1024x768_frameId_18827.npy",
+      "rgb_file_name": "IMG20260101060200.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101060200.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 30,
+      "msi_file_name": "IMG20260101060215_1024x768_frameId_19259.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101060215_1024x768_frameId_19259.npy",
+      "rgb_file_name": "IMG20260101060215.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101060215.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 31,
+      "msi_file_name": "IMG20260101060315_1024x768_frameId_21052.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101060315_1024x768_frameId_21052.npy",
+      "rgb_file_name": "IMG20260101060315.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101060315.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 32,
+      "msi_file_name": "IMG20260101060343_1024x768_frameId_21886.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101060343_1024x768_frameId_21886.npy",
+      "rgb_file_name": "IMG20260101060343.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101060343.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 33,
+      "msi_file_name": "IMG20260101060437_1024x768_frameId_23488.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101060437_1024x768_frameId_23488.npy",
+      "rgb_file_name": "IMG20260101060437.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101060437.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 34,
+      "msi_file_name": "IMG20260101060447_1024x768_frameId_23770.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101060447_1024x768_frameId_23770.npy",
+      "rgb_file_name": "IMG20260101060447.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101060447.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 35,
+      "msi_file_name": "IMG20260101063604_1024x768_frameId_544.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101063604_1024x768_frameId_544.npy",
+      "rgb_file_name": "IMG20260101063604.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101063604.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 36,
+      "msi_file_name": "IMG20260101063617_1024x768_frameId_827.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101063617_1024x768_frameId_827.npy",
+      "rgb_file_name": "IMG20260101063617.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101063617.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 37,
+      "msi_file_name": "IMG20260101063640_1024x768_frameId_1227.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101063640_1024x768_frameId_1227.npy",
+      "rgb_file_name": "IMG20260101063640.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101063640.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 38,
+      "msi_file_name": "IMG20260101063818_1024x768_frameId_651.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101063818_1024x768_frameId_651.npy",
+      "rgb_file_name": "IMG20260101063818.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101063818.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 39,
+      "msi_file_name": "IMG20260101063843_1024x768_frameId_1380.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101063843_1024x768_frameId_1380.npy",
+      "rgb_file_name": "IMG20260101063843.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101063843.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 40,
+      "msi_file_name": "IMG20260101063912_1024x768_frameId_2257.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101063912_1024x768_frameId_2257.npy",
+      "rgb_file_name": "IMG20260101063912.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101063912.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 41,
+      "msi_file_name": "IMG20260101063935_1024x768_frameId_2922.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101063935_1024x768_frameId_2922.npy",
+      "rgb_file_name": "IMG20260101063935.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101063935.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 42,
+      "msi_file_name": "IMG20260101083442_1024x768_frameId_1443.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101083442_1024x768_frameId_1443.npy",
+      "rgb_file_name": "IMG20260101083442.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101083442.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 43,
+      "msi_file_name": "IMG20260101083612_1024x768_frameId_3922.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101083612_1024x768_frameId_3922.npy",
+      "rgb_file_name": "IMG20260101083612.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101083612.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 44,
+      "msi_file_name": "IMG20260101083725_1024x768_frameId_347.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101083725_1024x768_frameId_347.npy",
+      "rgb_file_name": "IMG20260101083725.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101083725.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 45,
+      "msi_file_name": "IMG20260101083801_1024x768_frameId_1272.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101083801_1024x768_frameId_1272.npy",
+      "rgb_file_name": "IMG20260101083801.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101083801.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 46,
+      "msi_file_name": "IMG20260101083827_1024x768_frameId_1935.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101083827_1024x768_frameId_1935.npy",
+      "rgb_file_name": "IMG20260101083827.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101083827.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 47,
+      "msi_file_name": "IMG20260101083859_1024x768_frameId_2796.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101083859_1024x768_frameId_2796.npy",
+      "rgb_file_name": "IMG20260101083859.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101083859.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 48,
+      "msi_file_name": "IMG20260101084007_1024x768_frameId_1180.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101084007_1024x768_frameId_1180.npy",
+      "rgb_file_name": "IMG20260101084007.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101084007.png"
+    },
+    {
+      "dataset": "pure",
+      "csv_index": 49,
+      "msi_file_name": "IMG20260101084053_1024x768_frameId_2498.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/pure color-blf/IMG20260101084053_1024x768_frameId_2498.npy",
+      "rgb_file_name": "IMG20260101084053.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101084053.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 0,
+      "msi_file_name": "IMG20260101054907_1024x768_frameId_1575.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101054907_1024x768_frameId_1575.npy",
+      "rgb_file_name": "IMG20260101054907.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101054907.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 1,
+      "msi_file_name": "IMG20260101054956_1024x768_frameId_3015.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101054956_1024x768_frameId_3015.npy",
+      "rgb_file_name": "IMG20260101054956.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101054956.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 2,
+      "msi_file_name": "IMG20260101055108_1024x768_frameId_226.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101055108_1024x768_frameId_226.npy",
+      "rgb_file_name": "IMG20260101055108.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101055108.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 3,
+      "msi_file_name": "IMG20260101055154_1024x768_frameId_1567.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101055154_1024x768_frameId_1567.npy",
+      "rgb_file_name": "IMG20260101055154.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101055154.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 4,
+      "msi_file_name": "IMG20260101055226_1024x768_frameId_2511.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101055226_1024x768_frameId_2511.npy",
+      "rgb_file_name": "IMG20260101055226.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101055226.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 5,
+      "msi_file_name": "IMG20260101055246_1024x768_frameId_3067.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101055246_1024x768_frameId_3067.npy",
+      "rgb_file_name": "IMG20260101055246.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101055246.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 6,
+      "msi_file_name": "IMG20260101055356_1024x768_frameId_4981.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101055356_1024x768_frameId_4981.npy",
+      "rgb_file_name": "IMG20260101055356.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101055356.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 7,
+      "msi_file_name": "IMG20260101055547_1024x768_frameId_8240.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101055547_1024x768_frameId_8240.npy",
+      "rgb_file_name": "IMG20260101055547.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101055547.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 8,
+      "msi_file_name": "IMG20260101055607_1024x768_frameId_8836.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101055607_1024x768_frameId_8836.npy",
+      "rgb_file_name": "IMG20260101055607.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101055607.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 9,
+      "msi_file_name": "IMG20260101055709_1024x768_frameId_10676.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101055709_1024x768_frameId_10676.npy",
+      "rgb_file_name": "IMG20260101055709.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101055709.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 10,
+      "msi_file_name": "IMG20260101060110_1024x768_frameId_17388.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101060110_1024x768_frameId_17388.npy",
+      "rgb_file_name": "IMG20260101060110.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101060110.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 11,
+      "msi_file_name": "IMG20260101060233_1024x768_frameId_19822.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101060233_1024x768_frameId_19822.npy",
+      "rgb_file_name": "IMG20260101060233.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101060233.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 12,
+      "msi_file_name": "IMG20260101063547_1024x768_frameId_276.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101063547_1024x768_frameId_276.npy",
+      "rgb_file_name": "IMG20260101063547.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101063547.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 13,
+      "msi_file_name": "IMG20260101063657_1024x768_frameId_1533.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101063657_1024x768_frameId_1533.npy",
+      "rgb_file_name": "IMG20260101063657.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101063657.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 14,
+      "msi_file_name": "IMG20260101063808_1024x768_frameId_330.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101063808_1024x768_frameId_330.npy",
+      "rgb_file_name": "IMG20260101063808.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101063808.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 15,
+      "msi_file_name": "IMG20260101063900_1024x768_frameId_1889.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101063900_1024x768_frameId_1889.npy",
+      "rgb_file_name": "IMG20260101063900.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101063900.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 16,
+      "msi_file_name": "IMG20260101064819_1024x768_frameId_781.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101064819_1024x768_frameId_781.npy",
+      "rgb_file_name": "IMG20260101064819.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101064819.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 17,
+      "msi_file_name": "IMG20260101083843_1024x768_frameId_2358.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101083843_1024x768_frameId_2358.npy",
+      "rgb_file_name": "IMG20260101083843.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101083843.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 18,
+      "msi_file_name": "IMG20260101084031_1024x768_frameId_1869.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101084031_1024x768_frameId_1869.npy",
+      "rgb_file_name": "IMG20260101084031.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101084031.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 19,
+      "msi_file_name": "IMG20260101102505_1024x768_frameId_5223.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101102505_1024x768_frameId_5223.npy",
+      "rgb_file_name": "IMG20260101102505.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101102505.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 20,
+      "msi_file_name": "IMG20260101213426_1024x768_frameId_1782.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101213426_1024x768_frameId_1782.npy",
+      "rgb_file_name": "IMG20260101213426.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101213426.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 21,
+      "msi_file_name": "IMG20260101213439_1024x768_frameId_2166.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101213439_1024x768_frameId_2166.npy",
+      "rgb_file_name": "IMG20260101213439.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101213439.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 22,
+      "msi_file_name": "IMG20260101213643_1024x768_frameId_5889.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101213643_1024x768_frameId_5889.npy",
+      "rgb_file_name": "IMG20260101213643.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101213643.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 23,
+      "msi_file_name": "IMG20260101213801_1024x768_frameId_7932.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101213801_1024x768_frameId_7932.npy",
+      "rgb_file_name": "IMG20260101213801.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101213801.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 24,
+      "msi_file_name": "IMG20260101225619_1024x768_frameId_400.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101225619_1024x768_frameId_400.npy",
+      "rgb_file_name": "IMG20260101225619.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101225619.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 25,
+      "msi_file_name": "IMG20260101225926_1024x768_frameId_382.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101225926_1024x768_frameId_382.npy",
+      "rgb_file_name": "IMG20260101225926.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101225926.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 26,
+      "msi_file_name": "IMG20260101230644_1024x768_frameId_3069.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101230644_1024x768_frameId_3069.npy",
+      "rgb_file_name": "IMG20260101230644.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101230644.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 27,
+      "msi_file_name": "IMG20260101230735_1024x768_frameId_4597.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101230735_1024x768_frameId_4597.npy",
+      "rgb_file_name": "IMG20260101230735.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101230735.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 28,
+      "msi_file_name": "IMG20260101231339_1024x768_frameId_15536.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101231339_1024x768_frameId_15536.npy",
+      "rgb_file_name": "IMG20260101231339.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101231339.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 29,
+      "msi_file_name": "IMG20260101231700_1024x768_frameId_21561.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101231700_1024x768_frameId_21561.npy",
+      "rgb_file_name": "IMG20260101231700.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101231700.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 30,
+      "msi_file_name": "IMG20260101231848_1024x768_frameId_24796.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101231848_1024x768_frameId_24796.npy",
+      "rgb_file_name": "IMG20260101231848.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101231848.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 31,
+      "msi_file_name": "IMG20260101231906_1024x768_frameId_25327.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101231906_1024x768_frameId_25327.npy",
+      "rgb_file_name": "IMG20260101231906.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101231906.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 32,
+      "msi_file_name": "IMG20260101232520_1024x768_frameId_6365.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101232520_1024x768_frameId_6365.npy",
+      "rgb_file_name": "IMG20260101232520.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101232520.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 33,
+      "msi_file_name": "IMG20260101233149_1024x768_frameId_314.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101233149_1024x768_frameId_314.npy",
+      "rgb_file_name": "IMG20260101233149.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260101233149.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 34,
+      "msi_file_name": "IMG20260101233227_1024x768_frameId_1459.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101233227_1024x768_frameId_1459.npy",
+      "rgb_file_name": "IMG20260101233227.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101233227.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 35,
+      "msi_file_name": "IMG20260101233720_1024x768_frameId_445.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101233720_1024x768_frameId_445.npy",
+      "rgb_file_name": "IMG20260101233720.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101233720.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 36,
+      "msi_file_name": "IMG20260101233742_1024x768_frameId_1106.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260101233742_1024x768_frameId_1106.npy",
+      "rgb_file_name": "IMG20260101233742.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260101233742.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 37,
+      "msi_file_name": "IMG20260102012058_1024x768_frameId_1031.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102012058_1024x768_frameId_1031.npy",
+      "rgb_file_name": "IMG20260102012058.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260102012058.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 38,
+      "msi_file_name": "IMG20260102012544_1024x768_frameId_245.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102012544_1024x768_frameId_245.npy",
+      "rgb_file_name": "IMG20260102012544.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260102012544.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 39,
+      "msi_file_name": "IMG20260102012559_1024x768_frameId_680.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102012559_1024x768_frameId_680.npy",
+      "rgb_file_name": "IMG20260102012559.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260102012559.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 40,
+      "msi_file_name": "IMG20260102012613_1024x768_frameId_1099.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102012613_1024x768_frameId_1099.npy",
+      "rgb_file_name": "IMG20260102012613.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260102012613.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 41,
+      "msi_file_name": "IMG20260102012648_1024x768_frameId_2147.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102012648_1024x768_frameId_2147.npy",
+      "rgb_file_name": "IMG20260102012648.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260102012648.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 42,
+      "msi_file_name": "IMG20260102012808_1024x768_frameId_4496.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102012808_1024x768_frameId_4496.npy",
+      "rgb_file_name": "IMG20260102012808.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260102012808.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 43,
+      "msi_file_name": "IMG20260102012903_1024x768_frameId_583.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102012903_1024x768_frameId_583.npy",
+      "rgb_file_name": "IMG20260102012903.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260102012903.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 44,
+      "msi_file_name": "IMG20260102012940_1024x768_frameId_1675.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102012940_1024x768_frameId_1675.npy",
+      "rgb_file_name": "IMG20260102012940.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260102012940.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 45,
+      "msi_file_name": "IMG20260102013326_1024x768_frameId_827.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102013326_1024x768_frameId_827.npy",
+      "rgb_file_name": "IMG20260102013326.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260102013326.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 46,
+      "msi_file_name": "IMG20260102013416_1024x768_frameId_278.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102013416_1024x768_frameId_278.npy",
+      "rgb_file_name": "IMG20260102013416.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260102013416.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 47,
+      "msi_file_name": "IMG20260102013606_1024x768_frameId_665.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102013606_1024x768_frameId_665.npy",
+      "rgb_file_name": "IMG20260102013606.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260102013606.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 48,
+      "msi_file_name": "IMG20260102024923_1024x768_frameId_445.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102024923_1024x768_frameId_445.npy",
+      "rgb_file_name": "IMG20260102024923.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/mixcolor_new_blf/IMG20260102024923.png"
+    },
+    {
+      "dataset": "mix",
+      "csv_index": 49,
+      "msi_file_name": "IMG20260102025225_1024x768_frameId_394.npy",
+      "msi_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-MSI-Feature/MSI-raw/Data/mix color-blf/IMG20260102025225_1024x768_frameId_394.npy",
+      "rgb_file_name": "IMG20260102025225.png",
+      "rgb_file_path": "/mnt/d/nuoqi/Pure-Color/RGB-pipeline/data/purecolor_new_blf/IMG20260102025225.png"
+    }
+  ]
+}

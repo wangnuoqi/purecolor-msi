@@ -1,0 +1,53 @@
+{
+  "channel_combo": "147",
+  "stage1_summary": {
+    "total_images": 40,
+    "accuracy_all": 0.5,
+    "accuracy_pure": 0.75,
+    "accuracy_mix": 0.25,
+    "mix_precision": 0.5,
+    "mix_recall": 0.25,
+    "mix_f1": 0.3333333333333333,
+    "confusion_matrix": {
+      "labels": [
+        "pure",
+        "mix"
+      ],
+      "rows_gt_cols_pred": [
+        [
+          15,
+          5
+        ],
+        [
+          15,
+          5
+        ]
+      ]
+    }
+  },
+  "stage2_summary": {
+    "total_images": 40,
+    "accuracy_all": 0.55,
+    "accuracy_pure": 0.85,
+    "accuracy_mix": 0.25,
+    "mix_precision": 0.625,
+    "mix_recall": 0.25,
+    "mix_f1": 0.35714285714285715,
+    "confusion_matrix": {
+      "labels": [
+        "pure",
+        "mix"
+      ],
+      "rows_gt_cols_pred": [
+        [
+          17,
+          3
+        ],
+        [
+          15,
+          5
+        ]
+      ]
+    }
+  }
+}

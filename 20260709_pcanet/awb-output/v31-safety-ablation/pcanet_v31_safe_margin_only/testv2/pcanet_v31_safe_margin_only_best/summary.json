@@ -1,0 +1,44 @@
+{
+  "task_name": "pcanet_v31_safe_margin_only",
+  "fusion_mode": "risk_safe",
+  "num_samples": 76,
+  "angular_stats_deg": {
+    "epcc_base": {
+      "mean": 3.1804889073889506,
+      "median": 1.767459511756897,
+      "trimean": 2.0896862000226974,
+      "best25": 0.6428095643457613,
+      "worst25": 8.061551294828716
+    },
+    "candidate": {
+      "mean": 2.937319387926867,
+      "median": 2.304625153541565,
+      "trimean": 2.1918394938111305,
+      "best25": 0.6743298118051729,
+      "worst25": 6.6199709616209335
+    },
+    "v30_final": {
+      "mean": 2.713183066170467,
+      "median": 1.6893482208251953,
+      "trimean": 1.8980735167860985,
+      "best25": 0.5873037780586042,
+      "worst25": 6.398536167646709
+    }
+  },
+  "safety_metrics": {
+    "better": 49,
+    "worse": 27,
+    "mean_final_minus_base_deg": -0.4673058529825587,
+    "max_final_minus_base_deg": 3.795837640762329
+  },
+  "epcc_worst25": {
+    "base_mean": 8.061551294828716,
+    "final_mean": 5.840022557660153,
+    "better": 15
+  },
+  "gate_stats": {
+    "risk": 0.5011953037526262,
+    "safe": 0.6314788009775313,
+    "gate": 0.36715591796918917
+  }
+}

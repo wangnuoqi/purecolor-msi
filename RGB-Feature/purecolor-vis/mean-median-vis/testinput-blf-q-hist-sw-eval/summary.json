@@ -1,0 +1,38 @@
+{
+  "metric_threshold": 1.9,
+  "image_pure_area_threshold": 0.6,
+  "dbscan_eps": 0.009,
+  "dbscan_min_samples": 2,
+  "bd_threshold": 0.11,
+  "total_images": 600,
+  "accuracy_all": 0.785,
+  "accuracy_pure": 0.7333333333333333,
+  "accuracy_mix": 0.8366666666666667,
+  "mix_precision": 0.7583081570996979,
+  "mix_recall": 0.8366666666666667,
+  "mix_f1": 0.7955625990491284,
+  "confusion_matrix": {
+    "labels": [
+      "pure",
+      "mix"
+    ],
+    "rows_gt_cols_pred": [
+      [
+        220,
+        80
+      ],
+      [
+        49,
+        251
+      ]
+    ],
+    "pure_as_pure": 220,
+    "pure_as_mix": 80,
+    "mix_as_pure": 49,
+    "mix_as_mix": 251
+  },
+  "stage1_mix_count": 385,
+  "hist_flipped_to_pure_count": 54,
+  "flipped_gt_pure_count": 38,
+  "flipped_gt_mix_count": 16
+}
