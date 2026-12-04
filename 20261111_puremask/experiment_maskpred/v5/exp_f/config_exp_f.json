@@ -1,0 +1,21 @@
+{
+  "experiment": "exp-f",
+  "architecture": "exp_f_multiscale_pattern_groups_v6",
+  "base_train_manifest": "../../../data/v1_addv4/generated_full/manifest.csv",
+  "pattern_train_manifest": "../../../data/v1_addv6/generated_full/manifest.csv",
+  "seed": 20261126,
+  "split_seed": 20261125,
+  "relation_validation_fraction": 0.05,
+  "epochs": 100,
+  "batch_size": 8,
+  "workers": 4,
+  "learning_rate": 0.0005,
+  "weight_decay": 0.0001,
+  "embedding_dim": 16,
+  "branch_width": 16,
+  "pair_hidden": 32,
+  "pairs_per_class": 1024,
+  "negative_pairs_per_class": 2048,
+  "grad_clip": 1.0,
+  "amp": true
+}

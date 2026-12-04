@@ -1,0 +1,15 @@
+{
+  "train_manifest": "../../../data/v1_addv4/generated_full/manifest.csv",
+  "seed": 20261125,
+  "holdout_fraction": 0.05,
+  "epochs": 100,
+  "batch_size": 8,
+  "workers": 4,
+  "learning_rate": 0.0005,
+  "weight_decay": 0.0001,
+  "embedding_dim": 16,
+  "branch_width": 16,
+  "pair_hidden": 32,
+  "pairs_per_class": 1024,
+  "amp": true
+}

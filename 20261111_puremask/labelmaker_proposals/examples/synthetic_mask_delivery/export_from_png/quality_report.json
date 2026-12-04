@@ -1,0 +1,19 @@
+{
+  "sample_id": "synthetic_mask_delivery",
+  "shape_hw": [
+    144,
+    224
+  ],
+  "semantic_values_and_counts": {
+    "0": 3920,
+    "1": 4096,
+    "2": 7744,
+    "255": 16496
+  },
+  "valid_pixels": 15760,
+  "ignore_pixels": 16496,
+  "region_count": 2,
+  "review_status": "synthetic_demo",
+  "training_allowed": false,
+  "checks": "dimensions, opaque binary region PNGs, explicit overlap handling, valid/ignore consistency"
+}

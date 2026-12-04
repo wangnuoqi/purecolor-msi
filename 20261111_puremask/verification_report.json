@@ -1,0 +1,27 @@
+{
+  "verified_at_utc": "2026-11-11T09:13:37.924680+00:00",
+  "status": "passed",
+  "primary_file_paths_checked": 3646,
+  "primary_headers": 3646,
+  "source_directories_checked": 24,
+  "sample_counts": {
+    "paired_by_stem": 688,
+    "rgb_only": 65,
+    "msi_only": 27
+  },
+  "pairs_with_tiff": 661,
+  "legacy_label_conflicts": 30,
+  "proposal_documents": 10,
+  "mask_io_unit_tests": 13,
+  "local_markdown_links_checked": 92,
+  "official_repository_audits": 12,
+  "official_algorithm_docs_read": 5,
+  "decoded_preview_pairs": 8,
+  "synthetic_conversion_checks": [
+    "manual region PNG manifest and Labelme polygon manifest produce identical semantic masks",
+    "palette extraction and explicit grayscale threshold match known pixels",
+    "synthetic demo remains training_allowed=false"
+  ],
+  "scope": "Current verification: 3646 referenced input paths, 24 symlink targets, 10 strategy documents, 10 operational workflows, local documentation links, 13 unit tests, and synthetic known-pixel CLI export checks. The 3646 header records and prior source repository checks were created during the earlier data audit; not re-decoded in this update. No desktop Photoshop/CVAT/Labelme GUI execution or real-data annotation quality evaluation.",
+  "operational_workflows": 10
+}

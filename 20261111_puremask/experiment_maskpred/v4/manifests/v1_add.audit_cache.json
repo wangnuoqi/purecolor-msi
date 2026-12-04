@@ -1,0 +1,31 @@
+{
+  "key": {
+    "split_sha256": "d5fea9d7f36bab45d5a3bccafc0338c168387384b12cde8d9912087a711457fb",
+    "file_stats_sha256": "3c68d29648a22d2b1a0df599820f2943845808cbf80c62b390f45ad0cecb2eaa",
+    "manifest_sha256": null,
+    "image_column": "image_grayworld_gamma",
+    "mode": "sample8"
+  },
+  "audit": {
+    "split_csv": "/mnt/d/ResearchCode/Pure-Color/20261111_puremask/experiment_maskpred/v4/manifests/v1_add.csv",
+    "image_column": "image_grayworld_gamma",
+    "split_sha256": "d5fea9d7f36bab45d5a3bccafc0338c168387384b12cde8d9912087a711457fb",
+    "file_stats_sha256": "3c68d29648a22d2b1a0df599820f2943845808cbf80c62b390f45ad0cecb2eaa",
+    "manifest_sha256": null,
+    "counts": {
+      "train": 4000,
+      "val": 500,
+      "test": 500
+    },
+    "sizes": {
+      "64x48": 8
+    },
+    "duplicate_image_cross_split": 0,
+    "source_cross_split_count": 0,
+    "source_cross_split": {},
+    "independent_source_split": null,
+    "source_audit_note": "Existing split is used unchanged; source overlap limits generalization claims.",
+    "pixel_check_mode": "sample8",
+    "pixel_checked_samples": 8
+  }
+}

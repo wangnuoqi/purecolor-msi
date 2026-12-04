@@ -1,0 +1,23 @@
+{
+  "experiment": "exp-d",
+  "train_csv": "../../../data/v1_addv6/generated_full/manifest.csv",
+  "image_column": "image_norm_srgb",
+  "input_color_space": "srgb",
+  "input_features": "uv_linear_luminance",
+  "epochs": 100,
+  "batch_size": 8,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "embedding_dim": 8,
+  "hidden": 32,
+  "threshold": 0.5,
+  "amp": true,
+  "architecture": "v6_d_uv_luminance_1x1_3x3_v1",
+  "relation_validation_fraction": 0.05,
+  "relation_validation_split": "source_hash",
+  "split_seed": 20261125,
+  "seed": 20261117,
+  "validation_mode": "relations_only",
+  "sampling": "one_pixel_per_instance_id",
+  "output_dir": "runs/exp-d-addv6-uv-luminance-1x1-3x3"
+}

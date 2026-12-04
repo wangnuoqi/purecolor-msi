@@ -1,0 +1,20 @@
+{
+  "split_csv": "../../data/v1/generated_linearraw/train_val_test_split_grayworld_gamma_bilateral.csv",
+  "image_column": "image_grayworld_gamma_bilateral",
+  "input_color_space": "srgb",
+  "seed": 20261117,
+  "epochs": 100,
+  "batch_size": 8,
+  "workers": 4,
+  "learning_rate": 0.001,
+  "min_learning_rate": 1e-06,
+  "weight_decay": 0.0001,
+  "width": 24,
+  "hist_bins": 32,
+  "hist_window": 16,
+  "hist_stride": 4,
+  "threshold": 0.5,
+  "amp": true,
+  "grad_clip": 1.0,
+  "pin_memory": false
+}

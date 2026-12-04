@@ -1,0 +1,2138 @@
+{
+  "split_csv": "/mnt/d/ResearchCode/Pure-Color/20261111_puremask/data/v1/generated_pure60_5000/train_val_test_split_bilateral.csv",
+  "split_sha256": "630f201cd9c1b5f94b7bf7abc1c8636830ece54673112577b37818f82df60c5a",
+  "file_stats_sha256": "e08172e2f24705ffbbb0533671a72dbe274db1b0c593febf10cfa3ea0213e2de",
+  "manifest_sha256": "d1bc598f4f1fcd59d9398b38bb788bc678e0bebae4a4ddb2689fef2c8a75147f",
+  "counts": {
+    "train": 4000,
+    "val": 500,
+    "test": 500
+  },
+  "sizes": {
+    "512x385": 5000
+  },
+  "duplicate_image_cross_split": 0,
+  "source_cross_split_count": 433,
+  "source_cross_split": {
+    "IMG20260102024407.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101083847.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102113058.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101231121.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102113756.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102030405.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102112624.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102024437.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102034428.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260101055520.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101102507.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101213439.jpg": [
+      "test",
+      "train"
+    ],
+    "IMG20260101231309.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102012658.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055123.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260101230644.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101231242.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101102505.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102012810.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101083859.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102073641.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260103065746.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055641.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102030327.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102012100.jpg": [
+      "test",
+      "train"
+    ],
+    "IMG20260101060123.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101213556.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260103093603.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101060017.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101213731.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101213512.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102012131.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074455.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260103093658.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260122032744.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102013310.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101232649.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101060000.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101231848.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074659.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102034549.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102211311.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102034243.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074756.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102113110.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260103093505.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101230704.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101231339.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102011858.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101231555.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101213357.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101232744.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102011838.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101060437.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101232726.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260102075500.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102024706.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260103201501.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101232532.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101232658.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102075928.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101063640.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102012547.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260101084007.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055709.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101060236.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102024644.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260103065824.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101084340.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102033207.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102113009.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102024342.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102013142.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102013105.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101232344.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101063604.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102112958.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102013554.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055948.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101084214.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102045624.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102030630.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101231700.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102012942.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260102024830.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260130045828.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260103093240.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055937.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101232520.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101063547.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074522.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102025058.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102011559.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102073800.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102024306.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101232439.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101233024.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055045.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101054956.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260102113541.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102013616.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101060110.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101230846.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102075311.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101213801.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260102075256.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102211301.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102024331.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102030304.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074608.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102080257.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101231908.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102073727.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102080217.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102080002.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260111055006.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102030256.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102024357.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101232629.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102050029.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101231636.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260103093225.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102024627.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101054958.jpg": [
+      "test",
+      "train"
+    ],
+    "IMG20260102075633.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102034301.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102033307.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102030605.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101232358.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102024509.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055308.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101084053.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102012922.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101230820.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102024317.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101213411.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102112944.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102045922.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074553.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260102024742.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101060315.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055926.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102075907.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074344.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260103062307.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260106073833.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101232551.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102051059.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102012318.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101084146.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260103093321.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102034319.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102013608.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102075107.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101232315.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101213456.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102034417.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102012352.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102013416.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260103093630.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074902.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102025225.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102073513.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102051118.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101102416.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102012940.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101231758.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101063808.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102012633.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101232619.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102024524.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102034458.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101084317.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101231341.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101225926.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101231537.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102075549.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055359.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102073530.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102034532.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102024421.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101232521.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102034358.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260103093149.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055257.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101213527.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074421.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074731.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102030339.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102075342.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101063935.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101063912.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101232330.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074331.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102025419.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101232425.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074200.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101083442.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055712.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101060343.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101232601.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260103065934.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102012650.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101064819.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102050903.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101213612.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102075340.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260101213426.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260103093338.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260103201459.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102112927.jpg": [
+      "test",
+      "train"
+    ],
+    "IMG20260103093436.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102024722.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074319.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102012905.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101063843.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102075810.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101230619.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101231443.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055209.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102112642.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102051100.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101063818.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260103093355.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074953.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074927.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101083612.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102020209.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260103062100.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260103062427.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102033151.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102045935.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102020225.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102030225.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260107233254.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260103070145.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102013420.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260106073524.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101232715.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102080144.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102033626.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055627.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260103070558.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055228.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260101084125.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101225000.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102030543.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074537.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101233757.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074824.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055154.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260101083827.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102012600.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260102075024.jpg": [
+      "test",
+      "train"
+    ],
+    "IMG20260102030611.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260102024927.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102050018.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101102224.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101060447.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102030508.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102011701.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101213441.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074221.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101230755.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074211.jpg": [
+      "test",
+      "train"
+    ],
+    "IMG20260101055432.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260103065901.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055609.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101225656.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055851.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102034723.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102113204.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074742.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055532.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055756.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055547.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101232505.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102011822.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055442.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102012332.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101054907.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055248.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260102011715.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102080237.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101233246.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101213643.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101231217.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102050032.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101083843.jpg": [
+      "test",
+      "train"
+    ],
+    "IMG20260102025031.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102012058.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055226.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055108.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101231355.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101060200.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101230903.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101083725.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102024923.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102013328.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101231826.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074404.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074648.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101060052.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102012038.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101060034.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074943.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074234.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101225619.jpg": [
+      "test",
+      "train"
+    ],
+    "IMG20260122032743.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055332.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260103093718.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102050843.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055733.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101233149.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260101102431.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101231906.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102075737.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260103062114.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055320.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101063900.jpg": [
+      "test",
+      "train"
+    ],
+    "IMG20260102075457.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101231417.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260111055133.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102012544.jpg": [
+      "test",
+      "train"
+    ],
+    "IMG20260101063617.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101232412.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101231502.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260114230356.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101230510.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101054942.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101230735.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101232452.jpg": [
+      "test",
+      "train"
+    ],
+    "IMG20260102011543.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102050842.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260102113603.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102080142.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074048.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074507.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101102309.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101230738.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102045951.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102034612.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102012808.jpg": [
+      "test",
+      "train"
+    ],
+    "IMG20260102012733.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260111055130.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102080058.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102024257.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102033348.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101233720.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102033345.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102024656.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102075243.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102013326.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101213624.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260103093253.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260107233251.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260102033500.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055834.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101063902.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101233227.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102025136.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101233742.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260103065645.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102011925.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102030659.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102080239.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101225931.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102011803.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101213647.jpg": [
+      "test",
+      "train"
+    ],
+    "IMG20260102012713.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101233229.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260202181720.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101213542.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101060233.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101083801.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260102033429.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260103062551.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055013.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101064821.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102034520.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101063657.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101225623.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102012615.jpg": [
+      "test",
+      "train"
+    ],
+    "IMG20260102113601.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101230833.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102013606.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102033431.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101063810.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260101060112.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101230649.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101231850.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260103093102.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260103093526.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102025226.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260102075224.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055246.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260106073758.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101084033.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101231041.jpg": [
+      "test",
+      "train"
+    ],
+    "IMG20260101055607.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102075314.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260111055004.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260106073756.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260114230357.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102012613.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055452.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260106073522.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102080056.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102073626.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102074609.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260101231704.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101084031.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102012559.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055356.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101233723.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260101213809.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102012903.jpg": [
+      "test",
+      "train"
+    ],
+    "IMG20260102080001.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102033704.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055156.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102034457.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260102024535.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101233151.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102050020.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260101055111.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101233744.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101063551.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102030506.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101213428.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260102011613.jpg": [
+      "train",
+      "val"
+    ],
+    "IMG20260102012648.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260106073830.jpg": [
+      "test",
+      "train",
+      "val"
+    ],
+    "IMG20260101055550.jpg": [
+      "train",
+      "val"
+    ]
+  },
+  "independent_source_split": false,
+  "source_audit_note": "Existing split is used unchanged; source overlap limits generalization claims."
+}

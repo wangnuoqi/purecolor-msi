@@ -1,0 +1,17 @@
+{
+  "d_checkpoint": "../../v4/runs/exp-d/norm_srgb_gated_candidates_mean/rgb/best.pt",
+  "train_csv": "../../../data/v1_addv3/generated/manifest.csv",
+  "validation_csv": "../../v4/manifests/validation_norm_srgb.csv",
+  "image_column": "image_norm_srgb",
+  "input_color_space": "srgb",
+  "epochs": 100,
+  "batch_size": 8,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "embedding_dim": 8,
+  "hidden": 32,
+  "reference_count": 64,
+  "threshold": 0.5,
+  "relation_loss_weight": 1.0,
+  "amp": true
+}

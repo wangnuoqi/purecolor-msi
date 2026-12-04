@@ -1,0 +1,27 @@
+{
+  "sample_id": "synthetic_mask_delivery",
+  "image": "annotation_rgb.png",
+  "protocol_version": "puremask-tools-v2",
+  "review_status": "synthetic_demo",
+  "full_image_reviewed": false,
+  "reviewed_mask": "reviewed_other.png",
+  "ignore_mask": "ignore.png",
+  "note": "SYNTHETIC GEOMETRY EXAMPLE; not a real photo and not human-reviewed research ground truth",
+  "regions": [
+    {
+      "region_id": 1,
+      "type": "uniform_color",
+      "mask": "uniform_r0001.png",
+      "similarity_group_id": 1,
+      "source_method": "synthetic_geometry"
+    },
+    {
+      "region_id": 2,
+      "type": "repeated_pattern",
+      "mask": "pattern_r0002.png",
+      "similarity_group_id": 2,
+      "pattern_group_id": 2,
+      "source_method": "synthetic_geometry"
+    }
+  ]
+}

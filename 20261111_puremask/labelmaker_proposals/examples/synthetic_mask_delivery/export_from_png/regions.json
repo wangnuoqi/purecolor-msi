@@ -1,0 +1,35 @@
+{
+  "sample_id": "synthetic_mask_delivery",
+  "image": "/mnt/d/ResearchCode/Pure-Color/20261111_puremask/proposals/examples/synthetic_mask_delivery/annotation_rgb.png",
+  "protocol_version": "puremask-tools-v2",
+  "review_status": "synthetic_demo",
+  "full_image_reviewed": false,
+  "reviewed_mask": "reviewed_other.png",
+  "ignore_mask": "ignore.png",
+  "note": "SYNTHETIC GEOMETRY EXAMPLE; not a real photo and not human-reviewed research ground truth",
+  "regions": [
+    {
+      "region_id": 1,
+      "type": "uniform_color",
+      "mask": "regions/r0001.png",
+      "similarity_group_id": 1,
+      "source_method": "synthetic_geometry",
+      "source_mask": "/mnt/d/ResearchCode/Pure-Color/20261111_puremask/proposals/examples/synthetic_mask_delivery/uniform_r0001.png",
+      "area_pixels": 4096
+    },
+    {
+      "region_id": 2,
+      "type": "repeated_pattern",
+      "mask": "regions/r0002.png",
+      "similarity_group_id": 2,
+      "pattern_group_id": 2,
+      "source_method": "synthetic_geometry",
+      "source_mask": "/mnt/d/ResearchCode/Pure-Color/20261111_puremask/proposals/examples/synthetic_mask_delivery/pattern_r0002.png",
+      "area_pixels": 7744
+    }
+  ],
+  "image_height": 144,
+  "image_width": 224,
+  "mask_coordinate_system": "annotation_image_pixels",
+  "training_allowed": false
+}

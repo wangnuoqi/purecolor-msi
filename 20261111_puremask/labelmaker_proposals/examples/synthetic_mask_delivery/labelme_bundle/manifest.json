@@ -1,0 +1,28 @@
+{
+  "sample_id": "synthetic_mask_delivery",
+  "image": "/mnt/d/ResearchCode/Pure-Color/20261111_puremask/proposals/examples/synthetic_mask_delivery/annotation_rgb.png",
+  "source_annotation": "/mnt/d/ResearchCode/Pure-Color/20261111_puremask/proposals/examples/synthetic_mask_delivery/synthetic_mask_delivery.json",
+  "protocol_version": "puremask-tools-v2",
+  "review_status": "synthetic_demo",
+  "full_image_reviewed": false,
+  "reviewed_mask": "reviewed.png",
+  "ignore_mask": "ignore.png",
+  "regions": [
+    {
+      "region_id": 1,
+      "type": "uniform_color",
+      "mask": "r0001.png",
+      "similarity_group_id": 1,
+      "source_shape_index": 0,
+      "source_method": "labelme_polygon"
+    },
+    {
+      "region_id": 2,
+      "type": "repeated_pattern",
+      "mask": "r0002.png",
+      "similarity_group_id": 2,
+      "source_shape_index": 1,
+      "source_method": "labelme_polygon"
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "checked_at_utc": "2026-11-11T02:49:11.313958+00:00",
+  "scope": "Repository metadata and README retrieved; branch head SHA recorded separately during this audit. No models downloaded or evaluated.",
+  "repositories": [
+    {
+      "repo": "facebookresearch/sam2",
+      "url": "https://github.com/facebookresearch/sam2",
+      "branch": "main",
+      "description": "The repository provides code for running inference with the Meta Segment Anything Model 2 (SAM 2), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "archived": false,
+      "status": "verified",
+      "commit_sha": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+      "commit_date": "2024-12-16T00:47:17Z",
+      "readme_sha256": "eea69ee1042fb30933c5ca5019fbf0f6f9366cec5e792109281b5023a4f1589c",
+      "readme_excerpts": [
+        {
+          "line": 79,
+          "text": "SAM 2 has all the capabilities of [SAM](https://github.com/facebookresearch/segment-anything) on static images, and we provide image prediction APIs that closely resemble SAM for image use cases. The `SAM2ImagePredictor` class has an easy interface for image prompting."
+        },
+        {
+          "line": 84,
+          "text": "from sam2.sam2_image_predictor import SAM2ImagePredictor"
+        },
+        {
+          "line": 88,
+          "text": "predictor = SAM2ImagePredictor(build_sam2(model_cfg, checkpoint))"
+        },
+        {
+          "line": 97,
+          "text": "SAM 2 also supports automatic mask generation on images just like SAM. Please see [automatic_mask_generator_example.ipynb](./notebooks/automatic_mask_generator_example.ipynb) (also in Colab [here](https://colab.research.google.com/github/facebookresearch/sam2/blob/main/notebooks/automatic_mask_generator_example.ipynb)) for automatic mask generation in images."
+        },
+        {
+          "line": 132,
+          "text": "from sam2.sam2_image_predictor import SAM2ImagePredictor"
+        },
+        {
+          "line": 134,
+          "text": "predictor = SAM2ImagePredictor.from_pretrained(\"facebook/sam2-hiera-large\")"
+        }
+      ]
+    },
+    {
+      "repo": "facebookresearch/sam3",
+      "url": "https://github.com/facebookresearch/sam3",
+      "branch": "main",
+      "description": "The repository provides code for running inference and finetuning with the Meta Segment Anything Model 3 (SAM 3), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
+      "license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "archived": false,
+      "status": "verified",
+      "commit_sha": "f92a5efc4001ebfe9d050d43e61f6fb10e02d73c",
+      "commit_date": "2026-11-10T23:31:27Z",
+      "readme_sha256": "da3dd047d18ef9a4b33557bf6f8187cf166218dc8aef40f2e18a67cc5249a502",
+      "readme_excerpts": [
+        {
+          "line": 49,
+          "text": "![SAM 3 architecture](assets/model_diagram.png?raw=true) SAM 3 is a unified foundation model for promptable segmentation in images and videos. It can detect, segment, and track objects using text or visual prompts such as points, boxes, and masks. Compared to its predecessor [SAM 2](https://github.com/facebookresearch/sam2), SAM 3 introduces the ability to exhaustively segment all instances of an open-vocabulary concept specified by a short text phrase or exemplars. Unlike prior work, SAM 3 can handle a vastly larger set of open-vocabulary prompts. It achieves 75-80% of human performance on our new [SA-CO benchmark](https://github.com/facebookresearch/sam3?tab=readme-ov-file#sa-co-dataset) which contains 270K unique concepts, over 50 times more than existing benchmarks."
+        },
+        {
+          "line": 113,
+          "text": "⚠️ Before using SAM 3, please request access to the checkpoints on the SAM 3"
+        },
+        {
+          "line": 379,
+          "text": "This project is licensed under the SAM License - see the [LICENSE](LICENSE) file"
+        }
+      ]
+    },
+    {
+      "repo": "facebookresearch/dinov2",
+      "url": "https://github.com/facebookresearch/dinov2",
+      "branch": "main",
+      "description": "PyTorch code and models for the DINOv2 self-supervised learning method.",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "archived": false,
+      "status": "verified",
+      "commit_sha": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+      "commit_date": "2026-06-03T15:28:49Z",
+      "readme_sha256": "d1bc2e9686522bbd66ed6123dc81eb36b3a98e8ea9a2ca97778f54a1c641c9e1",
+      "readme_excerpts": [
+        {
+          "line": 13,
+          "text": "# DINOv2: Learning Robust Visual Features without Supervision"
+        },
+        {
+          "line": 29,
+          "text": "PyTorch implementation and pretrained models for DINOv2. For details, see the papers: **[DINOv2: Learning Robust Visual Features without Supervision](https://arxiv.org/abs/2304.07193)** and **[Vision Transformers Need Registers](https://arxiv.org/abs/2309.16588)**."
+        },
+        {
+          "line": 31,
+          "text": "DINOv2 models produce high-performance visual features that can be directly employed with classifiers as simple as linear layers on a variety of computer vision tasks; these visual features are robust and perform well across domains without any requirement for fine-tuning. The models were pretrained on a dataset of 142 M images without using any labels or annotations."
+        },
+        {
+          "line": 36,
+          "text": "  Visualization of the three first principal components of the patch features of all frames, mapped to RGB values."
+        },
+        {
+          "line": 660,
+          "text": "DINOv2 code and model weights are released under the Apache License 2.0. See [LICENSE](LICENSE) for additional details."
+        },
+        {
+          "line": 672,
+          "text": "  title={DINOv2: Learning Robust Visual Features without Supervision},"
+        }
+      ]
+    },
+    {
+      "repo": "facebookresearch/dinov3",
+      "url": "https://github.com/facebookresearch/dinov3",
+      "branch": "main",
+      "description": "Reference PyTorch implementation and models for DINOv3",
+      "license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "archived": false,
+      "status": "verified",
+      "commit_sha": "6876159a11b4df116f30f667f8c9888617df0751",
+      "commit_date": "2026-07-15T13:56:56Z",
+      "readme_sha256": "da4e6e2fa1f2580be9a782338dc108ae68f98b6c9d10636583f97d8a340e664d",
+      "readme_excerpts": [
+        {
+          "line": 35,
+          "text": "  <i></em><b>High-resolution dense features.</b><br/>We visualize the cosine similarity maps obtained with DINOv3 output features<br/> between the patches marked with a red cross and all other patches.</i>"
+        },
+        {
+          "line": 44,
+          "text": ":information_source: Please follow the link provided below to get access to all the model weights: once accepted, an e-mail will be sent with the complete list of URLs pointing to all the available model weights (both backbones and adapters). These URLs can then be used to either:"
+        },
+        {
+          "line": 560,
+          "text": "        <a href=\"https://dl.fbaipublicfiles.com/dinov2/thirdparty/LICENSE\">vocabulary license</a>"
+        },
+        {
+          "line": 591,
+          "text": "- [Dense and sparse matching](notebooks/dense_sparse_matching.ipynb): match patches from objects on two different images based on DINOv3 features [[Run in Google Colab]](https://colab.research.google.com/github/facebookresearch/dinov3/blob/main/notebooks/dense_sparse_matching.ipynb)"
+        },
+        {
+          "line": 862,
+          "text": "## License"
+        },
+        {
+          "line": 864,
+          "text": "DINOv3 code and model weights are released under the DINOv3 License. See [LICENSE.md](LICENSE.md) for additional details."
+        }
+      ]
+    },
+    {
+      "repo": "cvat-ai/cvat",
+      "url": "https://github.com/cvat-ai/cvat",
+      "branch": "develop",
+      "description": "CVAT is a leading data annotation platform for image, video, audio, and 3D datasets. It offers open-source, cloud, and enterprise products, as well as labeling services, with AI-assisted labeling, quality assurance, team collaboration, analytics, and developer APIs.",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "archived": false,
+      "status": "verified",
+      "commit_sha": "bc2fdaebb7f526bd8f4f3a5d10f6750350816704",
+      "commit_date": "2026-11-10T12:25:41Z",
+      "readme_sha256": "52abb2393f8e49b6b88b233dd671913cb8338e248658e17a5ab0105d80f00f0e",
+      "readme_excerpts": [
+        {
+          "line": 2,
+          "text": "# CVAT: Computer Vision Annotation Tool"
+        },
+        {
+          "line": 26,
+          "text": "the most widely used platforms for image, video, audio, and 3D annotation."
+        },
+        {
+          "line": 27,
+          "text": "Since 2018, CVAT has become one of the best-known data annotation tools in computer vision, with a"
+        },
+        {
+          "line": 31,
+          "text": "CVAT Community supports image, video, audio, and 3D annotation, dataset management, team collaboration, cloud storage"
+        },
+        {
+          "line": 33,
+          "text": "and annotation infrastructure."
+        },
+        {
+          "line": 41,
+          "text": "- **AI-powered annotation:** Connect your own ML models for detection, segmentation, and tracking to speed up labeling."
+        }
+      ]
+    },
+    {
+      "repo": "wkentaro/labelme",
+      "url": "https://github.com/wkentaro/labelme",
+      "branch": "main",
+      "description": "Image annotation with Python. Supports polygon, rectangle, circle, line, point, and AI-assisted annotation.",
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0",
+        "node_id": "MDc6TGljZW5zZTk="
+      },
+      "archived": false,
+      "status": "verified",
+      "commit_sha": "678cd8bf69352024eab58941ecf03cee174ac305",
+      "commit_date": "2026-11-11T01:59:06Z",
+      "readme_sha256": "b4a30021cbc6e3072e32ed548779cae7206f7be8f9e8669d19ab6a22f1c9b64c",
+      "readme_excerpts": [
+        {
+          "line": 58,
+          "text": "- [x] AI-assisted point-to-polygon/mask annotation by SAM, EfficientSAM models"
+        },
+        {
+          "line": 116,
+          "text": "- **No public Python API:** labelme is an application, not a library, and exposes no stable Python API. Its internal modules were privatized in v7 (renamed to underscore-prefixed names), so `import labelme.app`, `labelme.utils`, `labelme.widgets`, and similar imports no longer work. If you previously imported labelme internals, pin `labelme<7` and vendor the code you need; see [`examples/utils.py`](examples/utils.py) for copy-and-adapt reference code that reads the JSON annotation format without depending on labelme."
+        },
+        {
+          "line": 135,
+          "text": "- the **on-disk JSON annotation format**, and"
+        }
+      ]
+    },
+    {
+      "repo": "scikit-image/scikit-image",
+      "url": "https://github.com/scikit-image/scikit-image",
+      "branch": "main",
+      "description": "Image processing in Python",
+      "license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "archived": false,
+      "status": "verified",
+      "commit_sha": "8dd4c63927588c324d4d2c87c4b3f127e08c449e",
+      "commit_date": "2026-11-11T00:30:09Z",
+      "readme_sha256": "14a7432321405990581714c1de07167fcf9f7e6f60808fff354e2fe0e8f27c2f",
+      "readme_excerpts": [
+        {
+          "line": 1,
+          "text": "# scikit-image: Image processing in Python"
+        },
+        {
+          "line": 33,
+          "text": "> _scikit-image: Image processing in Python_. PeerJ 2:e453 (2014)"
+        }
+      ]
+    },
+    {
+      "repo": "opencv/opencv",
+      "url": "https://github.com/opencv/opencv",
+      "branch": "5.x",
+      "description": "Open Source Computer Vision Library",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "archived": false,
+      "status": "verified",
+      "commit_sha": "370175b3bd5b9a3232e583a1b21d5b4aaba822fc",
+      "commit_date": "2026-11-10T10:53:21Z",
+      "readme_sha256": "a894f3aaef865eaf82c1fddcc92da631ec5b1ca13503403964caef4f8bec0807",
+      "readme_excerpts": [
+        {
+          "line": 1,
+          "text": "## OpenCV: Open Source Computer Vision Library"
+        },
+        {
+          "line": 32,
+          "text": "* [Follow OpenCV on LinkedIn](https://linkedin.com/company/opencv/) for daily posts showing the state-of-the-art in computer vision & AI"
+        },
+        {
+          "line": 36,
+          "text": "* [OpenCV.ai](https://opencv.ai): Computer Vision and AI development services from the OpenCV team."
+        }
+      ]
+    },
+    {
+      "repo": "spectralpython/spectral",
+      "url": "https://github.com/spectralpython/spectral",
+      "branch": "develop",
+      "description": "Python module for hyperspectral image processing",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "archived": false,
+      "status": "verified",
+      "commit_sha": "153c630253ec905e5149d5f1b1e32896f2ea3a2b",
+      "commit_date": "2026-11-01T14:56:05Z",
+      "readme_sha256": "39af33f0f2d945dc413784ca5afc61f704e1a90b4a11430791fc6532e60a5b30",
+      "readme_excerpts": [
+        {
+          "line": 1,
+          "text": "Spectral Python (SPy)"
+        },
+        {
+          "line": 4,
+          "text": ".. image:: https://github.com/spectralpython/spectral/actions/workflows/python-package.yml/badge.svg?branch=master"
+        },
+        {
+          "line": 5,
+          "text": "   :target: https://github.com/spectralpython/spectral/actions/workflows/python-package.yml"
+        },
+        {
+          "line": 7,
+          "text": ".. image:: https://badges.gitter.im/spectralpython/spectral.svg"
+        },
+        {
+          "line": 8,
+          "text": "   :alt: Join the chat at https://gitter.im/spectralpython/spectral"
+        },
+        {
+          "line": 9,
+          "text": "   :target: https://gitter.im/spectralpython/spectral?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge"
+        }
+      ]
+    },
+    {
+      "repo": "jiwoon-ahn/psa",
+      "url": "https://github.com/jiwoon-ahn/psa",
+      "branch": "master",
+      "description": "Learning Pixel-level Semantic Affinity with Image-level Supervision for Weakly Supervised Semantic Segmentation, CVPR 2018",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "archived": false,
+      "status": "verified",
+      "commit_sha": "9493e59bef16687ecb4821387e38e6460857f508",
+      "commit_date": "2020-01-21T05:31:28Z",
+      "readme_sha256": "68b6a701c3733e6a2036486103e4f1e8ad2c47cbee37523c751722963af19dfa",
+      "readme_excerpts": [
+        {
+          "line": 1,
+          "text": "# Learning Pixel-level Semantic Affinity with Image-level Supervision"
+        },
+        {
+          "line": 10,
+          "text": "Learning Pixel-level Semantic Affinity with Image-level Supervision for Weakly Supervised Semantic Segmentation, Jiwoon Ahn and Suha Kwak, CVPR 2018 [[Paper]](https://arxiv.org/abs/1803.10464)"
+        },
+        {
+          "line": 12,
+          "text": "We have developed a framework based on AffinityNet to generate accurate segmentation labels of training images given their image-level class labels only. A segmentation network learned with our synthesized labels outperforms previous state-of-the-arts by large margins on the PASCAL VOC 2012."
+        },
+        {
+          "line": 21,
+          "text": "title = {Learning Pixel-Level Semantic Affinity With Image-Level Supervision for Weakly Supervised Semantic Segmentation},"
+        }
+      ]
+    },
+    {
+      "repo": "LiheYoung/UniMatch",
+      "url": "https://github.com/LiheYoung/UniMatch",
+      "branch": "main",
+      "description": "[CVPR 2023] Revisiting Weak-to-Strong Consistency in Semi-Supervised Semantic Segmentation",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "archived": false,
+      "status": "verified",
+      "commit_sha": "0324f3dd4a22128105a5eb135d2586c0bb3cc647",
+      "commit_date": "2024-10-15T02:44:36Z",
+      "readme_sha256": "7a3dc8ab50ea499a003fb99f1dc8e366d4722e5bcf8828d177327d7f9f855c85",
+      "readme_excerpts": [
+        {
+          "line": 14,
+          "text": "This codebase contains a strong re-implementation of FixMatch in the field of semi-supervised semantic segmentation, as well as the official PyTorch implementation of our UniMatch in the **[natural](https://github.com/LiheYoung/UniMatch), [remote sensing](https://github.com/LiheYoung/UniMatch/tree/main/more-scenarios/remote-sensing), and [medical](https://github.com/LiheYoung/UniMatch/tree/main/more-scenarios/medical) scenarios**."
+        },
+        {
+          "line": 16,
+          "text": "> **[Revisiting Weak-to-Strong Consistency in Semi-Supervised Semantic Segmentation](https://arxiv.org/abs/2208.09910)**</br>"
+        },
+        {
+          "line": 163,
+          "text": "  title={Revisiting Weak-to-Strong Consistency in Semi-Supervised Semantic Segmentation},"
+        }
+      ]
+    },
+    {
+      "repo": "baal-org/baal",
+      "url": "https://github.com/baal-org/baal",
+      "branch": "master",
+      "description": "Bayesian active learning library for research and industrial usecases.",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "archived": false,
+      "status": "verified",
+      "commit_sha": "2309c970e2e6200edfdfc1e4e554bd48bc08a751",
+      "commit_date": "2025-12-03T21:18:11Z",
+      "readme_sha256": "5db74516c70e5d51296035dc748c5091a2440ab8ea3cdec599b358f371af2f8b",
+      "readme_excerpts": [
+        {
+          "line": 27,
+          "text": "Baal is an active learning library that supports both industrial applications and research usecases."
+        },
+        {
+          "line": 92,
+          "text": "- ActiveLearningLoop"
+        },
+        {
+          "line": 109,
+          "text": "Finally, _[**ActiveLearningLoop**](baal/active/active_loop.py)_ automatically computes the uncertainty and label the most"
+        }
+      ]
+    }
+  ],
+  "documentation_checks": [
+    {
+      "url": "https://scikit-image.org/docs/stable/api/skimage.segmentation.html",
+      "status": 200,
+      "terms_present": [
+        "slic",
+        "random_walker",
+        "rag_mean_color"
+      ]
+    },
+    {
+      "url": "https://scikit-image.org/docs/stable/api/skimage.graph.html",
+      "status": 200,
+      "terms_present": [
+        "slic",
+        "rag_mean_color"
+      ]
+    },
+    {
+      "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html",
+      "status": 200,
+      "terms_present": [
+        "local_binary_pattern"
+      ]
+    },
+    {
+      "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
+      "status": 200,
+      "terms_present": [
+        "gabor"
+      ]
+    },
+    {
+      "url": "https://www.spectralpython.net/algorithms.html",
+      "status": 200,
+      "terms_present": [
+        "spectral_angles"
+      ]
+    },
+    {
+      "url": "https://docs.opencv.org/4.x/d8/d83/tutorial_py_grabcut.html",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "additional_fetch_failures": [
+    {
+      "url": "https://raw.githubusercontent.com/opencv/opencv/4.x/doc/py_tutorials/py_imgproc/py_grabcut/py_grabcut.markdown",
+      "error": "read timeout"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/python/grabcut.py",
+      "error": "SSL handshake timeout"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/facebookresearch/sam2/main/sam2/automatic_mask_generator.py",
+      "error": "SSL handshake timeout; automatic mask generation is also documented in successfully fetched SAM2 README"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# Local environments and generated build artifacts
+**/.venv/
+**/venv/
+**/build/
+**/dist/
+**/vendor/

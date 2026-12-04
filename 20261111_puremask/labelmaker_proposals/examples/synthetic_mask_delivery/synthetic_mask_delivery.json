@@ -1,0 +1,110 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "uniform_color",
+      "points": [
+        [
+          12,
+          12
+        ],
+        [
+          75,
+          12
+        ],
+        [
+          75,
+          75
+        ],
+        [
+          12,
+          75
+        ]
+      ],
+      "shape_type": "polygon",
+      "group_id": 1,
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "repeated_pattern",
+      "points": [
+        [
+          108,
+          12
+        ],
+        [
+          207,
+          12
+        ],
+        [
+          207,
+          91
+        ],
+        [
+          108,
+          91
+        ]
+      ],
+      "shape_type": "polygon",
+      "group_id": 2,
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "other",
+      "points": [
+        [
+          12,
+          108
+        ],
+        [
+          207,
+          108
+        ],
+        [
+          207,
+          127
+        ],
+        [
+          12,
+          127
+        ]
+      ],
+      "shape_type": "polygon",
+      "group_id": null,
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ignore",
+      "points": [
+        [
+          140,
+          40
+        ],
+        [
+          155,
+          40
+        ],
+        [
+          155,
+          55
+        ],
+        [
+          140,
+          55
+        ]
+      ],
+      "shape_type": "polygon",
+      "group_id": null,
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "annotation_rgb.png",
+  "imageData": null,
+  "imageHeight": 144,
+  "imageWidth": 224
+}

@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "manual_png_matches_known_pixels": true,
+  "labelme_matches_known_pixels": true,
+  "palette_extraction_matches": true,
+  "threshold_matches": true,
+  "training_allowed": false
+}
