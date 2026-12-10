@@ -1,6 +1,6 @@
 # PureMask V8 数据生成
 
-最终合成数据采用 `v1_addv8/generate_data.py`。本文中的生成器、Pure 色源、V6 清单和历史生成结果均位于原始实验工作区。复现命令从该工作区运行。
+发布仓库包含可运行的 [V8 生成入口](generate_data.py)、[V1 色源读取代码](code/v1_addv3/generate_data.py)、[V6 场景和照明代码](code/v1_addv6/generate_data.py)及[均值滤波工具](filter_mean3x3.py)。生成器代码快照来自原实验工作区的 `v1_addv8`、`v1_addv3` 和 `v1_addv6`。运行时需提供原有的 Pure 色源和 V6 清单，发布仓库不包含这些数据文件。
 
 输出为 **48×64（高×宽）的 8-bit RGB PNG** 和同尺寸的像素标签。历史完整批次使用 145 个 Pure 色源、随机种子 `20261203` 和 32 个 worker，共 20,000 张。原始结果见 `v1_addv8/generated_full/generation.json` 和 `v1_addv8/generated_full/preview.png`。
 
@@ -8,7 +8,7 @@
 
 - 以 `v1/full_mask` 中的 PNG 为索引，与 `v1/linearraw_png` 中的线性 PNG 配对。源图要求是三通道 `uint8`，只保留 mask 全部为 255 的配对，按源图去重。
 - 先用 OpenCV `INTER_AREA` 把源图缩到 48×64，再分别对三个通道在整张图上取中位数。OpenCV 读入顺序为 BGR，V8 在合成时转换为 RGB。每个源图只贡献一个线性底色。
-- 每张合成图按所需的 palette 数量从色源池不放回抽样。背景色块和纹理中的各个颜色都使用这套取色逻辑。实现见 `v1_addv3/generate_data.py`。
+- 每张合成图按所需的 palette 数量从色源池不放回抽样。背景色块和纹理中的各个颜色都使用这套取色逻辑。实现见 [色源读取代码](code/v1_addv3/generate_data.py)。V8 布局与成像入口见 [generate_data.py](generate_data.py)，照明和 sRGB 编码复用 [V6 模块](code/v1_addv6/generate_data.py)。
 
 ## 2. 在 48×64 网格上生成场景
 
@@ -40,7 +40,7 @@ linear[y, x, c] = uint8(round(clip(base_rgb[palette, c] × gain[palette, c] × l
 | `images_norm_srgb` | 从 `images_linear` 对应的线性数组取整张图和三个通道共用的最小值和最大值，做 `(x − min) / (max − min)`。常量图置零。随后做标准 sRGB 编码，乘 255、四舍五入并转 `uint8`。 |
 | `images_grayworld_norm_srgb` | 从同一份已裁剪、量化的线性图计算三个通道的均值。每个通道乘「三个通道均值的平均 / 当前通道均值」，均值为零的通道取 gain 1。再执行同一套全图 min-max、sRGB 编码和 8-bit 量化。 |
 | 两个 `*_bilateral_filtered` | 生成器分别对两条已经编码的 sRGB 路径做双边滤波。参数为 `d=7`、`sigmaColor=40`、`sigmaSpace=5`、`BORDER_REFLECT_101`。 |
-| 两个 `*_mean3x3_filtered` | `v1_addv8/filter_mean3x3.sh` 分别读取两条未滤波 sRGB 路径，执行 `cv2.blur`，窗口 3×3，边界模式 `BORDER_REFLECT_101`。这是单独运行的后处理，脚本固定处理 `v1_addv8/generated_full`。 |
+| 两个 `*_mean3x3_filtered` | [filter_mean3x3.py](filter_mean3x3.py) 分别读取两条未滤波 sRGB 路径，执行 `cv2.blur`，窗口 3×3，边界模式 `BORDER_REFLECT_101`。这是单独运行的后处理。 |
 
 **最终 Exp-D 训练数据**使用同名的 `images_norm_srgb` 和 `images_norm_srgb_mean3x3_filtered`。Gate 配置从 V8 清单读取训练样本。独立推理包的调用说明指定同名的 norm-sRGB 和双边滤波 PNG，以及用于展示的 JPG。复现时按各自入口提供输入。 [Exp-D Gate 训练配置](../../experiment_maskpred/submit/V8_ExpD_Final_Standalone_20261209/training/config_exp_d_gate.json) · [独立推理说明](../../experiment_maskpred/submit/V8_ExpD_Final_Standalone_20261209/README.md)
 
@@ -58,51 +58,32 @@ linear[y, x, c] = uint8(round(clip(base_rgb[palette, c] × gain[palette, c] × l
 
 ## 6. 复现命令
 
-在可导入 NumPy 和 OpenCV 的 Python 环境里运行。下面的命令沿用 V8 入口和原目录中的源数据，产物写入当前说明所在的 `data generation`。首次检查可先跑 10 张。
+在安装了 NumPy 和 OpenCV 的 Python 环境中，从发布仓库根目录运行。将 `--data-root` 指向原始 PureMask `data` 目录，该目录需要包含 `v1/linearraw_png`、`v1/full_mask` 和 `v1_addv6/generated_full/manifest.csv`。输出放到发布仓库中的独立目录。首次检查先生成 10 张。
 
 ```bash
-cd '/mnt/d/ResearchCode/Pure-Color/20261111_puremask/data'
+cd /mnt/d/ResearchCode/Pure-Color-Final
 
-python v1_addv8/generate_data.py \
-  --v6-manifest v1_addv6/generated_full/manifest.csv \
+python '20261111_puremask/data/data generation/generate_data.py' \
+  --data-root /mnt/d/ResearchCode/Pure-Color/20261111_puremask/data \
   --count 10 --seed 20261203 --workers 2 \
-  --output 'data generation/generated_preview_10'
+  --output '20261111_puremask/data/data generation/generated_preview_10'
 ```
 
 完整批次使用历史设置。
 
 ```bash
-cd '/mnt/d/ResearchCode/Pure-Color/20261111_puremask/data'
+cd /mnt/d/ResearchCode/Pure-Color-Final
 
-python v1_addv8/generate_data.py \
-  --v6-manifest v1_addv6/generated_full/manifest.csv \
+python '20261111_puremask/data/data generation/generate_data.py' \
+  --data-root /mnt/d/ResearchCode/Pure-Color/20261111_puremask/data \
   --count 20000 --seed 20261203 --workers 32 \
-  --output 'data generation/generated_full'
+  --output '20261111_puremask/data/data generation/generated_full'
 ```
 
-生成器默认拒绝覆盖已有输出目录。复现最终 Exp-D 的滤波分支时，在同一工作目录运行下面的命令，为新批次生成配对 PNG。
+生成器默认拒绝覆盖已有输出目录。要复现最终 Exp-D 的 3×3 均值滤波分支，完整批次生成后运行：
 
 ```bash
-python - 'data generation/generated_full' <<'PY'
-from pathlib import Path
-import sys
-
-import cv2
-
-root = Path(sys.argv[1])
-sources = sorted((root / "images_norm_srgb").glob("*.png"))
-if not sources:
-    raise FileNotFoundError(root / "images_norm_srgb")
-
-output = root / "images_norm_srgb_mean3x3_filtered"
-output.mkdir(exist_ok=True)
-for source in sources:
-    image = cv2.imread(str(source), cv2.IMREAD_COLOR)
-    if image is None:
-        raise OSError(f"Cannot read {source}")
-    filtered = cv2.blur(image, (3, 3), borderType=cv2.BORDER_REFLECT_101)
-    destination = output / source.name
-    if not cv2.imwrite(str(destination), filtered):
-        raise OSError(f"Cannot write {destination}")
-PY
+python '20261111_puremask/data/data generation/filter_mean3x3.py' \
+  --input-dir '20261111_puremask/data/data generation/generated_full/images_norm_srgb' \
+  --output-dir '20261111_puremask/data/data generation/generated_full/images_norm_srgb_mean3x3_filtered'
 ```
