@@ -42,7 +42,7 @@ linear[y, x, c] = uint8(round(clip(base_rgb[palette, c] × gain[palette, c] × l
 | 两个 `*_bilateral_filtered` | 生成器分别对两条已经编码的 sRGB 路径做双边滤波。参数为 `d=7`、`sigmaColor=40`、`sigmaSpace=5`、`BORDER_REFLECT_101`。 |
 | 两个 `*_mean3x3_filtered` | [filter_mean3x3.py](filter_mean3x3.py) 分别读取两条未滤波 sRGB 路径，执行 `cv2.blur`，窗口 3×3，边界模式 `BORDER_REFLECT_101`。这是单独运行的后处理。 |
 
-**最终 Exp-D 训练数据**使用同名的 `images_norm_srgb` 和 `images_norm_srgb_mean3x3_filtered`。Gate 配置从 V8 清单读取训练样本。独立推理包的调用说明指定同名的 norm-sRGB 和双边滤波 PNG，以及用于展示的 JPG。复现时按各自入口提供输入。 [Exp-D Gate 训练配置](../../experiment_maskpred/submit/V8_ExpD_Final_Standalone_20261209/training/config_exp_d_gate.json) · [独立推理说明](../../experiment_maskpred/submit/V8_ExpD_Final_Standalone_20261209/README.md)
+**最终 Exp-D 训练数据**使用同名的 `images_norm_srgb` 和 `images_norm_srgb_mean3x3_filtered`。B 分支读未滤波图，C 分支读均值滤波图，Gate 训练同时读两者。双边滤波 PNG 虽由 V8 生成器输出，但不在这次最终 Exp-D 训练配置中使用。独立推理包也应传入与训练一致的 3×3 均值滤波图，以及用于展示的 JPG。 [Exp-D Gate 训练配置](../../experiment_maskpred/submit/V8_ExpD_Final_Standalone_20261209/training/config_exp_d_gate.json) · [独立推理说明](../../experiment_maskpred/submit/V8_ExpD_Final_Standalone_20261209/README.md)
 
 ## 5. 标签与清单
 

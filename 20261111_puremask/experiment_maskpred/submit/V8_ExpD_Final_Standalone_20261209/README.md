@@ -56,7 +56,7 @@ python -m pip install -r requirements.txt
 Provide three folders with matching captures:
 
 - `--input` contains model-input 48x64 norm-sRGB PNGs.
-- `--filtered-input` contains paired 48x64 bilateral-filtered PNGs with the same filenames.
+- `--filtered-input` contains paired 48x64 3x3 mean-filtered PNGs. This matches the final Exp-D C branch and Gate training inputs. with the same filenames.
 - `--display-input` contains corresponding JPGs for the comparison panels. Exact matching stems work. Names with a numeric prefix may instead match on the capture suffix after the first underscore.
 
 All three image dimensions must match. The inference uses the PNG pair. The JPG is the visual base for the overlay.
@@ -66,7 +66,7 @@ Example:
 ```bash
 python infer.py \
   --input /path/to/norm_srgb_v2 \
-  --filtered-input /path/to/norm_srgb_v2_bilateral_filtered \
+  --filtered-input /path/to/images_norm_srgb_mean3x3_filtered \
   --display-input /path/to/jpg \
   --output /path/to/result \
   --device cuda:0

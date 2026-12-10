@@ -255,7 +255,7 @@ def parse_args():
     parser.add_argument("--input", type=Path, required=True,
                         help="Directory of 48 x 64 norm-sRGB model-input PNGs")
     parser.add_argument("--filtered-input", type=Path, required=True,
-                        help="Directory of paired 48 x 64 bilateral-filtered PNGs")
+                        help="Directory of paired 48 x 64 3 x 3 mean-filtered PNGs")
     parser.add_argument("--display-input", type=Path, required=True,
                         help="Directory of matching JPG display images")
     parser.add_argument("--output", type=Path, required=True)
