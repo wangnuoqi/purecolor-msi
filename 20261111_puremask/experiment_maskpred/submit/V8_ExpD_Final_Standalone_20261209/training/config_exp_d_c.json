@@ -1,0 +1,22 @@
+{
+  "experiment": "exp-d-c",
+  "train_csv": "../../../../data/v1_addv8/generated_full/manifest.csv",
+  "image_column": "image_norm_srgb",
+  "input_color_space": "srgb",
+  "epochs": 100,
+  "batch_size": 8,
+  "workers": 8,
+  "weight_decay": 0.0001,
+  "embedding_dim": 8,
+  "hidden": 32,
+  "amp": true,
+  "architecture": "v7_c_uv_1x1_bilateral_v1",
+  "relation_validation_fraction": 0.05,
+  "relation_validation_split": "source_hash",
+  "split_seed": 20261125,
+  "seed": 20261117,
+  "sampling": "instance_centroid_3x3_mean",
+  "output_dir": "runs/exp-d-c-center3x3",
+  "image_dir": "../../../../data/v1_addv8/generated_full/images_norm_srgb_mean3x3_filtered",
+  "learning_rate": 0.001
+}

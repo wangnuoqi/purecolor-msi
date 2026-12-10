@@ -1,0 +1,20 @@
+{
+  "name": "V8_ExpD_Final_Standalone_20261209",
+  "experiment": "exp-d-gate",
+  "architecture": "v8_a_v6b_v7c_frozen_learned_gate_v1",
+  "checkpoint_file": "checkpoint_best.pt",
+  "checkpoint_source": "../exp_d/runs/exp-d-gate-center3x3/best.pt",
+  "checkpoint_epoch": 6,
+  "checkpoint_sha256": "c7dce5c410cedacbddca87af36134403e5013645b56db8120cb36b1e4975d485",
+  "best_validation_balanced_accuracy": 0.9432083024707476,
+  "embedding_dim": 8,
+  "hidden_dim": 32,
+  "reference_sampling": "instance_centroid_3x3_mean",
+  "inference": {
+    "same_probability": 0.5,
+    "linkage": "average",
+    "opening_size": 5,
+    "minimum_region_area_fraction": 0.1
+  },
+  "prior_evaluation_checkpoint_note": "The archived v3_norm_srgb_v2_expd_gate result records epoch 2 and a different checkpoint hash. Its checkpoint snapshot is not present in the experiment tree."
+}
