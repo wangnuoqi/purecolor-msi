@@ -13,7 +13,6 @@ import numpy as np
 import torch
 from PIL import Image, ImageDraw
 from scipy.cluster.hierarchy import fcluster, linkage
-from scipy.spatial.distance import squareform
 
 from model import FrozenGateRelation, srgb_to_uv
 
@@ -45,7 +44,7 @@ def find_display_image(model_path, display_dir):
 
 
 @torch.inference_mode()
-def predict_pairwise(model, raw_rgb, filtered_rgb, device, chunk_size):
+def predict_condensed(model, raw_rgb, filtered_rgb, device, chunk_size):
     if raw_rgb.shape != filtered_rgb.shape:
         raise ValueError("Raw and filtered images must have matching dimensions")
     if raw_rgb.ndim != 3 or raw_rgb.shape[2] != 3:
@@ -61,32 +60,47 @@ def predict_pairwise(model, raw_rgb, filtered_rgb, device, chunk_size):
     b_features = model.b_branch.embedding(raw_uv).flatten(2).transpose(1, 2)[0]
     c_features = model.c_branch.embedding(filtered_uv).flatten(2).transpose(1, 2)[0]
     pixel_count = b_features.shape[0]
-    probabilities = np.empty((pixel_count, pixel_count), dtype=np.float32)
+    distances = np.empty(pixel_count * (pixel_count - 1) // 2, dtype=np.float32)
 
-    for start in range(0, pixel_count, chunk_size):
-        stop = min(start + chunk_size, pixel_count)
-        b_logits = model.b_branch.pair_logits(
-            b_features[start:stop, None, :], b_features[None, :, :]
-        )
-        c_logits = model.c_branch.pair_logits(
-            c_features[start:stop, None, :], c_features[None, :, :]
-        )
-        branch_logits = torch.stack((b_logits, c_logits), dim=-1)
-        gate_weights = model.gate(branch_logits).softmax(dim=-1)
-        fused_logits = (gate_weights * branch_logits).sum(dim=-1)
-        probabilities[start:stop] = fused_logits.sigmoid().cpu().numpy()
+    for row_start in range(0, pixel_count, chunk_size):
+        row_stop = min(row_start + chunk_size, pixel_count)
+        for col_start in range(row_start, pixel_count, chunk_size):
+            col_stop = min(col_start + chunk_size, pixel_count)
+            b_logits = model.b_branch.pair_logits(
+                b_features[row_start:row_stop, None, :],
+                b_features[None, col_start:col_stop, :],
+            )
+            c_logits = model.c_branch.pair_logits(
+                c_features[row_start:row_stop, None, :],
+                c_features[None, col_start:col_stop, :],
+            )
+            branch_logits = torch.stack((b_logits, c_logits), dim=-1)
+            gate_weights = model.gate(branch_logits).softmax(dim=-1)
+            same = (gate_weights * branch_logits).sum(dim=-1).sigmoid().cpu().numpy()
 
-    probabilities = (probabilities + probabilities.T) * 0.5
-    np.fill_diagonal(probabilities, 1.0)
-    return probabilities
+            if row_start == col_start:
+                rows, cols = np.triu_indices(row_stop - row_start, k=1)
+                rows += row_start
+                cols += col_start
+                same = same[np.triu_indices(row_stop - row_start, k=1)]
+            else:
+                rows = np.broadcast_to(
+                    np.arange(row_start, row_stop)[:, None], same.shape
+                ).reshape(-1)
+                cols = np.broadcast_to(
+                    np.arange(col_start, col_stop)[None, :], same.shape
+                ).reshape(-1)
+                same = same.reshape(-1)
+
+            indices = pixel_count * rows - rows * (rows + 1) // 2 + cols - rows - 1
+            distances[indices] = 1.0 - same
+    return distances
 
 
-def cluster_relations(probabilities, same_probability):
-    if probabilities.shape[0] < 2:
-        return np.ones(probabilities.shape[0], dtype=np.int32)
-    distances = 1.0 - (probabilities + probabilities.T) * 0.5
-    np.fill_diagonal(distances, 0.0)
-    tree = linkage(squareform(np.clip(distances, 0.0, 1.0), checks=False), method="average")
+def cluster_condensed(distances, pixel_count, same_probability):
+    if pixel_count < 2:
+        return np.ones(pixel_count, dtype=np.int32)
+    tree = linkage(np.clip(distances, 0.0, 1.0), method="average")
     return fcluster(
         tree, t=1.0 - same_probability, criterion="distance"
     ).astype(np.int32)
@@ -200,10 +214,12 @@ def run(args):
         if raw_rgb.shape != display_rgb.shape:
             raise ValueError(f"Model and display dimensions differ for {model_path.name}")
 
-        probabilities = predict_pairwise(
+        distances = predict_condensed(
             model, raw_rgb, filtered_rgb, device, args.chunk_size
         )
-        groups = cluster_relations(probabilities, args.same_probability).reshape(raw_rgb.shape[:2])
+        groups = cluster_condensed(
+            distances, raw_rgb.shape[0] * raw_rgb.shape[1], args.same_probability
+        ).reshape(raw_rgb.shape[:2])
         regions = filter_regions(groups, args.area_percent / 100.0, args.opening_size)
         mask = (regions > 0).astype(np.uint8) * 255
         Image.fromarray(mask).save(output_folders["fused_masks"] / f"{model_path.stem}.png")

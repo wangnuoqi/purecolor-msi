@@ -6,7 +6,7 @@ This folder contains an independent V8 Exp-D learned-gate release with inference
 
 - `checkpoint_best.pt` is copied from `exp_d/runs/exp-d-gate-center3x3/best.pt`.
 - `model.py` defines the B relation branch, C relation branch, learned gate, and sRGB-to-UV transform.
-- `infer.py` runs pairwise inference, average-linkage clustering, 5x5 morphological opening, 10% area filtering, and JPG comparison rendering.
+- `infer.py` scores each unordered pixel pair once, then runs condensed average-linkage clustering, 5x5 morphological opening, 10% area filtering, and JPG comparison rendering. The model, clustering threshold, and output postprocessing remain unchanged; the reduced pair count makes inference faster while preserving the binary mask in V5 equivalence checks.
 - `VERSION.json` records checkpoint provenance and inference defaults.
 - `training/` contains the V8 Exp-D B/C/Gate training entry point, shared training modules, and configs.
 
